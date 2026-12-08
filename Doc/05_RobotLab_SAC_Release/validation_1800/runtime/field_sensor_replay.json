@@ -12,7 +12,10 @@
     8,
     9
   ],
-  "steps_with_identical_actions": 1302,
+  "checked_steps": 1302,
+  "max_action_error": 0.0,
   "successes": 10,
-  "physical_hardware": false
+  "calibrated_inputs": false,
+  "physical_hardware": false,
+  "steps_with_identical_actions": 1302
 }

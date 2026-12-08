@@ -1,0 +1,23 @@
+{
+  "sha256": "c5f3bb6d69f563ebf1d7b47349c4862d3b2f78b0379ae6825122ec7443fd08b4",
+  "policy": "fusion_fine/fusion_07.zip",
+  "frozen_at": "2026-12-08T08:44:09.915666+00:00",
+  "public": 10,
+  "development": {
+    "policy_sha256": "c5f3bb6d69f563ebf1d7b47349c4862d3b2f78b0379ae6825122ec7443fd08b4",
+    "combined": {
+      "wins": 501,
+      "trials": 512,
+      "start_seed": 68800000,
+      "floor_steps": 22290
+    },
+    "nominal": {
+      "wins": 96,
+      "trials": 96,
+      "start_seed": 68900000,
+      "floor_steps": 3478
+    }
+  },
+  "start_seed": 1463000000,
+  "trials": 3200
+}

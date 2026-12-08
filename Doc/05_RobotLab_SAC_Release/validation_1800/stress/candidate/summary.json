@@ -1,0 +1,16 @@
+{
+  "policy_sha256": "77bf43e47753a0383bde6666cbee2d84e776c4964fb909b3a284edc5d91088be",
+  "start_seed": 1473000000,
+  "delayed_camera": {
+    "successes": 303,
+    "episodes": 320
+  },
+  "heavy_slippery": {
+    "successes": 308,
+    "episodes": 320
+  },
+  "delayed_heavy_slippery": {
+    "successes": 301,
+    "episodes": 320
+  }
+}

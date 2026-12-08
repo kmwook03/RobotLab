@@ -1,0 +1,9 @@
+{
+  "round": 1,
+  "candidate": "pace_first/candidate_018.zip",
+  "sha256": "fec98b5e9749f2da8acfac1ad96bb9f401dd3b66fda79ede0b2579e2e67d66c5",
+  "frozen_at": "2026-12-08T16:11:52.0450990+09:00",
+  "reason": "Common development: compound 711/768 vs 696/768, nominal 95/96 vs 92/96",
+  "test_start": 1443000000,
+  "trials": 6400
+}

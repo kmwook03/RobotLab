@@ -93,3 +93,26 @@ python -m pick_place.assess_million --policy "$deployed" --out "$pair/current" -
 python -m pick_place.compare_paired --baseline "$pair/prior" --candidate "$pair/current" --out "$pair/paired.json"  # 같은 시드끼리 성공·실패 비교
 python -m pick_place.report_regions --baseline "$pair/prior" --candidate "$pair/current" --out "$pair/regions.csv"  # 질량·마찰과 초기 위치별로 비교
 ```
+
+## 카메라 지연·누락과 물리 경계 시험
+
+같은 배치 320개에서 카메라 지연 200 ms·누락률 15%, 큐브 질량 130%·마찰 65%, 두 조건의 동시 적용을 차례로 시험한다. 실행하면 각 조건의 성공 횟수/시도 횟수를 출력한다.
+
+```bash
+stress=$(mktemp -d "$PWD/outputs/stress_XXXXXXXX")
+python -m pick_place.assess_stress --policy "$prior" --out "$stress/prior" --trials 320 --workers 4  # 이전 정책으로 세 조건 평가
+python -m pick_place.assess_stress --policy "$deployed" --out "$stress/current" --trials 320 --workers 4  # 같은 시드에서 현재 정책 평가
+```
+
+## 카메라 외부 보정 오차
+
+동일 배치 320개에서 기본 복합 조건과 외부 보정 오차가 더해진 조건을 비교한다. 추가 오차는 작업판 기준점 주위 ±1.5° 회전과 무작위 방향 6 mm 평행 이동이다.
+
+```bash
+cal=$(mktemp -d "$PWD/outputs/calibration_XXXXXXXX")
+python -m pick_place.assess_calibration --baseline "$prior" --candidate "$deployed" --out "$cal/results" --workers 4  # 두 정책의 보정 오차 민감도를 측정
+python -m pick_place.assess_calibration --baseline "$prior" --candidate "$deployed" --out "$cal/landmarks" --workers 4 --landmark-check  # 네 표시점으로 보정한 뒤 같은 배치에서 현재 정책 재평가
+python -m pick_place.assess_calibration --baseline "$prior" --candidate "$deployed" --out "$cal/installations" --workers 4 --installation-check --start-seed 1493000000  # 설치별 보정값 한 개를 고정해 8개 설치에서 각각 40회 평가
+```
+
+표시점 시험에서는 매 가상 설치에서 위치를 아는 네 점의 관측으로 회전과 평행 이동을 추정한다. 각 표시점 관측에 축별 표준편차 1 mm의 오차를 넣고, 학습에 쓰지 않은 두 점에서 위치 오차를 확인한다. 검출 지연·큐브 관측 잡음·질량·마찰과 성공 판정은 계속 적용한다.

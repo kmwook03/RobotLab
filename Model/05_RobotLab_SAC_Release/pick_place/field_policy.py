@@ -26,7 +26,8 @@ def check_detection(detection):
 
 
 class FieldPolicy:
-    def __init__(self, policy_path, *, surface_z_m):
+    def __init__(self, policy_path, *, surface_z_m, planar_calibration=None):
+        self.planar_calibration = planar_calibration
         package = Path(__file__).resolve().parents[1]
         task = yaml.safe_load((package / "config/config.yaml").read_text(encoding="utf-8"))["task"]
         spec = json.loads((package / "config/observation.json").read_text())
@@ -46,6 +47,8 @@ class FieldPolicy:
 
     def reset(self, first_detection: CubeDetection):
         check_detection(first_detection)
+        if self.planar_calibration is not None:
+            first_detection = self.planar_calibration.detection(first_detection)
         self.tracker.reset(first_detection)
         self.actor.reset()
         self.last_capture = first_detection.time
@@ -72,6 +75,8 @@ class FieldPolicy:
             if detection.time <= self.last_capture:
                 detection = None
             else:
+                if self.planar_calibration is not None:
+                    detection = self.planar_calibration.detection(detection)
                 self.last_capture = detection.time
         estimate = self.tracker.update(time_s, detection, held, grasp_point_m)
         observation = self.builder.build(

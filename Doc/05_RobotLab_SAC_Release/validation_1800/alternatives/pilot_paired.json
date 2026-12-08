@@ -1,0 +1,35 @@
+{
+  "trials": 6400,
+  "first_seed": 1443000000,
+  "last_seed": 1443006399,
+  "baseline": {
+    "wins": 5825,
+    "floor_contact_episodes": 6400,
+    "floor_contact_steps": 300435,
+    "median_success_seconds": 5.8,
+    "end_reasons": {
+      "success": 5825,
+      "timeout": 570,
+      "cube_out_of_workspace": 5
+    }
+  },
+  "candidate": {
+    "wins": 5965,
+    "floor_contact_episodes": 6400,
+    "floor_contact_steps": 273146,
+    "median_success_seconds": 5.75,
+    "end_reasons": {
+      "success": 5965,
+      "timeout": 432,
+      "cube_out_of_workspace": 3
+    }
+  },
+  "gains": 310,
+  "regressions": 170,
+  "delta_pp": 2.1875,
+  "paired_normal_95ci_pp": [
+    1.518631467413078,
+    2.8563685325869215
+  ],
+  "mcnemar_exact_p": 1.6691433159905213e-10
+}

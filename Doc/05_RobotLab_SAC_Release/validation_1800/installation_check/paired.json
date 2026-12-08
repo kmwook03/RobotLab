@@ -1,0 +1,59 @@
+{
+  "raw": 234,
+  "corrected": 305,
+  "trials": 320,
+  "rescued": 80,
+  "regressed": 9,
+  "installation_count": 8,
+  "mean_of_two_check_landmark_errors_mm_across_setups": 1.5554730284013147,
+  "by_installation": {
+    "1493000000": {
+      "raw": 36,
+      "corrected": 39,
+      "n": 40,
+      "mark_error_mm": 0.948501852136926
+    },
+    "1493000040": {
+      "raw": 22,
+      "corrected": 38,
+      "n": 40,
+      "mark_error_mm": 1.272825010943778
+    },
+    "1493000080": {
+      "raw": 39,
+      "corrected": 39,
+      "n": 40,
+      "mark_error_mm": 1.174223205930481
+    },
+    "1493000120": {
+      "raw": 32,
+      "corrected": 39,
+      "n": 40,
+      "mark_error_mm": 2.6527374408218543
+    },
+    "1493000160": {
+      "raw": 29,
+      "corrected": 39,
+      "n": 40,
+      "mark_error_mm": 1.860203477507395
+    },
+    "1493000200": {
+      "raw": 26,
+      "corrected": 38,
+      "n": 40,
+      "mark_error_mm": 1.3398086547280872
+    },
+    "1493000240": {
+      "raw": 25,
+      "corrected": 37,
+      "n": 40,
+      "mark_error_mm": 1.7812524371250373
+    },
+    "1493000280": {
+      "raw": 25,
+      "corrected": 36,
+      "n": 40,
+      "mark_error_mm": 1.4142321480169597
+    }
+  }
+}
