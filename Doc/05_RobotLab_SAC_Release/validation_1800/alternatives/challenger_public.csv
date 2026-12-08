@@ -1,0 +1,11 @@
+seed,start_x_m,start_y_m,start_yaw_deg,success,termination_reason,final_goal_status,final_goal_overrun_mm,first_goal_exit_s,stage_reached,sim_time_s,return,ik_rejected_steps,robot_floor_contact_steps,final_cube_x_m,final_cube_y_m
+0,0.3082,-0.0276,-165.2,True,success,inside,0.0,,SUCCESS,6.8,170.594,0,51,0.3861,-0.0022
+1,0.3007,0.0541,-128.1,True,success,inside,0.0,4.549999999999721,SUCCESS,7.1,169.816,0,53,0.3926,0.0029
+2,0.2857,-0.0242,113.1,True,success,inside,0.0,,SUCCESS,7.35,173.15,0,50,0.3894,-0.0004
+3,0.2751,-0.0316,108.5,True,success,inside,0.0,,SUCCESS,7.5,175.715,0,55,0.3884,-0.0033
+4,0.3266,0.0014,171.4,True,success,inside,0.0,,SUCCESS,5.1,162.356,0,17,0.3853,0.0024
+5,0.3183,0.037,5.5,True,success,inside,0.0,,SUCCESS,5.25,163.445,0,14,0.3844,-0.0031
+6,0.3023,-0.0188,-47.1,True,success,inside,0.0,4.749999999999699,SUCCESS,15.75,203.616,0,102,0.3906,0.0024
+7,0.3075,0.0477,99.2,True,success,inside,0.0,,SUCCESS,5.25,163.647,0,10,0.3876,-0.0042
+8,0.2896,0.0585,-65.3,True,success,inside,0.0,2.4999999999999463,SUCCESS,5.15,164.017,0,20,0.387,-0.001
+9,0.3222,-0.0256,37.1,True,success,inside,0.0,4.349999999999743,SUCCESS,7.0,167.977,0,50,0.3867,-0.0027

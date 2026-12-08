@@ -115,7 +115,11 @@ cal_dir=$(mktemp -d "$PWD/outputs/board_calibration_XXXXXXXX")
 
 표시점 관측에 축별 표준편차 1 mm인 잡음을 넣은 시뮬레이션에서는 같은 보정 오차 배치에서 네 점을 사용한 후 310/320이 성공했다. 보정 전은 240/320이었다. 실제 장비에서는 검사용 점에서 직접 측정한 오차를 기준으로 판단한다.
 
-4. 실제 장비에서는 다음 절의 `FieldPolicy(...)` 생성자에 `planar_calibration=PlanarCalibration.load(보정파일경로)`를 추가한다. 클래스는 `from pick_place.planar_calibration import PlanarCalibration`으로 가져온다. 변환은 배포 정책에 넣기 직전 한 번 적용한다. 같은 보정값을 ROS 발행기에서 이미 적용한 상태라면 생성자의 기본값을 사용한다. 카메라나 작업판을 옮겼다면 표시점을 다시 측정한다.
+4. 검사용 표시점에서 오차 감소를 확인한 뒤, 실습 드라이버를 시작할 터미널에서 아래 한 줄을 실행한다. 다음 절의 예제가 해당 파일을 읽는다. ROS 발행기에서 이미 같은 보정을 적용한다면 환경 변수를 비워 두어 변환이 한 번만 적용되게 한다. 카메라나 작업판을 옮겼다면 표시점을 다시 측정한다.
+
+```bash
+export ROBOTLAB_BOARD_CALIBRATION="$cal_dir/correction.json"  # 이번 설치에서 확인한 보정 파일 선택
+```
 
 ### 실물에서 카메라와 관절 관측을 같은 정책에 연결하기
 
@@ -127,8 +131,10 @@ cal_dir=$(mktemp -d "$PWD/outputs/board_calibration_XXXXXXXX")
 
 ```python
 import math
+import os
 import numpy as np
 from pick_place.field_policy import FieldPolicy
+from pick_place.planar_calibration import PlanarCalibration
 from pick_place.perception import CubeDetection
 
 def from_pose_message(msg):
@@ -140,7 +146,10 @@ def from_pose_message(msg):
     return CubeDetection(t, np.array([p.x, p.y]), yaw)
 
 def begin_trial(surface_z_m, first_pose_message):
-    field = FieldPolicy("policies/policy_best.zip", surface_z_m=surface_z_m)
+    path = os.environ.get("ROBOTLAB_BOARD_CALIBRATION")
+    correction = PlanarCalibration.load(path) if path else None
+    field = FieldPolicy("policies/policy_best.zip", surface_z_m=surface_z_m,
+                        planar_calibration=correction)
     field.reset(from_pose_message(first_pose_message))
     return field
 

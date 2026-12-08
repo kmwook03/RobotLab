@@ -1,0 +1,18 @@
+{
+  "miscalibrated_raw": {
+    "successes": 952,
+    "trials": 1280,
+    "offset_mm": 6.0,
+    "rotation_deg": 1.5,
+    "first_seed": 1503000000,
+    "policy_sha256": "77bf43e47753a0383bde6666cbee2d84e776c4964fb909b3a284edc5d91088be"
+  },
+  "miscalibrated_calibrated": {
+    "successes": 1247,
+    "trials": 1280,
+    "offset_mm": 6.0,
+    "rotation_deg": 1.5,
+    "first_seed": 1503000000,
+    "policy_sha256": "77bf43e47753a0383bde6666cbee2d84e776c4964fb909b3a284edc5d91088be"
+  }
+}
