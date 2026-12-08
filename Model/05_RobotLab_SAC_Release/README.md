@@ -1,6 +1,6 @@
 # 05 RobotLab SAC Release · 실습용 배포 모델
 
-기본 파일은 `policies/policy_best.zip`이다. 01번에서 출발해 100만 환경 스텝을 학습하고 놓을 때의 손끝 이동과 그리퍼 동작을 개선했다. 동봉 런타임의 기본 시드 평가에서 10/10, 독립 복합 시뮬레이션에서 47,266/52,160(90.62%)을 기록했다. 고정 복합 시험 320회 모두 작업판 접촉이 관측됐다. 실물 성공률과 접촉력은 아직 측정하지 않았다.
+기본 파일은 `policies/policy_best.zip`이다. 01번에서 출발해 100만 환경 스텝을 학습하고 지난 배포 정책에 카메라 촬영 시각 보정과 센서 기반 착지 오차 학습을 추가했다. 동봉 런타임의 기본 시드 평가에서 10/10, 고정 복합 시험에서 312/320, 독립 복합 시뮬레이션에서 6,192/6,400 (96.75%)을 기록했다. 고정 복합 시험 320회 모두 작업판 접촉이 관측됐다. 실물 성공률과 접촉력은 아직 측정하지 않았다.
 
 이 폴더 전체를 x86-64 Ubuntu 또는 Windows의 Ubuntu WSL에 복사한다. USB로 옮길 때도 runtime과 models를 포함한다. CPU용 Python 3.11과 추론 라이브러리가 들어 있다.
 
@@ -33,6 +33,7 @@ export MUJOCO_GL=egl
 mkdir -p outputs
 out=$(mktemp -d "$PWD/outputs/evaluation_XXXXXXXX")
 "$py" -Es -m pick_place.evaluate --policy policies/policy_best.zip --output-dir "$out"  # 시드 0~9 평가와 결과 저장
+"$py" -Es -m pick_place.check_field_replay --policy policies/policy_best.zip  # 현장 추론 함수와 시뮬레이터의 4차원 행동을 시드 0~9에서 대조
 video=$(mktemp -d "$PWD/outputs/video_XXXXXXXX")
 "$py" -Es -m pick_place.record_video --policy policies/policy_best.zip --seeds 0-9 --output "$video/simulation.mp4"  # 10회 영상 녹화
 ```
@@ -91,27 +92,41 @@ ros2 topic echo /vision/cube/pose --once  # base_link의 큐브 자세 메시지
 **실습 판정 기록** · 목표 중심 (0.390, 0.000) m, 한 변 50 mm. 회차별로 시작 XY·yaw, 집기·들기·운반·완전 해제 여부, 목표 안 연속 유지 시간과 종료 사유를 적는다. 성공 조건은 30초 이내에 큐브 밑면 전체가 목표 안에서 연속 2초 유지되는 것이다. 공식 실물 검사는 동일 설정으로 4회 진행한다.
 
 
-### 실물에서 같은 관측 이력으로 정책 호출하기
+### 실물에서 카메라와 관절 관측을 같은 정책에 연결하기
 
-아래 코드를 드라이버 초기화 시 한 번 실행한다. 시뮬레이션과 같은 순서로 정규화한 26개 센서값을 매 제어 주기에 전달한다. 이력형 정책에서는 어댑터가 이전 관측과 학습한 상태 특징을 추가한다.
+`pick_place.field_policy.FieldPolicy`는 배포 가중치에 저장된 카메라 필터 설정과 26개 관측값의 정규화 순서를 함께 불러온다. 팔이 움직인 뒤 영상이 도착해도 촬영 시각의 그리퍼 위치를 사용해 큐브 위치를 보정한다. ROS의 `/vision/cube/pose`에서 `header.frame_id`가 `base_link`인지 확인한다. 제어 시각과 영상의 `header.stamp`는 같은 기준 시계의 초로 전달한다.
+
+1. 드라이버 초기화 때 아래 함수를 정의한다. 실측 작업판 높이 `surface_z_m`는 `base_link` 기준 m다.
+2. 준비 자세에서 첫 유효한 큐브 검출로 `field.reset(...)`을 한 번 호출한다. 한 회차 동안 새 영상이 없는 제어 주기에는 `detection=None`을 전달한다.
+3. 매 50 ms마다 관절각 6개(rad), 순기구학으로 측정한 그리퍼 중심 XYZ(m), 그리퍼 열림 비율(0~1), 서보 부하로 추정한 파지 여부를 읽는다. 관절 순서는 `config/observation.json`의 `joint_order`와 같다. 이전 행동은 첫 주기에 0벡터, 이후에는 직전 제어기에 실제로 적용한 정규화 명령이다.
 
 ```python
-from stable_baselines3 import SAC
-from pick_place.sensor_history import HistoryActor
+import math
+import numpy as np
+from pick_place.field_policy import FieldPolicy
+from pick_place.perception import CubeDetection
 
-model = SAC.load("policies/policy_best.zip", device="cpu")
-history = HistoryActor(model) if model.observation_space.shape != (26,) else None
+def from_pose_message(msg):
+    if msg.header.frame_id != "base_link":
+        raise ValueError("base_link 좌표가 필요합니다")
+    t = msg.header.stamp.sec + msg.header.stamp.nanosec * 1e-9
+    p, q = msg.pose.position, msg.pose.orientation
+    yaw = math.atan2(2 * (q.w*q.z + q.x*q.y), 1 - 2 * (q.y*q.y + q.z*q.z))
+    return CubeDetection(t, np.array([p.x, p.y]), yaw)
 
-def begin_trial():
-    if history is not None:
-        history.reset()
+def begin_trial(surface_z_m, first_pose_message):
+    field = FieldPolicy("policies/policy_best.zip", surface_z_m=surface_z_m)
+    field.reset(from_pose_message(first_pose_message))
+    return field
 
-def infer_action(observation):
-    if history is not None:
-        return history(observation)
-    return model.predict(observation, deterministic=True)[0]
+def next_action(field, now_s, new_pose, joints, grasp_xyz, opening, held, applied):
+    return field.infer(
+        time_s=now_s, detection=from_pose_message(new_pose) if new_pose is not None else None,
+        joint_rad=joints, grasp_point_m=grasp_xyz, opening=opening,
+        held=held, previous_action=applied,
+    )
 ```
 
-준비 자세에서 회차 시작 시 `begin_trial()`을 한 번 호출하고, 제어 주기마다 `infer_action(observation)`을 한 번 호출한다. 출력의 앞 세 값은 제어기의 축별 이동 한도에 대한 비율이고 네 번째 값이 양수이면 그리퍼를 닫는다. 카메라 추정기와 관절 영점·좌표계는 학습 설정과 일치해야 한다. 이 예시는 센서값부터 동작 명령까지의 추론 부분이다.
+`next_action`은 네 개의 수를 반환한다. 앞 세 값은 손끝 XYZ의 한 주기 이동 한도(8, 8, 6 mm)에 대한 비율이고 네 번째 값이 양수이면 그리퍼를 닫는다. 실습 드라이버에서 관절 영점·방향과 서보 부하의 기준을 확인하고, 모터를 끈 상태에서 입력과 출력부터 기록한다. 모터 구동·비상 정지·통신 끊김 처리는 현장 드라이버가 담당한다.
 
-배포 정책 영상 경로는 `Doc/05_RobotLab_SAC_Release/recording/simulation.mp4`이다.
+배포 정책 영상 경로는 `Doc/05_RobotLab_SAC_Release/validation_1800/recording/simulation.mp4`이다.

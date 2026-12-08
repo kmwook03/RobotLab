@@ -1,0 +1,50 @@
+{
+  "normalization": "UTF-8, LF, one final newline",
+  "files": {
+    "pick_place/judge.py": {
+      "sha256_normalized_text": "ca2ff17a3e33e09370956e9db2b57aaf896680beb504114555e8ee36ad78eb52",
+      "matches_experiment": true,
+      "matches_01_repository_version": true
+    },
+    "pick_place/controller.py": {
+      "sha256_normalized_text": "d99f21071ee542ca4e0f5c778dffcf45412f0aa66e6c806cedba0dd440e4ba10",
+      "matches_experiment": true,
+      "matches_01_repository_version": false
+    },
+    "pick_place/perception.py": {
+      "sha256_normalized_text": "78d34828a5835dc622f821067684e063bf6628a87f53d096927d0b055b2f918b",
+      "matches_experiment": true,
+      "matches_01_repository_version": true
+    },
+    "pick_place/benchmark.py": {
+      "sha256_normalized_text": "b83daa535bea508fa8474ab0e734e1d9811847c8a42957d9d82f50ecc7b9b83c",
+      "matches_experiment": true,
+      "matches_01_repository_version": false
+    },
+    "pick_place/reward.py": {
+      "sha256_normalized_text": "266f37a023711a7d1da677b9a9d6efda195855236fb1574d61c31c1f38db1049",
+      "matches_experiment": true,
+      "matches_01_repository_version": false
+    },
+    "config.yaml": {
+      "sha256_normalized_text": "647e224b13d8f0fae84ac5206d0bcd05373af78e7341f4367dc65e275cef54f6",
+      "matches_experiment": true,
+      "matches_01_repository_version": false
+    },
+    "models/pick_scene.xml": {
+      "sha256_normalized_text": "c4b944bf0f84cc9d1eb7f79e036fafdb99e8df356ca7d53eca01a22da78c2797",
+      "matches_experiment": true,
+      "matches_01_repository_version": false
+    },
+    "models/robot.xml": {
+      "sha256_normalized_text": "ebbe5c3316336ec08773800ab7575a5add5ab5851983d6c2f85c4b967ce3bbb5",
+      "matches_experiment": true,
+      "matches_01_repository_version": true
+    },
+    "models/physicai_arm.xml": {
+      "sha256_normalized_text": "23d1e74632543e80fde26cfa7acaef2101f7aadd392b0334dc6e1bdffdff912c",
+      "matches_experiment": true,
+      "matches_01_repository_version": true
+    }
+  }
+}

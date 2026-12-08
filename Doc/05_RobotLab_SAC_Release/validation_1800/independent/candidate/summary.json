@@ -1,0 +1,34 @@
+{
+  "policy_sha256": "77bf43e47753a0383bde6666cbee2d84e776c4964fb909b3a284edc5d91088be",
+  "assembled_at_utc": "2026-12-08T08:19:06.026892+00:00",
+  "worker_started_at_utc": "2026-12-08T07:48:06.030682+00:00",
+  "official": {
+    "successes": 10,
+    "episodes": 10,
+    "rate": 1.0,
+    "start_seed": 0,
+    "reasons": {
+      "success": 10
+    }
+  },
+  "combined": {
+    "successes": 6192,
+    "episodes": 6400,
+    "rate": 0.9675,
+    "start_seed": 1453000000,
+    "reasons": {
+      "success": 6192,
+      "timeout": 206,
+      "cube_out_of_workspace": 2
+    }
+  },
+  "fresh_nominal": {
+    "successes": 32,
+    "episodes": 32,
+    "rate": 1.0,
+    "start_seed": 1553000000,
+    "reasons": {
+      "success": 32
+    }
+  }
+}

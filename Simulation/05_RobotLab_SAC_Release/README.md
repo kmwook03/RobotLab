@@ -12,6 +12,7 @@
 IFS= read -r -p '학습 폴더의 Windows 경로: ' sim_win
 sim=$(wslpath -u "${sim_win//\"/}")
 initial=$(realpath "$sim/../../Model/01_RobotLab_SAC_Original/policies/policy_final.zip")
+prior=$(realpath "$sim/../../Model/05_RobotLab_SAC_Release/policies/policy_release_1000.zip")
 deployed=$(realpath "$sim/../../Model/05_RobotLab_SAC_Release/policies/policy_best.zip")
 work=$(mktemp -d "$HOME/robotlab-release-XXXXXXXX")
 cp -a "$sim/." "$work/"
@@ -44,20 +45,51 @@ python -m pick_place.train_history_sac --initial "$run/initial/policy_best.zip" 
 python -m pick_place.search_release --release-motion --initial "$run/sac/policy_final.zip" --out "$run/release" --rounds 5 --seed 808 --workers 2  # 개방 시점과 손끝 이동을 보상으로 추가 탐색
 ```
 
-## 3. 평가와 녹화
+## 3. 착지 오차 학습과 카메라 보정
+
+카메라가 제공한 큐브 위치와 그리퍼 센서 이력으로 착지 오차를 예측한다. 시뮬레이터가 측정한 실제 착지점은 학습할 때 정답으로 쓴다. 실행 중에는 촬영 시각의 그리퍼 위치를 찾아 카메라 검출값을 반영하고, SAC 정책이 매 50 ms마다 손끝 XYZ 이동량과 그리퍼 개폐를 출력한다.
+
+배포 후보 9번을 재구성하려면 1단계의 작업 폴더에서 다음 명령을 실행한다. 동봉한 데이터에는 이전 정책으로 1,024회 시행해 얻은 개방 관측 1,005개가 들어 있다.
 
 ```bash
-python -m pick_place.assess_million --policy "$run/release/policy_best.zip" --out "$run/test" --workers 2  # 이번 학습 결과로 기본 10회와 복합 320회 평가
-python -m pick_place.record_video --policy "$run/release/policy_best.zip" --seeds 0-9 --output "$run/video/simulation.mp4"  # 시드 10회의 전체 동작 녹화
+mkdir -p outputs
+tune=$(mktemp -d "$PWD/outputs/fused_XXXXXXXX")
+python -m pick_place.train_paced --initial "$prior" --samples training_data/release_landings.npz --candidates training_data/fused_candidates.json --candidate-index 9 --out "$tune/selected"  # 착지 오차 회귀를 다시 학습하고 선택된 행동 가중치 재구성
 ```
 
-기존 배포 정책 영상 경로는 `Doc/05_RobotLab_SAC_Release/recording/simulation.mp4`다.
+데이터 수집과 후보 탐색까지 반복하려면 아래 명령을 사용한다. 검색은 23개 후보와 이전 정책을 같은 시작 자세에서 비교한다. 후보마다 복합 96회로 선별한 뒤, 선별 후보를 새 복합 320회와 기본 64회에서 평가한다. 전체 후보 중 9번 파일의 이름은 `candidate_009.zip`이다. 이번 배포 선정에는 별도의 개발·독립 시험도 사용했다.
+
+```bash
+python -m pick_place.measure_release --policy "$prior" --start-seed 51000000 --trials 1024 --workers 4 --out "$tune/landings.npz"  # 개방 시점 센서값과 실제 착지 오차 기록
+python -m pick_place.train_paced --initial "$prior" --samples "$tune/landings.npz" --candidates training_data/fused_candidates.json --seed 55000000 --workers 4 --out "$tune/search"  # 후보별 성공 횟수와 성공률 비교
+```
+
+## 4. 평가와 녹화
+
+```bash
+python -m pick_place.assess_million --policy "$tune/selected/policy_best.zip" --out "$tune/test" --workers 2  # 이번 학습 결과로 기본 10회와 복합 320회 평가
+python -m pick_place.record_video --policy "$tune/selected/policy_best.zip" --seeds 0-9 --output "$tune/video/simulation.mp4"  # 시드 10회의 전체 동작 녹화
+```
+
+현재 배포 정책의 시드 0~9 영상 경로는 `Doc/05_RobotLab_SAC_Release/validation_1800/recording/simulation.mp4`다.
 
 ## 추가 실험 · 카메라 오차·큐브 질량·접촉 마찰 복합 시험
 
-한 회차에 세 조건을 함께 바꾼다. 위치와 각도에 오차가 섞인 관측을 정책에 주고, 성공 여부는 시뮬레이터의 실제 큐브와 그리퍼 상태로 판정한다. 배포 정책은 고정 복합 시험에서 293/320, 별도 시드에서 47,266/52,160을 기록했다. 아래 명령은 매 회차 누적 성공/시도 횟수를 출력한다.
+한 회차에 세 조건을 함께 바꾼다. 위치와 각도에 오차가 섞인 관측을 정책에 주고, 성공 여부는 시뮬레이터의 실제 큐브와 그리퍼 상태로 판정한다. 배포 정책은 고정 복합에서 312/320, 후보 선정 후 별도 시드에서 6,192/6,400 (96.75%)을 기록했다. 아래 명령은 매 회차 누적 성공/시도 횟수를 출력한다.
 
 ```bash
 python -m pick_place.benchmark --policy "$deployed" --start-seed 1700000 --trials 320  # 기본 복합 벤치마크
 python -m pick_place.benchmark --policy "$deployed" --start-seed 1700000 --trials 10  # 빠른 검사
+```
+
+## 이전 정책과 같은 시드에서 비교하기
+
+독립 복합 시험에 사용한 시작 시드와 두 정책을 그대로 지정한다. 아래 명령에는 앞 단계에서 정의한 WSL 변수들이 필요하다. `compare_paired`는 각 시드의 질량·마찰·초기 자세를 대조하고 성공률 차이와 두 정책의 성공 여부가 달랐던 회차 수를 출력한다.
+
+```bash
+pair=$(mktemp -d "$PWD/outputs/paired_XXXXXXXX")
+python -m pick_place.assess_million --policy "$prior" --out "$pair/prior" --start-seed 1453000000 --trials 6400 --workers 4  # 이전 배포 정책 평가
+python -m pick_place.assess_million --policy "$deployed" --out "$pair/current" --start-seed 1453000000 --trials 6400 --workers 4  # 현재 배포 정책을 동일한 조건에서 평가
+python -m pick_place.compare_paired --baseline "$pair/prior" --candidate "$pair/current" --out "$pair/paired.json"  # 같은 시드끼리 성공·실패 비교
+python -m pick_place.report_regions --baseline "$pair/prior" --candidate "$pair/current" --out "$pair/regions.csv"  # 질량·마찰과 초기 위치별로 비교
 ```

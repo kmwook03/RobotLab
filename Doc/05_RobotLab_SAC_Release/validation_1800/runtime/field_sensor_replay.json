@@ -1,0 +1,18 @@
+{
+  "policy_sha256": "77bf43e47753a0383bde6666cbee2d84e776c4964fb909b3a284edc5d91088be",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "steps_with_identical_actions": 1302,
+  "successes": 10,
+  "physical_hardware": false
+}

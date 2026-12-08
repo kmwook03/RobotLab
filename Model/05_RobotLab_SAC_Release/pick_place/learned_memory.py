@@ -65,7 +65,10 @@ class LearnedMemory:
 
     def append(self,observation):
         w=self.weights
-        prior=mode_features(self.mode,self.age)
+        age = self.age
+        if self.mode >= 0 and "duration_rates" in w:
+            age *= w["duration_rates"][self.mode]
+        prior = mode_features(self.mode, age)
         if 'affine' in w:
             features=tree_features(observation,prior,w['affine'],w if 'jaw_map' in w else None,
                                    'split_distance' in w)

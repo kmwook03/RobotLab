@@ -1,0 +1,37 @@
+{
+  "candidate": "combined_fit/candidate_009.zip",
+  "sha256": "77bf43e47753a0383bde6666cbee2d84e776c4964fb909b3a284edc5d91088be",
+  "frozen_at": "2026-12-08T07:48:01.327289+00:00",
+  "test_start": 1453000000,
+  "trials": 6400,
+  "development_repeat": {
+    "policy_sha256": "77bf43e47753a0383bde6666cbee2d84e776c4964fb909b3a284edc5d91088be",
+    "combined": {
+      "wins": 497,
+      "trials": 512,
+      "start_seed": 56600000,
+      "floor_steps": 25330
+    },
+    "nominal": {
+      "wins": 95,
+      "trials": 96,
+      "start_seed": 56700000,
+      "floor_steps": 3869
+    }
+  },
+  "development_reference": {
+    "policy_sha256": "9b9c7c2d1d5ecb90d831dfcf6a8eda659156def148d79aefe8ecd338e108e262",
+    "combined": {
+      "wins": 462,
+      "trials": 512,
+      "start_seed": 56600000,
+      "floor_steps": 25021
+    },
+    "nominal": {
+      "wins": 90,
+      "trials": 96,
+      "start_seed": 56700000,
+      "floor_steps": 3699
+    }
+  }
+}

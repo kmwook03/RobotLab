@@ -1,0 +1,6 @@
+{
+ "candidate_selection": "Use development trials and public 0-9 regression only. Prefer models retaining 10/10 and the strongest combined performance over the 768-seed comparison and a further disjoint 512-seed development comparison. Check nominal performance, contact and failure counts.",
+ "development_repeat": {"compound_first_seed":56600000,"compound_trials":512,"nominal_first_seed":56700000,"nominal_trials":96},
+ "new_paired_test": {"compound_first_seed":1453000000,"compound_trials":6400,"nominal_first_seed":1553000000,"nominal_trials":32},
+ "decision": "Freeze exactly one candidate before inspecting this new test. Promote only with a positive two-sided significant paired improvement over the deployed baseline and 10/10 public nominal. Report fixed 320, contact and effect estimates separately."
+}

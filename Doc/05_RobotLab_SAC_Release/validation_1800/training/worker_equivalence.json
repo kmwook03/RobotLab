@@ -1,0 +1,17 @@
+[
+  [
+    "policy.zip",
+    true,
+    3
+  ],
+  [
+    "candidate_009.zip",
+    true,
+    3
+  ],
+  [
+    "candidate_018.zip",
+    false,
+    3
+  ]
+]

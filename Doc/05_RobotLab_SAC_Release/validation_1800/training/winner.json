@@ -1,0 +1,17 @@
+{
+  "source": "candidate_009.zip",
+  "parameters": {
+    "gain": [
+      1.0,
+      1.8
+    ],
+    "rates": {
+      "lower": 1.5,
+      "release": 1.5
+    },
+    "observer": {
+      "free_gain": 0.25,
+      "held_gain": 0.25
+    }
+  }
+}

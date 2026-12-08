@@ -1,0 +1,23 @@
+{
+  "frames": 1812,
+  "width": 800,
+  "height": 328,
+  "fps": 20.0,
+  "seconds": 90.6,
+  "trial_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "successes": 10,
+  "policy_sha256": "77bf43e47753a0383bde6666cbee2d84e776c4964fb909b3a284edc5d91088be",
+  "video_sha256": "d9d2fc903ae90bf964c8d03a37465e31bb2eebc65b9d9cbf32aad0fa189e37ba",
+  "all_frames_decoded": true
+}

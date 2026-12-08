@@ -1,0 +1,36 @@
+{
+  "policy_sha256": "9b9c7c2d1d5ecb90d831dfcf6a8eda659156def148d79aefe8ecd338e108e262",
+  "assembled_at_utc": "2026-12-08T08:22:59.983381+00:00",
+  "worker_started_at_utc": "2026-12-08T07:52:03.854909+00:00",
+  "official": {
+    "successes": 10,
+    "episodes": 10,
+    "rate": 1.0,
+    "start_seed": 0,
+    "reasons": {
+      "success": 10
+    }
+  },
+  "combined": {
+    "successes": 5820,
+    "episodes": 6400,
+    "rate": 0.909375,
+    "start_seed": 1453000000,
+    "reasons": {
+      "success": 5820,
+      "timeout": 574,
+      "cube_out_of_workspace": 4,
+      "cube_fell_off_surface": 2
+    }
+  },
+  "fresh_nominal": {
+    "successes": 30,
+    "episodes": 32,
+    "rate": 0.9375,
+    "start_seed": 1553000000,
+    "reasons": {
+      "timeout": 2,
+      "success": 30
+    }
+  }
+}
