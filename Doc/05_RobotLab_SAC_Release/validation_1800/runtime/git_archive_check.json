@@ -1,0 +1,17 @@
+{
+  "tested_git_commit": "04acdd23af487e8b9128d719ee2e951fa73fe63b",
+  "subtree": "Model/05_RobotLab_SAC_Release",
+  "runtime_parts": 7,
+  "runtime_sha256": "e5e4d3d7acfe0d2981de0e35c1651718875c4b107908a2456b3c6f857c53e382",
+  "unpacked_into_new_wsl_directory": true,
+  "standard_field_check": {
+    "wins": 10,
+    "trials": 10,
+    "matching_actions": 1302
+  },
+  "calibrated_field_check": {
+    "wins": 10,
+    "trials": 10,
+    "matching_actions": 1302
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "scores": {
+    "candidate_009.zip": {
+      "compound": {
+        "successes": 365,
+        "trials": 384,
+        "capped_overrun_mm_sum": 449.9837642415403,
+        "contact_steps": 18481
+      },
+      "nominal": {
+        "successes": 96,
+        "trials": 96,
+        "capped_overrun_mm_sum": 0.0,
+        "contact_steps": 3284
+      }
+    },
+    "fusion_06.zip": {
+      "compound": {
+        "successes": 377,
+        "trials": 384,
+        "capped_overrun_mm_sum": 147.29728046054817,
+        "contact_steps": 16969
+      },
+      "nominal": {
+        "successes": 95,
+        "trials": 96,
+        "capped_overrun_mm_sum": 1.7156087821910901,
+        "contact_steps": 3687
+      }
+    },
+    "fusion_03.zip": {
+      "compound": {
+        "successes": 367,
+        "trials": 384,
+        "capped_overrun_mm_sum": 300.90240317761607,
+        "contact_steps": 19598
+      },
+      "nominal": {
+        "successes": 95,
+        "trials": 96,
+        "capped_overrun_mm_sum": 40.0,
+        "contact_steps": 3880
+      }
+    },
+    "fusion_07.zip": {
+      "compound": {
+        "successes": 371,
+        "trials": 384,
+        "capped_overrun_mm_sum": 221.3743617803229,
+        "contact_steps": 17118
+      },
+      "nominal": {
+        "successes": 95,
+        "trials": 96,
+        "capped_overrun_mm_sum": 32.94646484182242,
+        "contact_steps": 3641
+      }
+    },
+    "fusion_12.zip": {
+      "compound": {
+        "successes": 361,
+        "trials": 384,
+        "capped_overrun_mm_sum": 698.6104810494763,
+        "contact_steps": 21325
+      },
+      "nominal": {
+        "successes": 91,
+        "trials": 96,
+        "capped_overrun_mm_sum": 134.62847278312336,
+        "contact_steps": 4479
+      }
+    }
+  },
+  "selected_in_development": "fusion_06.zip"
+}
