@@ -1,5 +1,7 @@
 # WSL 2 Ubuntu에서 모델 학습하기
 
+[05 SAC Release · 그리퍼 개방 동작 개선](05_RobotLab_SAC_Release/README.md) — 01번 기반 4차원 직접 행동 정책. 기본 10/10, 고정 복합 293/320.
+
 각 README는 Windows PowerShell에서 Ubuntu를 여는 명령부터 시작한다. 이어지는 Bash 명령은 같은 터미널에서 한 줄씩 실행한다. 꺾쇠로 표시한 Ubuntu 배포판 이름을 선택하고, Windows 탐색기에서 RobotLab\Simulation 아래 학습할 모델 폴더를 선택해 Ctrl+Shift+C로 복사한 전체 경로를 입력한다. 각 안내의 `wslpath` 명령이 `C:\...`를 `/mnt/c/...`로 변환한다. Python 3.11 가상환경은 각 작업 폴더의 .venv에 생성한다.
 
 | 단계별 안내 | 예상 시간 | 학습 범위 |

@@ -1,0 +1,37 @@
+{
+  "initial_sha256": "d7ac813fa632a64d8b0994dd226b043fbe5d1f544a97d50d8e72cfab93222dd4",
+  "candidate_sha256": "9b9c7c2d1d5ecb90d831dfcf6a8eda659156def148d79aefe8ecd338e108e262",
+  "start_seed": 885000,
+  "trials": 16,
+  "observations": 3060,
+  "action_order": [
+    "dx",
+    "dy",
+    "dz",
+    "gripper"
+  ],
+  "mean_absolute_difference": [
+    0.3033728003501892,
+    0.17453427612781525,
+    0.2586407959461212,
+    0.10581189393997192
+  ],
+  "max_absolute_difference": [
+    1.9899966716766357,
+    0.9950069189071655,
+    1.9899969100952148,
+    1.9897584915161133
+  ],
+  "observations_changed_above_1e-6": 3060,
+  "gripper_open_close_disagreements": 162,
+  "steps_in_checkpoint": 1000000,
+  "updates_in_checkpoint": 30000,
+  "actor_max_common_weight_difference": 3.9210691452026367,
+  "actor_added_parameters": [
+    "grip_transient.weight"
+  ],
+  "actor_removed_parameters": [],
+  "critic_max_common_weight_difference": 0.29168954491615295,
+  "critic_added_parameters": [],
+  "critic_removed_parameters": []
+}

@@ -1,0 +1,100 @@
+# Team 13 — Advanced Task: 단일 큐브 Pick-and-place
+# 좌표: base_link 기준, 단위 m / rad. 공통 시작·성공 조건(TERM_PROJECT.md 1.2~1.3)은 바꾸지 않는다.
+
+task:
+  model_file: pick_scene.xml
+  surface_z_m: -0.0048495945
+
+  cube:
+    half_size_m: 0.0125
+    spawn:                       # 공통 조건: 대상 큐브 중심 무작위 배치
+      x: [0.270, 0.330]
+      y: [-0.060, 0.060]
+      yaw: [-3.141592653589793, 3.141592653589793]
+    max_reset_attempts: 50
+
+  goal:                          # 공통 조건: (0.390, 0.000) 중심, 한 변 50 mm
+    center_xy: [0.390, 0.000]
+    half_size_m: 0.025
+
+  workspace:
+    eef_x: [0.20, 0.43]          # grasp point 이동 범위
+    eef_y: [-0.12, 0.12]
+    eef_z: [0.000, 0.080]
+    cube_x: [0.14, 0.50]         # 큐브 중심이 벗어나면 실패
+    cube_y: [-0.18, 0.18]
+
+  robot:
+    # 준비 자세 (빈 그리퍼, 물체와 비접촉). grasp point ≈ (0.24, 0.00, 0.06), 접근축 기울기 35°
+    ready_qpos: [-0.0031, -0.7548, 1.1268, 0.5076, 0.0, 0.6]
+    start_open: true
+
+  control:
+    frame_skip: 25               # 2 ms x 25 = 50 ms (20 Hz) -> 30 s = 600 step
+    action_scale_m: [0.008, 0.008, 0.006]
+    grasp_center_offset_local_m: [-0.008, 0.0, 0.0165]   # gripperframe -> 큐브 중심 (fixed jaw 안쪽 면 z≈0 + 반폭 12.5 + 여유 4 mm)
+    target_tilt_deg: 35.0        # 접근축의 수직 대비 기울기 (IK 2순위 목표)
+    orientation_weight: 1.0
+    roll_tracking: true          # 그리퍼가 열려 있을 때 큐브 yaw에 손목 정렬
+    ik_iterations: 30
+    ik_damping: 0.015
+    max_joint_delta_rad: 0.22
+    max_accepted_ik_error_m: 0.01
+
+  gripper:
+    open_rad: 0.60               # '완전 해제' 기준 각도
+    closed_rad: -0.10            # 닫기 명령 목표 (큐브에 막혀 이보다 덜 닫힘)
+    max_delta_rad: 0.15          # step당 그리퍼 목표 변화량
+    grasp_detect_force: 1.0      # 파지 추정 시작: 닫기 완료 후 그리퍼 서보 부하(N·m)가 이보다 큼 (한계 3.35)
+    grasp_confirm_steps: 3       #   위 조건이 연속으로 이만큼 step 유지되면 파지로 판단
+    grasp_release_force: 0.3     # 파지 추정 해제: 부하가 이보다 작아짐 (빈 그리퍼는 약 0)
+
+  perception:                    # 정책이 보는 큐브 관측 (실물 탑 카메라 흉내). 판정·보상은 실제 상태 사용
+    mode: realistic              # realistic | ideal (ideal = 실제 상태 그대로, 디버깅용)
+    camera: top_view
+    period_s: 0.10               # 검출 주기 (10 Hz)
+    latency_s: 0.10              # 촬영 -> 검출 결과 도착 지연
+    xy_noise_m: 0.002            # 검출마다 독립인 위치 노이즈 (표준편차)
+    yaw_noise_rad: 0.05          # 약 3°
+    xy_bias_m: 0.0015            # 에피소드마다 고정되는 보정 오차 (표준편차)
+    dropout: 0.05                # 보이는데도 검출을 놓칠 확률
+    min_visible_points: 3        # 윗면 5점 중 카메라에서 보여야 하는 점 수 (미만이면 가려짐)
+    age_scale_s: 1.0             # 관측의 '마지막 검출 후 경과 시간' 정규화 (이 값에서 1.0)
+
+  judge:
+    lift_height_m: 0.005         # 밑면 최저점이 작업면 위 5 mm 이상이면 '들어 올림'
+    hold_time_s: 2.0
+    time_limit_s: 30.0
+    rest_height_tolerance_m: 0.002
+    rest_speed_mps: 0.01
+    upright_cosine: 0.985        # 약 10° 이내로 면이 바닥에 닿아 있을 것
+    fall_depth_m: 0.02
+
+reward:
+  type: shaped                   # baseline | shaped  (비교실험 시 이 값만 바꿈)
+
+training:
+  total_timesteps: 1000000
+  n_envs: 8
+  seed: 13
+  device: cpu
+  learning_rate: 0.0003
+  buffer_size: 1000000
+  learning_starts: 10000
+  batch_size: 256
+  gamma: 0.99
+  tau: 0.005
+  ent_coef: auto
+  train_freq: 1
+  gradient_steps: -1             # -1 = 모은 transition 수만큼 업데이트 (n_envs=8이면 step마다 8회, 업데이트:데이터 = 1:1).
+                                 # 1이면 8 transition당 1회뿐이라 1M step에 업데이트 125k회 (학습이 매우 느림)
+  network_architecture: [256, 256]
+  log_interval: 10
+  checkpoint_frequency: 50000
+  validation_interval: 50000
+  validation_episodes: 20
+  validation_seed: 50000
+  demo_episodes: 100             # scripted 시연을 replay buffer에 미리 넣음 (0 = 끔, train.py --demo-episodes)
+
+evaluation:
+  seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]   # 제출 영상: Seed 0~9

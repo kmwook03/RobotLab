@@ -1,0 +1,19 @@
+{
+  "episodes": 10,
+  "successes": 10,
+  "success_rate": 1.0,
+  "reasons": {
+    "success": 10
+  },
+  "stages": {
+    "START": 0,
+    "GRASPED": 0,
+    "LIFTED": 0,
+    "CARRIED_TO_GOAL": 0,
+    "RELEASED_IN_GOAL": 0,
+    "SUCCESS": 10
+  },
+  "mean_success_time_s": 7.715000000000001,
+  "reward_type": "shaped",
+  "environment_version": "pick_place_v1"
+}

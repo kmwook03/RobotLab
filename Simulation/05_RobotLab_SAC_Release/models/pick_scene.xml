@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+  Advanced Task: 단일 큐브 Pick-and-place 씬.
+  week12 push_scene.xml에서 목표 큐브를 제거하고, 목표 영역(50x50 mm)과
+  시작 배치 범위를 충돌 없는 시각용 site로 표시한다.
+  좌표는 base_link(= baseframe, 월드 원점과 일치) 기준이며 단위는 m.
+-->
+<mujoco model="single_cube_pick_and_place">
+  <include file="physicai_arm.xml" />
+  <!-- 파지 안정성: elliptic 마찰 원뿔 + 높은 impratio (미끄러짐 감소) -->
+  <option cone="elliptic" impratio="10" />
+  <statistic center="0.27 0 0.25" extent="0.72" />
+  <visual>
+    <headlight diffuse="0.72 0.72 0.72" ambient="0.34 0.34 0.34" specular="0.10 0.10 0.10" />
+    <rgba haze="0.15 0.22 0.30 1" />
+    <global azimuth="140" elevation="-24" offwidth="1280" offheight="960" />
+  </visual>
+  <asset>
+    <texture type="skybox" name="sky" builtin="gradient" rgb1="0.38 0.50 0.65" rgb2="0.05 0.07 0.10" width="512" height="3072" />
+    <texture type="2d" name="work_sheet_texture" file="assets/work_sheet_black.png" />
+    <material name="checker_material" texture="work_sheet_texture" texuniform="false" texrepeat="1 1" reflectance="0.06" />
+    <material name="workstation_material" rgba="0.27 0.29 0.31 1" />
+    <!-- TODO: 조별 배정 큐브 색상으로 변경 -->
+    <material name="object_cube_material" rgba="0.10 0.75 0.20 1" />
+    <material name="black_basket_material" rgba="0.035 0.035 0.04 1" />
+    <material name="white_basket_material" rgba="0.90 0.90 0.88 1" />
+  </asset>
+  <worldbody>
+    <light pos="0.10 -0.25 1.25" dir="0.15 0.15 -1" directional="true" />
+    <light pos="0.55 0.35 0.85" dir="-0.25 -0.15 -1" directional="true" />
+
+    <body name="object_cube" pos="0.300 0.000 0.0081504055">
+      <freejoint name="object_cube_free" />
+      <geom name="object_cube_geom" type="box" size="0.0125 0.0125 0.0125" mass="0.011"
+            material="object_cube_material" friction="1.10 0.02 0.001" condim="4" />
+    </body>
+
+    <!-- 목표 영역: 중심 (0.390, 0.000), 한 변 50 mm. 큐브 밑면 전체가 들어가야 성공 -->
+    <site name="goal_region" type="box" pos="0.390 0 -0.0044" size="0.025 0.025 0.0004"
+          rgba="1.0 0.65 0.10 0.55" group="2" />
+    <!-- 시작 배치 범위(큐브 중심): X [0.270, 0.330], Y [-0.060, 0.060] -->
+    <site name="spawn_region" type="box" pos="0.300 0 -0.00445" size="0.030 0.060 0.0003"
+          rgba="0.20 0.90 0.55 0.25" group="2" />
+
+    <!-- 시연 영상용 사선 시점 카메라 -->
+    <camera name="demo_view" mode="fixed" pos="0.78 -0.40 0.42"
+            xyaxes="0.6562 0.7546 0 -0.4281 0.3723 0.8235" fovy="40" />
+  </worldbody>
+</mujoco>

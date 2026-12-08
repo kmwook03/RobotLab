@@ -1,0 +1,69 @@
+{
+  "cutoff_kst": "2026-12-08T10:00:00+09:00",
+  "completed_utc": "2026-12-08T01:01:10.220434+00:00",
+  "source": "01_RobotLab_SAC_Original",
+  "fixed_and_independent": {
+    "sha256": "9b9c7c2d1d5ecb90d831dfcf6a8eda659156def148d79aefe8ecd338e108e262",
+    "steps": 1000000,
+    "sac_updates": 30000,
+    "fixed_nominal": [
+      10,
+      10
+    ],
+    "fixed_combined": [
+      293,
+      320
+    ],
+    "disjoint_fresh_nominal": [
+      4950,
+      5216
+    ],
+    "disjoint_fresh_combined": [
+      47266,
+      52160
+    ],
+    "completed_batches": 163,
+    "batches_at_least_90_percent": 109,
+    "latest_independent_finish_utc": "2026-12-08T01:01:10.220434+00:00"
+  },
+  "overnight": {
+    "batches": 160,
+    "combined_wins": 46388,
+    "combined_trials": 51200,
+    "fresh_nominal_wins": 4858,
+    "fresh_nominal_trials": 5120,
+    "batches_at_least_90_percent": 107,
+    "sha256": "9b9c7c2d1d5ecb90d831dfcf6a8eda659156def148d79aefe8ecd338e108e262",
+    "finished": true,
+    "last_finished_at_utc": "2026-12-08T01:01:10.220434+00:00"
+  },
+  "independent_compound_at_least_90_percent": true,
+  "offline_package": {
+    "official_successes": 10,
+    "official_trials": 10,
+    "policy_sha256": "9b9c7c2d1d5ecb90d831dfcf6a8eda659156def148d79aefe8ecd338e108e262",
+    "runtime_sha256": "e5e4d3d7acfe0d2981de0e35c1651718875c4b107908a2456b3c6f857c53e382"
+  },
+  "direct_action_controls": {
+    "full_policy": [
+      10,
+      10
+    ],
+    "zero_xyz": [
+      0,
+      10
+    ],
+    "gripper_always_open": [
+      0,
+      10
+    ]
+  },
+  "video": {
+    "frames": 2053,
+    "fps": 20.0,
+    "seconds": 102.65,
+    "successes": 10,
+    "policy_sha256": "9b9c7c2d1d5ecb90d831dfcf6a8eda659156def148d79aefe8ecd338e108e262",
+    "video_sha256": "50cf30415b62f4634eaae9fa85553fd92f4399a3716c7db1445baa061ab866e4"
+  }
+}

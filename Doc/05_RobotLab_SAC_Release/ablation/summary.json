@@ -1,0 +1,29 @@
+{
+  "policy_sha256": "9b9c7c2d1d5ecb90d831dfcf6a8eda659156def148d79aefe8ecd338e108e262",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "results": {
+    "full_policy": [
+      10,
+      10
+    ],
+    "zero_xyz": [
+      0,
+      10
+    ],
+    "gripper_always_open": [
+      0,
+      10
+    ]
+  }
+}
