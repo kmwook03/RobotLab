@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 현장 실행 한 번에: 카메라 → 팔 드라이버 → 정책(01v3 v3_ft) → 기록(bag) → 회차 메뉴.
+# 현장 실행 한 번에: 카메라 → 팔 드라이버 → 정책(01v3 v3_ft) → 기록(bag) → 회차 메뉴(준비 자세·시작·정지·토크).
 #
 #   ./field_run.sh              실물 실행
 #   ./field_run.sh --dry-run    미리보기 (정책이 목표를 계산만 하고 팔은 움직이지 않음, 토크 메뉴 없음)
@@ -171,6 +171,7 @@ if $DRY; then
 fi
 cat <<'EOF'
 
+  r      준비 자세로 이동 (그리퍼 열림)
   Enter  회차 시작          s  회차 정지
   t      토크 켜기          o  토크 끄기 (팔을 받친 뒤)
   q      종료 (정지 → 토크 해제 확인 → 기록 저장)
@@ -190,6 +191,18 @@ while true; do
                 fi
             fi
             pub_bool /policy_runner/enable true && say "회차 시작 요청 (끝나면 trial finished 줄이 나옵니다)" || fail "시작 요청을 보내지 못했습니다." ;;
+        r|R)
+            if ! $DRY && ! $TORQUE; then
+                warn "토크가 꺼져 있으면 팔이 움직이지 않습니다."
+                if ask "작업 범위에 손이 없나요? 토크를 켜고 준비 자세로 옮깁니다"; then
+                    pub_bool /safety/torque_enable true && TORQUE=true && say "토크 켜짐" || { fail "토크 명령을 보내지 못했습니다."; continue; }
+                else
+                    continue
+                fi
+            fi
+            if $DRY; then warn "미리보기 모드에서는 팔을 옮기지 않습니다."; continue; fi
+            say "준비 자세로 옮깁니다 (최대 8초)."
+            ( source "$ROOT/field_setup.bash" 01v3 >/dev/null && python "$ROOT/ready_pose.py" ) 2>&1 | sed 's/^/    /' ;;
         s|S)
             pub_bool /policy_runner/enable false && say "정지 요청" || fail "정지 요청을 보내지 못했습니다." ;;
         t|T)
@@ -202,6 +215,6 @@ while true; do
                 pub_bool /safety/torque_enable false && TORQUE=false && say "토크 해제" || fail "토크 명령을 보내지 못했습니다."
             fi ;;
         q|Q) cleanup ;;
-        *) echo "  Enter, s, t, o, q 중 하나" ;;
+        *) echo "  r, Enter, s, t, o, q 중 하나" ;;
     esac
 done

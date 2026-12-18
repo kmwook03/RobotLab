@@ -1,7 +1,7 @@
 """준비 자세로 이동 (현장 보조 스크립트, 정책 코드와 별개).
 
-    source ~/RobotLab/field_setup.bash 01 && python ~/RobotLab/ready_pose.py   # 01
-    source ~/RobotLab/field_setup.bash 02 && python ~/RobotLab/ready_pose.py   # 02
+    source ~/1218/field_setup.bash 01v3 && python ~/1218/ready_pose.py   # 최종 모델 01v3
+    (field_run.sh 메뉴의 r이 같은 일을 한다)
 
 현재 폴더의 robot_params.yaml(부호·영점)과 config(ready_qpos, gripper.open_rad)로 실물 목표를 계산해
 /joint_targets에 20 Hz로 계속 보낸다. 드라이버는 목표가 0.3 s 끊기면 그 자리에서 멈추므로 한 번 보내기로는
@@ -31,7 +31,7 @@ def main() -> int:
         config_path = here / "config.yaml"
     params_path = here / "robot_params.yaml"
     if not config_path.exists() or not params_path.exists():
-        print(f"config 또는 robot_params.yaml이 없다: {here} (field_setup.bash 01|02로 시작)")
+        print(f"config 또는 robot_params.yaml이 없다: {here} (field_setup.bash 01v3으로 시작)")
         return 1
     params = yaml.safe_load(params_path.read_text())["/**"]["ros__parameters"]
     task = yaml.safe_load(config_path.read_text())["task"]
@@ -53,7 +53,7 @@ def main() -> int:
     while time.time() < end:
         rclpy.spin_once(node, timeout_sec=0.05)
     if "running" in status:
-        print("회차가 진행 중이다. C에서 enable false로 멈춘 뒤 다시 실행한다.")
+        print("회차가 진행 중이다. 회차를 멈춘 뒤(field_run.sh의 s) 다시 실행한다.")
         rclpy.shutdown()
         return 1
     if len(now) < 6:
