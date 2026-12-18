@@ -10,7 +10,7 @@
 # set -u는 쓰지 않는다: ROS setup.bash가 정의 안 된 변수를 참조한다.
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
-DRY=false; BAG=true
+DRY=false; BAG=true; TORQUE=false   # TORQUE: 이 스크립트에서 토크를 켰는지 (드라이버는 토크를 끈 채 시작한다)
 for arg in "$@"; do
     case "$arg" in
         --dry-run) DRY=true ;;
@@ -181,17 +181,25 @@ while true; do
     read -r -p "> " cmd || cleanup
     case "$cmd" in
         "")
-            pub_bool /policy_runner/enable true && say "회차 시작 요청" || fail "시작 요청을 보내지 못했습니다." ;;
+            if ! $DRY && ! $TORQUE; then
+                warn "토크가 꺼져 있으면 팔이 움직이지 않고 30초 뒤 시간 초과로 끝납니다."
+                if ask "팔이 준비 자세이고, 그리퍼가 열렸고, 작업 범위에 손이 없나요? 토크를 켜고 시작합니다"; then
+                    pub_bool /safety/torque_enable true && TORQUE=true && say "토크 켜짐" || { fail "토크 명령을 보내지 못했습니다."; continue; }
+                else
+                    continue
+                fi
+            fi
+            pub_bool /policy_runner/enable true && say "회차 시작 요청 (끝나면 trial finished 줄이 나옵니다)" || fail "시작 요청을 보내지 못했습니다." ;;
         s|S)
             pub_bool /policy_runner/enable false && say "정지 요청" || fail "정지 요청을 보내지 못했습니다." ;;
         t|T)
             if $DRY; then warn "미리보기 모드에서는 토크를 켜지 않습니다."; continue; fi
             if ask "팔이 준비 자세이고, 그리퍼가 열렸고, 작업 범위에 손이 없나요?"; then
-                pub_bool /safety/torque_enable true && say "토크 켜짐" || fail "토크 명령을 보내지 못했습니다."
+                pub_bool /safety/torque_enable true && TORQUE=true && say "토크 켜짐" || fail "토크 명령을 보내지 못했습니다."
             fi ;;
         o|O)
             if ask "팔을 받쳤나요? 토크를 끕니다"; then
-                pub_bool /safety/torque_enable false && say "토크 해제" || fail "토크 명령을 보내지 못했습니다."
+                pub_bool /safety/torque_enable false && TORQUE=false && say "토크 해제" || fail "토크 명령을 보내지 못했습니다."
             fi ;;
         q|Q) cleanup ;;
         *) echo "  Enter, s, t, o, q 중 하나" ;;
