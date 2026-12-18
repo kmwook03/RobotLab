@@ -3,7 +3,7 @@
     python -m pick_place.train --run-name ppo_s1
     python -m pick_place.train --run-name smoke --steps 50000 --validation-interval 20000      # 동작 확인
     python -m pick_place.train --run-name ppo_s1_ft --init outputs/ppo_s1/ppo_final.zip --steps 10000000 --start-progress 0.6
-    python -m pick_place.train --run-name v3_ft --init-actor ../../Model/01v2_RobotLab_PPO/policies/ppo_s1_policy_final.zip \
+    python -m pick_place.train --run-name v3_ft --init-actor ../../Unused/Model/01v2_RobotLab_PPO/policies/ppo_s1_policy_final.zip \
         --start-progress 0.3 --steps 20000000 --learning-rate 0.0001 0.00003
 
 정책은 5차원 행동(EE xyz 이동, 손목 yaw 이동, 그리퍼 개폐)을 직접 출력하고 IK가 추종한다. 규칙 기반 제어기,

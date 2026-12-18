@@ -1,0 +1,135 @@
+[INFO] [1797073762.723315290] [policy_runner]: 처짐 보정: gain=0.30, 상한 5.7°
+[INFO] [1797073762.747815529] [policy_runner]: policy=policies/policy_z12_router90.zip dry_run=False targets -> /joint_targets (joint_state) rate=20 Hz
+[INFO] [1797073824.466648309] [policy_runner]: trial started hold_lift_x=False
+[INFO] [1797073824.523841037] [policy_runner]: t=  0.0s cube=(0.394,-0.006) age=0.08s held=False load=0.00 ik_rejected=False phase=hover hand_xz_mm=(185.4,17.9) raw_dx_mm=7.96 applied_dx_mm=7.96 x_hold=False
+[INFO] [1797073825.459342288] [policy_runner]: t=  1.0s cube=(0.394,-0.006) age=0.08s held=False load=-0.36 ik_rejected=False phase=hover hand_xz_mm=(233.3,27.5) raw_dx_mm=7.96 applied_dx_mm=7.96 x_hold=False
+[INFO] [1797073826.459285790] [policy_runner]: t=  2.0s cube=(0.394,-0.006) age=0.13s held=False load=-0.36 ik_rejected=False phase=hover hand_xz_mm=(294.6,31.2) raw_dx_mm=7.96 applied_dx_mm=7.96 x_hold=False
+[INFO] [1797073826.505968537] [policy_runner]: trial finished: success after 41 steps (0 overruns); holding the last target
+[ERROR] [1797073839.325163286] [policy_runner]: cannot start: cube detection age 10.206 s (카메라와 이 PC의 시계가 맞는지, 또는 camera_stamp:=receipt 사용을 확인)
+[INFO] [1797073912.818553015] [policy_runner]: trial started hold_lift_x=False
+[WARN] [1797073912.848468201] [policy_runner]: control loop paused 86350 ms
+[INFO] [1797073912.875072560] [policy_runner]: t=  0.0s cube=(0.295,0.002) age=0.08s held=False load=-0.36 ik_rejected=False phase=hover hand_xz_mm=(240.9,56.9) raw_dx_mm=7.96 applied_dx_mm=7.96 x_hold=False
+[INFO] [1797073913.810770265] [policy_runner]: t=  1.0s cube=(0.295,0.002) age=0.13s held=False load=-0.36 ik_rejected=False phase=hover hand_xz_mm=(278.2,32.0) raw_dx_mm=7.96 applied_dx_mm=7.96 x_hold=False
+[INFO] [1797073914.463934630] [policy_runner]: t=  1.6s cube=(0.294,0.002) age=0.08s held=False load=-0.36 ik_rejected=False phase=descend hand_xz_mm=(290.5,52.6) raw_dx_mm=2.48 applied_dx_mm=2.48 x_hold=False
+[INFO] [1797073914.815153759] [policy_runner]: t=  2.0s cube=(0.295,0.002) age=0.08s held=False load=-0.36 ik_rejected=False phase=descend hand_xz_mm=(295.7,52.9) raw_dx_mm=-2.64 applied_dx_mm=-2.64 x_hold=False
+[INFO] [1797073915.659427976] [policy_runner]: t=  2.8s cube=(0.295,0.002) age=0.08s held=False load=-0.36 ik_rejected=False phase=close hand_xz_mm=(297.4,11.7) raw_dx_mm=0.13 applied_dx_mm=0.13 x_hold=False
+[INFO] [1797073915.808586676] [policy_runner]: t=  3.0s cube=(0.295,0.002) age=0.08s held=False load=1.40 ik_rejected=False phase=close hand_xz_mm=(299.2,7.8) raw_dx_mm=0.11 applied_dx_mm=0.11 x_hold=False
+[INFO] [1797073916.417006585] [policy_runner]: t=  3.6s cube=(0.294,-0.001) age=0.08s held=True load=1.84 ik_rejected=False phase=lift hand_xz_mm=(304.3,12.6) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797073916.610401495] [policy_runner]: t=  3.8s cube=(0.292,-0.002) age=0.08s held=True load=1.84 ik_rejected=False phase=lift hand_xz_mm=(303.2,15.3) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797073916.809372865] [policy_runner]: t=  4.0s cube=(0.284,-0.002) age=0.08s held=True load=1.84 ik_rejected=False phase=lift hand_xz_mm=(295.1,19.6) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797073917.007985724] [policy_runner]: t=  4.2s cube=(0.275,-0.005) age=0.13s held=True load=1.84 ik_rejected=False phase=lift hand_xz_mm=(285.8,26.6) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797073917.208711056] [policy_runner]: t=  4.4s cube=(0.265,-0.007) age=0.08s held=True load=1.84 ik_rejected=False phase=lift hand_xz_mm=(275.7,32.6) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797073917.417098088] [policy_runner]: t=  4.6s cube=(0.255,-0.010) age=0.12s held=True load=1.84 ik_rejected=False phase=lift hand_xz_mm=(265.0,39.2) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797073917.618786341] [policy_runner]: t=  4.8s cube=(0.243,-0.013) age=0.08s held=True load=1.84 ik_rejected=False phase=carry hand_xz_mm=(253.6,44.9) raw_dx_mm=3.10 applied_dx_mm=3.10 x_hold=False
+[INFO] [1797073917.816701154] [policy_runner]: t=  5.0s cube=(0.236,-0.012) age=0.08s held=True load=1.84 ik_rejected=False phase=carry hand_xz_mm=(247.5,45.3) raw_dx_mm=3.10 applied_dx_mm=3.10 x_hold=False
+[INFO] [1797073918.809334229] [policy_runner]: t=  6.0s cube=(0.249,0.009) age=0.08s held=True load=1.84 ik_rejected=False phase=carry hand_xz_mm=(265.4,30.2) raw_dx_mm=3.10 applied_dx_mm=3.10 x_hold=False
+[INFO] [1797073919.808543101] [policy_runner]: t=  7.0s cube=(0.292,0.004) age=0.13s held=True load=1.84 ik_rejected=False phase=carry hand_xz_mm=(309.7,34.2) raw_dx_mm=3.10 applied_dx_mm=3.10 x_hold=False
+[INFO] [1797073920.809525872] [policy_runner]: t=  8.0s cube=(0.335,0.005) age=0.08s held=True load=1.84 ik_rejected=False phase=carry hand_xz_mm=(348.5,33.9) raw_dx_mm=3.10 applied_dx_mm=3.10 x_hold=False
+[INFO] [1797073921.159035297] [policy_runner]: t=  8.3s cube=(0.349,0.005) age=0.08s held=True load=1.84 ik_rejected=False phase=lower hand_xz_mm=(360.5,33.0) raw_dx_mm=7.96 applied_dx_mm=7.96 x_hold=False
+[INFO] [1797073921.709284549] [policy_runner]: t=  8.9s cube=(0.378,0.005) age=0.08s held=True load=1.84 ik_rejected=False phase=release hand_xz_mm=(389.1,5.7) raw_dx_mm=-0.72 applied_dx_mm=-0.72 x_hold=False
+[INFO] [1797073921.808066524] [policy_runner]: t=  9.0s cube=(0.378,0.005) age=0.13s held=False load=1.24 ik_rejected=False phase=release hand_xz_mm=(393.0,5.2) raw_dx_mm=-0.72 applied_dx_mm=-0.72 x_hold=False
+[INFO] [1797073922.017717770] [policy_runner]: t=  9.2s cube=(0.391,0.007) age=0.08s held=False load=-3.32 ik_rejected=False phase=retreat hand_xz_mm=(392.6,3.9) raw_dx_mm=-7.96 applied_dx_mm=-7.96 x_hold=False
+[INFO] [1797073922.810584944] [policy_runner]: t= 10.0s cube=(0.394,0.008) age=0.08s held=False load=-0.36 ik_rejected=False phase=retreat hand_xz_mm=(374.8,44.4) raw_dx_mm=-7.96 applied_dx_mm=-7.96 x_hold=False
+[INFO] [1797073923.814932208] [policy_runner]: t= 11.0s cube=(0.393,0.008) age=0.08s held=False load=-0.36 ik_rejected=False phase=retreat hand_xz_mm=(340.6,83.7) raw_dx_mm=-7.96 applied_dx_mm=-7.96 x_hold=False
+[INFO] [1797073924.409107800] [policy_runner]: trial finished: success after 232 steps (0 overruns); holding the last target
+[INFO] [1797074091.327025666] [policy_runner]: trial started hold_lift_x=False
+[WARN] [1797074091.349102984] [policy_runner]: control loop paused 166950 ms
+[INFO] [1797074091.370253414] [policy_runner]: t=  0.0s cube=(0.226,-0.040) age=0.08s held=False load=-0.36 ik_rejected=False phase=hover hand_xz_mm=(239.2,55.4) raw_dx_mm=-7.96 applied_dx_mm=-7.96 x_hold=False
+[INFO] [1797074092.314435297] [policy_runner]: t=  1.0s cube=(0.225,-0.040) age=0.08s held=False load=-0.36 ik_rejected=False phase=hover hand_xz_mm=(230.6,54.8) raw_dx_mm=-7.51 applied_dx_mm=-7.51 x_hold=False
+[INFO] [1797074093.310500270] [policy_runner]: t=  2.0s cube=(0.226,-0.041) age=0.08s held=False load=-0.36 ik_rejected=False phase=hover hand_xz_mm=(220.9,43.6) raw_dx_mm=2.25 applied_dx_mm=2.25 x_hold=False
+[INFO] [1797074093.661248767] [policy_runner]: t=  2.3s cube=(0.225,-0.041) age=0.08s held=False load=-0.36 ik_rejected=False phase=descend hand_xz_mm=(223.3,49.5) raw_dx_mm=0.80 applied_dx_mm=0.80 x_hold=False
+[INFO] [1797074094.317779380] [policy_runner]: t=  3.0s cube=(0.225,-0.041) age=0.08s held=False load=-0.36 ik_rejected=False phase=descend hand_xz_mm=(223.7,44.8) raw_dx_mm=0.06 applied_dx_mm=0.06 x_hold=False
+[INFO] [1797074094.858101975] [policy_runner]: t=  3.5s cube=(0.225,-0.041) age=0.08s held=False load=-0.36 ik_rejected=False phase=close hand_xz_mm=(223.6,9.7) raw_dx_mm=-0.01 applied_dx_mm=-0.01 x_hold=False
+[INFO] [1797074095.308862222] [policy_runner]: t=  4.0s cube=(0.224,-0.040) age=0.13s held=True load=3.44 ik_rejected=False phase=close hand_xz_mm=(220.1,9.0) raw_dx_mm=-0.01 applied_dx_mm=-0.01 x_hold=False
+[INFO] [1797074095.608174400] [policy_runner]: t=  4.3s cube=(0.224,-0.040) age=0.08s held=True load=1.76 ik_rejected=False phase=lift hand_xz_mm=(218.4,14.0) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797074095.722592839] [policy_runner]: t=  4.4s cube=(0.224,-0.039) age=0.08s held=True load=1.76 ik_rejected=False phase=lift hand_xz_mm=(218.1,13.7) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797074095.908598849] [policy_runner]: t=  4.6s cube=(0.220,-0.040) age=0.13s held=True load=1.76 ik_rejected=False phase=lift hand_xz_mm=(213.0,19.3) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797074096.109394029] [policy_runner]: t=  4.8s cube=(0.213,-0.041) age=0.08s held=True load=1.76 ik_rejected=False phase=lift hand_xz_mm=(206.0,26.5) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797074096.319544260] [policy_runner]: t=  5.0s cube=(0.204,-0.043) age=0.08s held=True load=1.76 ik_rejected=False phase=lift hand_xz_mm=(195.6,30.5) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797074096.508598079] [policy_runner]: t=  5.2s cube=(0.201,-0.044) age=0.08s held=True load=1.76 ik_rejected=False phase=lift hand_xz_mm=(192.2,34.4) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797074096.721003286] [policy_runner]: t=  5.4s cube=(0.203,-0.045) age=0.08s held=True load=1.76 ik_rejected=False phase=lift hand_xz_mm=(196.1,39.4) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797074096.857944437] [policy_runner]: t=  5.5s cube=(0.208,-0.046) age=0.07s held=True load=1.76 ik_rejected=False phase=carry hand_xz_mm=(201.9,48.8) raw_dx_mm=3.10 applied_dx_mm=3.10 x_hold=False
+[INFO] [1797074097.310345585] [policy_runner]: t=  6.0s cube=(0.222,-0.042) age=0.08s held=True load=1.76 ik_rejected=False phase=carry hand_xz_mm=(219.8,54.3) raw_dx_mm=3.10 applied_dx_mm=3.10 x_hold=False
+[INFO] [1797074098.320710905] [policy_runner]: t=  7.0s cube=(0.261,0.011) age=0.13s held=True load=1.76 ik_rejected=False phase=carry hand_xz_mm=(265.3,23.1) raw_dx_mm=3.10 applied_dx_mm=3.10 x_hold=False
+[INFO] [1797074099.311704878] [policy_runner]: t=  8.0s cube=(0.312,0.002) age=0.08s held=True load=1.76 ik_rejected=False phase=carry hand_xz_mm=(313.3,33.2) raw_dx_mm=3.10 applied_dx_mm=3.10 x_hold=False
+[INFO] [1797074100.309484993] [policy_runner]: t=  9.0s cube=(0.353,0.006) age=0.13s held=True load=1.76 ik_rejected=False phase=carry hand_xz_mm=(352.3,30.7) raw_dx_mm=3.10 applied_dx_mm=3.10 x_hold=False
+[INFO] [1797074100.413510320] [policy_runner]: t=  9.1s cube=(0.357,0.007) age=0.08s held=True load=1.76 ik_rejected=False phase=lower hand_xz_mm=(355.8,30.4) raw_dx_mm=7.96 applied_dx_mm=7.96 x_hold=False
+[INFO] [1797074100.958206923] [policy_runner]: t=  9.6s cube=(0.384,0.006) age=0.08s held=True load=1.76 ik_rejected=False phase=release hand_xz_mm=(385.2,4.8) raw_dx_mm=-0.72 applied_dx_mm=-0.72 x_hold=False
+[INFO] [1797074101.259252806] [policy_runner]: t=  9.9s cube=(0.395,0.008) age=0.08s held=False load=-3.40 ik_rejected=False phase=retreat hand_xz_mm=(388.5,7.2) raw_dx_mm=-7.96 applied_dx_mm=-7.96 x_hold=False
+[INFO] [1797074101.312375949] [policy_runner]: t= 10.0s cube=(0.396,0.009) age=0.08s held=False load=-3.64 ik_rejected=False phase=retreat hand_xz_mm=(387.2,6.5) raw_dx_mm=-7.96 applied_dx_mm=-7.96 x_hold=False
+[INFO] [1797074102.320615162] [policy_runner]: t= 11.0s cube=(0.403,0.008) age=0.13s held=False load=-0.36 ik_rejected=False phase=retreat hand_xz_mm=(335.4,26.3) raw_dx_mm=-7.96 applied_dx_mm=-7.96 x_hold=False
+[INFO] [1797074103.321566931] [policy_runner]: t= 12.0s cube=(0.403,0.008) age=0.08s held=False load=-0.36 ik_rejected=False phase=retreat hand_xz_mm=(247.4,34.9) raw_dx_mm=-7.96 applied_dx_mm=-7.96 x_hold=False
+[INFO] [1797074104.058991075] [policy_runner]: t= 12.7s cube=(0.403,0.008) age=0.13s held=False load=-0.36 ik_rejected=False phase=hover hand_xz_mm=(204.6,29.5) raw_dx_mm=7.96 applied_dx_mm=7.96 x_hold=False
+[INFO] [1797074104.310203074] [policy_runner]: t= 13.0s cube=(0.403,0.008) age=0.13s held=False load=-0.36 ik_rejected=False phase=hover hand_xz_mm=(201.5,30.8) raw_dx_mm=7.96 applied_dx_mm=7.96 x_hold=False
+[INFO] [1797074105.322593406] [policy_runner]: t= 14.0s cube=(0.403,0.008) age=0.08s held=False load=-0.36 ik_rejected=False phase=hover hand_xz_mm=(253.5,45.0) raw_dx_mm=7.96 applied_dx_mm=7.96 x_hold=False
+[INFO] [1797074106.317244620] [policy_runner]: t= 15.0s cube=(0.403,0.008) age=0.07s held=False load=-0.36 ik_rejected=False phase=hover hand_xz_mm=(316.3,30.4) raw_dx_mm=7.96 applied_dx_mm=7.96 x_hold=False
+[INFO] [1797074106.359759698] [policy_runner]: t= 15.0s cube=(0.403,0.008) age=0.08s held=False load=-0.36 ik_rejected=False phase=descend hand_xz_mm=(319.6,29.8) raw_dx_mm=6.72 applied_dx_mm=6.72 x_hold=False
+[INFO] [1797074107.325519833] [policy_runner]: t= 16.0s cube=(0.403,0.008) age=0.08s held=False load=-0.20 ik_rejected=False phase=descend hand_xz_mm=(362.1,3.0) raw_dx_mm=6.72 applied_dx_mm=6.72 x_hold=False
+[INFO] [1797074108.312703530] [policy_runner]: t= 17.0s cube=(0.404,0.008) age=0.13s held=False load=-0.24 ik_rejected=False phase=descend hand_xz_mm=(392.7,3.0) raw_dx_mm=6.72 applied_dx_mm=6.72 x_hold=False
+[INFO] [1797074108.714076727] [policy_runner]: t= 17.4s cube=(0.405,0.008) age=0.08s held=False load=-0.20 ik_rejected=False phase=close hand_xz_mm=(398.3,4.6) raw_dx_mm=0.03 applied_dx_mm=0.03 x_hold=False
+[WARN] [1797074109.007011483] [policy_runner]: control step took 59 ms (period 50)
+[WARN] [1797074109.070166313] [policy_runner]: control step took 60 ms (period 50)
+[WARN] [1797074109.126274574] [policy_runner]: control step took 53 ms (period 50)
+[WARN] [1797074109.176372084] [policy_runner]: control step took 47 ms (period 50)
+[WARN] [1797074109.228503569] [policy_runner]: control step took 50 ms (period 50)
+[INFO] [1797074109.321937728] [policy_runner]: t= 18.0s cube=(0.407,0.008) age=0.33s held=True load=1.80 ik_rejected=False phase=close hand_xz_mm=(415.3,25.7) raw_dx_mm=0.04 applied_dx_mm=0.04 x_hold=False
+[WARN] [1797074109.458355624] [policy_runner]: control step took 60 ms (period 50)
+[INFO] [1797074109.517479917] [policy_runner]: t= 18.1s cube=(0.407,0.008) age=0.14s held=True load=1.76 ik_rejected=True phase=lift hand_xz_mm=(415.8,23.2) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[WARN] [1797074109.518337905] [policy_runner]: control step took 58 ms (period 50)
+[INFO] [1797074109.574350193] [policy_runner]: t= 18.2s cube=(0.407,0.008) age=0.20s held=True load=1.76 ik_rejected=True phase=lift hand_xz_mm=(415.4,22.7) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[WARN] [1797074109.575281657] [policy_runner]: control step took 55 ms (period 50)
+[WARN] [1797074109.702136205] [policy_runner]: control step took 54 ms (period 50)
+[INFO] [1797074109.752593891] [policy_runner]: t= 18.4s cube=(0.405,0.010) age=0.19s held=True load=1.76 ik_rejected=True phase=lift hand_xz_mm=(413.3,30.5) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[WARN] [1797074109.753462024] [policy_runner]: control step took 50 ms (period 50)
+[WARN] [1797074109.804456244] [policy_runner]: control step took 49 ms (period 50)
+[WARN] [1797074109.854829446] [policy_runner]: control step took 48 ms (period 50)
+[WARN] [1797074109.903826366] [policy_runner]: control step took 47 ms (period 50)
+[INFO] [1797074109.926450779] [policy_runner]: t= 18.6s cube=(0.406,0.010) age=0.14s held=True load=1.76 ik_rejected=False phase=lift hand_xz_mm=(414.9,36.7) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[WARN] [1797074109.996242210] [policy_runner]: control step took 48 ms (period 50)
+[WARN] [1797074110.045543943] [policy_runner]: control step took 47 ms (period 50)
+[WARN] [1797074110.097499452] [policy_runner]: control step took 49 ms (period 50)
+[INFO] [1797074110.149319051] [policy_runner]: t= 18.8s cube=(0.401,0.011) age=0.18s held=True load=1.76 ik_rejected=True phase=lift hand_xz_mm=(409.3,35.0) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[WARN] [1797074110.150193904] [policy_runner]: control step took 51 ms (period 50)
+[WARN] [1797074110.200443165] [policy_runner]: control step took 48 ms (period 50)
+[WARN] [1797074110.257045686] [policy_runner]: control step took 54 ms (period 50)
+[INFO] [1797074110.310181437] [policy_runner]: t= 19.0s cube=(0.394,0.011) age=0.33s held=True load=1.76 ik_rejected=False phase=lift hand_xz_mm=(401.5,29.7) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797074110.518177625] [policy_runner]: t= 19.2s cube=(0.391,0.009) age=0.53s held=True load=1.76 ik_rejected=False phase=lift hand_xz_mm=(398.4,28.3) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[WARN] [1797074110.706684476] [policy_runner]: control step took 58 ms (period 50)
+[INFO] [1797074110.765068353] [policy_runner]: t= 19.4s cube=(0.400,0.009) age=0.74s held=True load=1.76 ik_rejected=True phase=lift hand_xz_mm=(407.2,41.1) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[WARN] [1797074110.765949446] [policy_runner]: control step took 57 ms (period 50)
+[WARN] [1797074110.819063628] [policy_runner]: control step took 50 ms (period 50)
+[INFO] [1797074110.839181535] [policy_runner]: t= 19.5s cube=(0.403,0.009) age=0.85s held=True load=1.76 ik_rejected=False phase=carry hand_xz_mm=(410.4,48.7) raw_dx_mm=-3.10 applied_dx_mm=-3.10 x_hold=False
+[INFO] [1797074111.350696349] [policy_runner]: t= 20.0s cube=(0.384,0.002) age=0.43s held=True load=1.76 ik_rejected=True phase=carry hand_xz_mm=(389.0,29.7) raw_dx_mm=3.10 applied_dx_mm=3.10 x_hold=False
+[WARN] [1797074111.351613316] [policy_runner]: control step took 54 ms (period 50)
+[WARN] [1797074111.413145486] [policy_runner]: control step took 60 ms (period 50)
+[WARN] [1797074111.459535191] [policy_runner]: control step took 44 ms (period 50)
+[WARN] [1797074111.508481901] [policy_runner]: control step took 47 ms (period 50)
+[WARN] [1797074112.046532877] [policy_runner]: control step took 49 ms (period 50)
+[WARN] [1797074112.096760729] [policy_runner]: control step took 48 ms (period 50)
+[WARN] [1797074112.147006470] [policy_runner]: control step took 48 ms (period 50)
+[WARN] [1797074112.196575446] [policy_runner]: control step took 47 ms (period 50)
+[INFO] [1797074112.312668515] [policy_runner]: t= 21.0s cube=(0.388,0.008) age=0.23s held=True load=1.76 ik_rejected=False phase=lower hand_xz_mm=(393.2,23.9) raw_dx_mm=-0.19 applied_dx_mm=-0.19 x_hold=False
+[INFO] [1797074112.959211631] [policy_runner]: t= 21.6s cube=(0.388,0.005) age=0.88s held=True load=1.76 ik_rejected=False phase=release hand_xz_mm=(393.5,24.2) raw_dx_mm=-0.70 applied_dx_mm=-0.70 x_hold=False
+[INFO] [1797074113.259583244] [policy_runner]: t= 21.9s cube=(0.388,0.005) age=1.18s held=False load=-3.40 ik_rejected=False phase=retreat hand_xz_mm=(384.7,24.1) raw_dx_mm=-7.96 applied_dx_mm=-7.96 x_hold=False
+[INFO] [1797074113.313172326] [policy_runner]: t= 22.0s cube=(0.388,0.005) age=1.23s held=False load=-3.64 ik_rejected=False phase=retreat hand_xz_mm=(384.9,25.3) raw_dx_mm=-7.96 applied_dx_mm=-7.96 x_hold=False
+[INFO] [1797074114.312822853] [policy_runner]: t= 23.0s cube=(0.366,-0.004) age=0.08s held=False load=-0.36 ik_rejected=False phase=retreat hand_xz_mm=(337.7,60.5) raw_dx_mm=-7.96 applied_dx_mm=-7.96 x_hold=False
+[INFO] [1797074115.310612309] [policy_runner]: t= 24.0s cube=(0.364,-0.003) age=0.08s held=False load=-0.36 ik_rejected=False phase=retreat hand_xz_mm=(246.2,49.2) raw_dx_mm=-7.96 applied_dx_mm=-7.96 x_hold=False
+[INFO] [1797074116.059067606] [policy_runner]: t= 24.7s cube=(0.364,-0.003) age=0.08s held=False load=-0.36 ik_rejected=False phase=hover hand_xz_mm=(195.0,24.4) raw_dx_mm=7.96 applied_dx_mm=7.96 x_hold=False
+[INFO] [1797074116.309036000] [policy_runner]: t= 25.0s cube=(0.364,-0.003) age=0.08s held=False load=-0.28 ik_rejected=False phase=hover hand_xz_mm=(204.1,24.9) raw_dx_mm=7.96 applied_dx_mm=7.96 x_hold=False
+[INFO] [1797074117.315213234] [policy_runner]: t= 26.0s cube=(0.364,-0.004) age=0.08s held=False load=-0.28 ik_rejected=False phase=hover hand_xz_mm=(268.0,38.1) raw_dx_mm=7.96 applied_dx_mm=7.96 x_hold=False
+[INFO] [1797074118.310062085] [policy_runner]: t= 27.0s cube=(0.364,-0.004) age=0.13s held=False load=-0.28 ik_rejected=False phase=hover hand_xz_mm=(323.1,33.0) raw_dx_mm=7.96 applied_dx_mm=7.96 x_hold=False
+[INFO] [1797074118.358481668] [policy_runner]: t= 27.0s cube=(0.364,-0.004) age=0.13s held=False load=-0.28 ik_rejected=False phase=descend hand_xz_mm=(327.4,34.4) raw_dx_mm=6.72 applied_dx_mm=6.72 x_hold=False
+[INFO] [1797074119.012407111] [policy_runner]: t= 27.7s cube=(0.368,-0.006) age=0.08s held=False load=-0.20 ik_rejected=False phase=close hand_xz_mm=(367.8,6.6) raw_dx_mm=-0.08 applied_dx_mm=-0.08 x_hold=False
+[INFO] [1797074119.308796475] [policy_runner]: t= 28.0s cube=(0.373,-0.010) age=0.08s held=False load=3.32 ik_rejected=False phase=close hand_xz_mm=(372.3,10.5) raw_dx_mm=-0.14 applied_dx_mm=-0.14 x_hold=False
+[INFO] [1797074119.758764622] [policy_runner]: t= 28.4s cube=(0.376,-0.012) age=0.08s held=True load=1.80 ik_rejected=False phase=lift hand_xz_mm=(370.3,9.8) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797074119.923682763] [policy_runner]: t= 28.6s cube=(0.376,-0.013) age=0.08s held=True load=1.80 ik_rejected=False phase=lift hand_xz_mm=(367.5,11.5) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797074120.117613204] [policy_runner]: t= 28.8s cube=(0.372,-0.013) age=0.08s held=True load=1.80 ik_rejected=False phase=lift hand_xz_mm=(361.5,18.0) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797074120.333901389] [policy_runner]: t= 29.0s cube=(0.361,-0.013) age=0.08s held=True load=1.80 ik_rejected=False phase=lift hand_xz_mm=(352.5,22.4) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797074120.507029798] [policy_runner]: t= 29.2s cube=(0.350,-0.014) age=0.13s held=True load=1.80 ik_rejected=False phase=lift hand_xz_mm=(342.0,25.5) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797074120.710907602] [policy_runner]: t= 29.4s cube=(0.335,-0.016) age=0.13s held=True load=1.80 ik_rejected=False phase=lift hand_xz_mm=(330.2,25.7) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797074120.909209331] [policy_runner]: t= 29.6s cube=(0.322,-0.017) age=0.17s held=True load=1.80 ik_rejected=False phase=lift hand_xz_mm=(316.9,25.4) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797074121.124100946] [policy_runner]: t= 29.8s cube=(0.307,-0.020) age=0.13s held=True load=1.80 ik_rejected=False phase=lift hand_xz_mm=(303.4,25.3) raw_dx_mm=-1.35 applied_dx_mm=-1.35 x_hold=False
+[INFO] [1797074121.208789263] [policy_runner]: t= 29.9s cube=(0.300,-0.020) age=0.13s held=True load=1.80 ik_rejected=False phase=carry hand_xz_mm=(296.6,25.2) raw_dx_mm=3.10 applied_dx_mm=3.10 x_hold=False
+[INFO] [1797074121.310547645] [policy_runner]: t= 30.0s cube=(0.291,-0.022) age=0.13s held=True load=1.80 ik_rejected=False phase=carry hand_xz_mm=(289.0,25.3) raw_dx_mm=3.10 applied_dx_mm=3.10 x_hold=False
+[INFO] [1797074121.355434535] [policy_runner]: trial finished: timeout after 601 steps (30 overruns); holding the last target
+[WARN] [1797074574.845626304] [policy_runner]: stopped: shutdown

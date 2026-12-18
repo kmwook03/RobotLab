@@ -1,0 +1,9 @@
+[INFO] [1797599609.720713032] [policy_runner]: 처짐 보정: gain=0.30, 상한 5.7°
+[INFO] [1797599609.745719365] [policy_runner]: policy=../../Model/01v3_RobotLab_PPO/policies/v3_ft_policy_final.zip dry_run=True targets -> /policy_runner/joint_targets_preview (joint_state) rate=20 Hz
+[INFO] [1797599621.872873499] [policy_runner]: trial started
+[INFO] [1797599622.856815298] [policy_runner]: t=  1.0s cube=(0.389,-0.014) age=0.11s held=False load=-0.32 ik_rejected=False
+[INFO] [1797599623.854291652] [policy_runner]: t=  2.0s cube=(0.389,-0.014) age=0.06s held=False load=-0.32 ik_rejected=False
+[INFO] [1797599624.852144436] [policy_runner]: t=  3.0s cube=(0.389,-0.014) age=0.06s held=False load=-0.32 ik_rejected=False
+[INFO] [1797599625.855026435] [policy_runner]: t=  4.0s cube=(0.387,-0.015) age=0.05s held=False load=-0.32 ik_rejected=False
+[WARN] [1797599626.546490719] [policy_runner]: stopped: operator
+[WARN] [1797599629.267652183] [policy_runner]: stopped: shutdown

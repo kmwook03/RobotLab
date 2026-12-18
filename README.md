@@ -1,5 +1,7 @@
 # RobotLab · SO-101 단일 큐브 Pick-and-place
 
+> **최종 모델 (2026-12-18): 01v3 · `v3_ft`** — 정책 `Model/01v3_RobotLab_PPO/policies/v3_ft_policy_final.zip`, 코드 `Simulation/01v3_RobotLab_PPO/`, 현장 실행 `./field_run.sh`. 아래 01~05 안내의 폴더는 `Unused/`로 옮겼다.
+
 참가자 · 김민욱, 정지인, 황진섭
 
 무작위 위치와 방향으로 놓인 25 mm 큐브를 SO-101 로봇팔로 집어 50 mm 정사각형 안에 내려놓는다. MuJoCo에서 SAC(stable-baselines3)로 팔의 행동을 학습한다. 실물에서는 상단 카메라의 YOLO 검출을 로봇 기준 좌표로 변환하고, 학습된 정책이 손끝 이동과 그리퍼 개폐를 결정한다. 실물 한 회차를 진행할 때는 [ONESHOT 실행 순서](ONESHOT.md)를 사용한다.

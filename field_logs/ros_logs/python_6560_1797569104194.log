@@ -1,0 +1,3 @@
+[INFO] [1797569110.482040058] [policy_runner]: 처짐 보정: gain=0.30, 상한 5.7°
+[INFO] [1797569110.503710970] [policy_runner]: policy=policies/asym_s13_v4l_policy_best.zip dry_run=True targets -> /policy_runner/joint_targets_preview (joint_state) rate=20 Hz
+[WARN] [1797569480.254722178] [policy_runner]: stopped: shutdown

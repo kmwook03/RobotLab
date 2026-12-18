@@ -1,0 +1,12 @@
+[INFO] [1796817091.690112097] [policy_runner]: policy=/home/wen/RobotLab/Doc/05_RobotLab_SAC_Curriculum/policies/asym_s13_v1_policy_best.zip dry_run=True targets -> /policy_runner/joint_targets_preview (joint_state) rate=20 Hz
+[ERROR] [1796817102.318619244] [policy_runner]: cannot start: joint state outside the model joint range
+[WARN] [1796817107.259302390] [policy_runner]: stopped: operator
+[INFO] [1796817191.071057098] [policy_runner]: trial started
+[INFO] [1796817192.052027236] [policy_runner]: t=  1.0s cube=(0.300,0.000) age=0.18s held=False load=-0.08 ik_rejected=False
+[INFO] [1796817193.050648731] [policy_runner]: t=  2.0s cube=(0.300,0.000) age=0.18s held=False load=-0.08 ik_rejected=False
+[INFO] [1796817194.051355100] [policy_runner]: t=  3.0s cube=(0.300,0.000) age=0.18s held=False load=-0.08 ik_rejected=False
+[INFO] [1796817195.047149822] [policy_runner]: t=  4.0s cube=(0.300,0.000) age=0.18s held=False load=-0.08 ik_rejected=False
+[INFO] [1796817196.051858576] [policy_runner]: t=  5.0s cube=(0.300,0.000) age=0.18s held=False load=-0.08 ik_rejected=False
+[INFO] [1796817197.051096473] [policy_runner]: t=  6.0s cube=(0.300,0.000) age=0.18s held=False load=-0.08 ik_rejected=False
+[WARN] [1796817197.054861987] [policy_runner]: stopped: operator
+[WARN] [1796818016.930164830] [policy_runner]: stopped: shutdown

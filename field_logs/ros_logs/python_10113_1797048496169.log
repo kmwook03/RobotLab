@@ -1,0 +1,62 @@
+[INFO] [1797048496.424950370] [arm_driver]: publishing gripper (id 6) Present Load as effort
+[WARN] [1797048496.425774193] [arm_driver]: Servo torque disabled on startup
+[WARN] [1797048556.986430989] [arm_driver]: Servo torque enabled; current pose is the initial hold target
+[WARN] [1797048668.745455605] [arm_driver]: Servo torque disabled
+[WARN] [1797048719.303318958] [arm_driver]: Servo torque enabled; current pose is the initial hold target
+[WARN] [1797048750.771517426] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048751.239406968] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797048751.772032116] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048752.792014209] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048753.811551143] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048754.811382591] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048755.831825463] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048756.851415360] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048757.870952041] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048758.871919417] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048759.892091151] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048760.911381557] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048761.931526764] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048762.952500979] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048763.954368215] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048764.971424854] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048765.973487583] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048766.993923711] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048767.994726674] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048769.011394957] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048770.011720280] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048771.015158206] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048772.013001948] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048773.032635089] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048774.052903858] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048775.052268527] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048776.072572275] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048777.073188392] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048778.073158898] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048779.091238062] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048780.091945383] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048781.117186250] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048782.131658213] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048783.152866462] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048784.171784493] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048785.172240389] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048786.192095046] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048787.191367241] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048788.191650560] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048789.192197116] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048790.211841820] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048791.231327387] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048792.231203852] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048793.231913325] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048794.251684947] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048795.251721385] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048796.271380270] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048797.272539323] [arm_driver]: 그리퍼 부하 읽기 실패: load read failed (result=0, error=32)
+[WARN] [1797048797.383959192] [arm_driver]: Servo torque disabled
+[WARN] [1797048957.341705594] [arm_driver]: Servo torque enabled; current pose is the initial hold target
+[WARN] [1797048996.497548609] [arm_driver]: Servo torque disabled
+[WARN] [1797049016.280964782] [arm_driver]: Servo torque enabled; current pose is the initial hold target
+[WARN] [1797049037.377736644] [arm_driver]: Servo torque disabled
+[WARN] [1797049052.401064380] [arm_driver]: Servo torque enabled; current pose is the initial hold target
+[WARN] [1797049084.412807040] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797049111.042412265] [arm_driver]: Servo torque disabled
+[WARN] [1797049177.606847975] [arm_driver]: Servo torque disabled on shutdown

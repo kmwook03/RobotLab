@@ -1,0 +1,4 @@
+[INFO] [1796815255.932238235] [policy_runner]: policy=/home/wen/RobotLab/Doc/05_RobotLab_SAC_Curriculum/policies/asym_s13_v1_policy_best.zip dry_run=False targets -> /joint_targets (joint_state) rate=20 Hz
+[INFO] [1796815262.997871850] [policy_runner]: trial started
+[WARN] [1796815263.033444402] [policy_runner]: stopped: joint state is stale (received 0.151 s ago, header.stamp 0.153 s old)
+[WARN] [1796815338.933057368] [policy_runner]: stopped: shutdown

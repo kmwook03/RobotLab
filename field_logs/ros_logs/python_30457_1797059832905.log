@@ -1,0 +1,9 @@
+[INFO] [1797059839.346660865] [policy_runner]: policy=policies/asym_s13_v4l_policy_best.zip dry_run=True targets -> /policy_runner/joint_targets_preview (joint_state) rate=20 Hz
+[INFO] [1797059890.189116296] [policy_runner]: trial started
+[INFO] [1797059891.159644111] [policy_runner]: t=  1.0s cube=(0.297,0.003) age=0.08s held=False load=0.00 ik_rejected=False
+[INFO] [1797059892.158179910] [policy_runner]: t=  2.0s cube=(0.297,0.003) age=0.09s held=False load=0.00 ik_rejected=False
+[INFO] [1797059893.159910943] [policy_runner]: t=  3.0s cube=(0.297,0.003) age=0.09s held=False load=0.00 ik_rejected=False
+[INFO] [1797059894.161274345] [policy_runner]: t=  4.0s cube=(0.298,0.003) age=0.08s held=False load=0.00 ik_rejected=False
+[INFO] [1797059895.159585143] [policy_runner]: t=  5.0s cube=(0.297,0.003) age=0.09s held=False load=0.00 ik_rejected=False
+[WARN] [1797059895.432928999] [policy_runner]: stopped: operator
+[WARN] [1797059921.494331988] [policy_runner]: stopped: shutdown

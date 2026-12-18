@@ -1,0 +1,4 @@
+[INFO] [1797055922.574932709] [policy_runner]: policy=policies/policy_z12_router90.zip dry_run=True targets -> /policy_runner/joint_targets_preview (joint_state) rate=20 Hz
+[ERROR] [1797055953.515972736] [policy_runner]: cannot start: gripper must start open (q=0.034 rad, need >= 0.500)
+[WARN] [1797055988.232764604] [policy_runner]: stopped: operator
+[WARN] [1797056020.293000140] [policy_runner]: stopped: shutdown

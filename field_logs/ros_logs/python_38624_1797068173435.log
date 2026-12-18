@@ -1,0 +1,42 @@
+[INFO] [1797068173.689237744] [arm_driver]: publishing gripper (id 6) Present Load as effort
+[WARN] [1797068173.690060851] [arm_driver]: Servo torque disabled on startup
+[WARN] [1797068193.522134152] [arm_driver]: 토크가 꺼져 있어 IK 목표를 실행하지 않습니다.
+[WARN] [1797068195.542753060] [arm_driver]: 토크가 꺼져 있어 IK 목표를 실행하지 않습니다.
+[WARN] [1797068197.561093693] [arm_driver]: 토크가 꺼져 있어 IK 목표를 실행하지 않습니다.
+[WARN] [1797068199.561525429] [arm_driver]: 토크가 꺼져 있어 IK 목표를 실행하지 않습니다.
+[WARN] [1797068252.187467736] [arm_driver]: Servo torque enabled; current pose is the initial hold target
+[WARN] [1797068266.787380340] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797068329.206306831] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797068366.601173585] [arm_driver]: Servo torque disabled
+[WARN] [1797068372.614327118] [arm_driver]: Servo torque enabled; current pose is the initial hold target
+[WARN] [1797068395.486274274] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797068455.280104940] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797068470.701685561] [arm_driver]: Servo torque disabled
+[WARN] [1797068489.473852448] [arm_driver]: Servo torque enabled; current pose is the initial hold target
+[WARN] [1797068497.126914615] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797068547.919400143] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797068786.569283455] [arm_driver]: Servo torque disabled
+[WARN] [1797070523.287003327] [arm_driver]: Servo torque enabled; current pose is the initial hold target
+[WARN] [1797070544.706779410] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797070635.141412464] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797070727.725996053] [arm_driver]: Servo torque disabled
+[WARN] [1797070799.325535671] [arm_driver]: Servo torque enabled; current pose is the initial hold target
+[WARN] [1797070827.266633617] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797070883.203196159] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797070936.839619625] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797070959.464727603] [arm_driver]: Servo torque disabled
+[WARN] [1797070971.020670694] [arm_driver]: 토크가 꺼져 있어 IK 목표를 실행하지 않습니다.
+[WARN] [1797070973.040353019] [arm_driver]: 토크가 꺼져 있어 IK 목표를 실행하지 않습니다.
+[WARN] [1797070975.040944728] [arm_driver]: 토크가 꺼져 있어 IK 목표를 실행하지 않습니다.
+[WARN] [1797070977.041729981] [arm_driver]: 토크가 꺼져 있어 IK 목표를 실행하지 않습니다.
+[WARN] [1797070984.114165194] [arm_driver]: Servo torque enabled; current pose is the initial hold target
+[WARN] [1797070998.846940796] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797071018.642082949] [arm_driver]: Servo torque disabled
+[WARN] [1797071027.674376401] [arm_driver]: Servo torque enabled; current pose is the initial hold target
+[WARN] [1797071047.646938830] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797071073.441034010] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797071108.590553591] [arm_driver]: Servo torque disabled
+[WARN] [1797071123.348623233] [arm_driver]: Servo torque enabled; current pose is the initial hold target
+[WARN] [1797071138.027352641] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797071174.560180182] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797071562.879030393] [arm_driver]: Servo torque disabled on shutdown

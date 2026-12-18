@@ -1,0 +1,12 @@
+[INFO] [1797049597.318806335] [policy_runner]: policy=policies/asym_s13_v4l_policy_best.zip dry_run=False targets -> /joint_targets (joint_state) rate=20 Hz
+[INFO] [1797049620.860644917] [policy_runner]: trial started
+[INFO] [1797049621.826042305] [policy_runner]: t=  1.0s cube=(0.291,-0.001) age=0.10s held=False load=-0.28 ik_rejected=False
+[INFO] [1797049622.831231517] [policy_runner]: t=  2.0s cube=(0.291,-0.002) age=0.10s held=False load=2.24 ik_rejected=False
+[INFO] [1797049623.825550828] [policy_runner]: t=  3.0s cube=(0.284,0.022) age=0.15s held=False load=1.32 ik_rejected=False
+[INFO] [1797049624.826073936] [policy_runner]: t=  4.0s cube=(0.284,0.022) age=1.15s held=False load=-0.40 ik_rejected=False
+[INFO] [1797049625.829835986] [policy_runner]: t=  5.0s cube=(0.284,0.022) age=2.15s held=False load=-0.36 ik_rejected=False
+[INFO] [1797049626.826117126] [policy_runner]: t=  6.0s cube=(0.284,0.022) age=3.15s held=False load=-0.36 ik_rejected=False
+[INFO] [1797049627.825524470] [policy_runner]: t=  7.0s cube=(0.284,0.022) age=4.15s held=False load=-0.36 ik_rejected=False
+[WARN] [1797049628.770996618] [policy_runner]: stopped: no cube detection for 5.0 s
+[WARN] [1797049710.181903283] [policy_runner]: stopped: operator
+[WARN] [1797049713.268710411] [policy_runner]: stopped: shutdown

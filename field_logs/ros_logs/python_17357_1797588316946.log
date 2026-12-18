@@ -1,0 +1,9 @@
+[INFO] [1797588317.217890399] [arm_driver]: publishing gripper (id 6) Present Load as effort
+[WARN] [1797588317.219589344] [arm_driver]: Servo torque disabled on startup
+[WARN] [1797588324.625261556] [arm_driver]: 토크가 꺼져 있어 IK 목표를 실행하지 않습니다.
+[WARN] [1797588326.643509824] [arm_driver]: 토크가 꺼져 있어 IK 목표를 실행하지 않습니다.
+[WARN] [1797588328.662846969] [arm_driver]: 토크가 꺼져 있어 IK 목표를 실행하지 않습니다.
+[WARN] [1797588330.662938347] [arm_driver]: 토크가 꺼져 있어 IK 목표를 실행하지 않습니다.
+[WARN] [1797588353.775764204] [arm_driver]: Servo torque enabled; current pose is the initial hold target
+[WARN] [1797588360.849305904] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797588871.131333660] [arm_driver]: Servo torque disabled on shutdown

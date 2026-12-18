@@ -1,0 +1,7 @@
+[INFO] [1797059467.884519315] [policy_runner]: policy=policies/asym_s13_v4l_policy_best.zip dry_run=True targets -> /policy_runner/joint_targets_preview (joint_state) rate=20 Hz
+[INFO] [1797059476.386046276] [policy_runner]: trial started
+[INFO] [1797059477.391604887] [policy_runner]: t=  1.0s cube=(0.297,0.003) age=0.07s held=False load=0.36 ik_rejected=False
+[INFO] [1797059478.392043545] [policy_runner]: t=  2.0s cube=(0.297,0.003) age=0.07s held=False load=0.36 ik_rejected=False
+[INFO] [1797059479.396388026] [policy_runner]: t=  3.0s cube=(0.297,0.003) age=0.06s held=False load=0.36 ik_rejected=False
+[WARN] [1797059480.035989061] [policy_runner]: stopped: joint state is stale (received 0.186 s ago, header.stamp 0.188 s old)
+[WARN] [1797059615.148474301] [policy_runner]: stopped: shutdown

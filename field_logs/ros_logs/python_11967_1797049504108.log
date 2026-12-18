@@ -1,0 +1,13 @@
+[INFO] [1797049509.816590199] [policy_runner]: policy=policies/asym_s13_v4l_policy_best.zip dry_run=True targets -> /policy_runner/joint_targets_preview (joint_state) rate=20 Hz
+[INFO] [1797049516.660716226] [policy_runner]: trial started
+[INFO] [1797049517.635042057] [policy_runner]: t=  1.0s cube=(0.292,-0.001) age=0.15s held=False load=-0.24 ik_rejected=False
+[INFO] [1797049518.626060011] [policy_runner]: t=  2.0s cube=(0.293,-0.001) age=0.10s held=False load=-0.24 ik_rejected=False
+[INFO] [1797049519.623879149] [policy_runner]: t=  3.0s cube=(0.292,-0.001) age=0.10s held=False load=-0.24 ik_rejected=False
+[INFO] [1797049520.628718196] [policy_runner]: t=  4.0s cube=(0.291,-0.002) age=0.10s held=False load=-0.24 ik_rejected=False
+[INFO] [1797049521.626618617] [policy_runner]: t=  5.0s cube=(0.291,-0.001) age=0.15s held=False load=-0.24 ik_rejected=False
+[INFO] [1797049522.628841999] [policy_runner]: t=  6.0s cube=(0.292,-0.001) age=0.05s held=False load=-0.24 ik_rejected=False
+[INFO] [1797049523.630901570] [policy_runner]: t=  7.0s cube=(0.292,-0.002) age=0.10s held=False load=-0.24 ik_rejected=False
+[INFO] [1797049524.628752390] [policy_runner]: t=  8.0s cube=(0.292,-0.001) age=0.10s held=False load=-0.24 ik_rejected=False
+[INFO] [1797049525.626713516] [policy_runner]: t=  9.0s cube=(0.292,-0.001) age=0.09s held=False load=-0.24 ik_rejected=False
+[WARN] [1797049525.732492923] [policy_runner]: stopped: operator
+[WARN] [1797049546.954262887] [policy_runner]: stopped: shutdown

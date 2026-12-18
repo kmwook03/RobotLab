@@ -1,0 +1,18 @@
+[INFO] [1797067791.459171326] [policy_runner]: policy=policies/asym_s13_v4l_policy_best.zip dry_run=False targets -> /joint_targets (joint_state) rate=20 Hz
+[INFO] [1797067860.792600219] [policy_runner]: trial started
+[INFO] [1797067861.768307360] [policy_runner]: t=  1.0s cube=(0.306,0.003) age=0.10s held=False load=-0.36 ik_rejected=False
+[INFO] [1797067862.766221886] [policy_runner]: t=  2.0s cube=(0.306,0.003) age=0.05s held=False load=-0.24 ik_rejected=False
+[INFO] [1797067863.765463446] [policy_runner]: t=  3.0s cube=(0.311,0.004) age=0.05s held=False load=2.32 ik_rejected=False
+[INFO] [1797067864.765280614] [policy_runner]: t=  4.0s cube=(0.319,0.005) age=0.06s held=False load=0.76 ik_rejected=False
+[INFO] [1797067865.765725329] [policy_runner]: t=  5.0s cube=(0.319,0.007) age=0.10s held=False load=-3.04 ik_rejected=False
+[INFO] [1797067866.768190547] [policy_runner]: t=  6.0s cube=(0.321,0.007) age=0.05s held=False load=2.08 ik_rejected=False
+[INFO] [1797067867.765991180] [policy_runner]: t=  7.0s cube=(0.330,0.035) age=0.05s held=False load=-1.20 ik_rejected=False
+[INFO] [1797067868.766702083] [policy_runner]: t=  8.0s cube=(0.331,0.036) age=0.06s held=False load=-0.24 ik_rejected=False
+[INFO] [1797067869.767144174] [policy_runner]: t=  9.0s cube=(0.332,0.048) age=0.10s held=False load=-0.28 ik_rejected=False
+[INFO] [1797067870.767143781] [policy_runner]: t= 10.0s cube=(0.335,0.052) age=0.95s held=False load=-0.32 ik_rejected=False
+[INFO] [1797067871.767202816] [policy_runner]: t= 11.0s cube=(0.335,0.052) age=1.95s held=False load=-0.32 ik_rejected=False
+[INFO] [1797067872.767908886] [policy_runner]: t= 12.0s cube=(0.335,0.052) age=2.95s held=False load=-0.28 ik_rejected=False
+[INFO] [1797067873.767214960] [policy_runner]: t= 13.0s cube=(0.335,0.052) age=3.95s held=False load=-0.28 ik_rejected=False
+[INFO] [1797067874.766839896] [policy_runner]: t= 14.0s cube=(0.335,0.052) age=4.95s held=False load=-0.28 ik_rejected=False
+[WARN] [1797067874.910880896] [policy_runner]: stopped: no cube detection for 5.0 s
+[WARN] [1797067926.609920289] [policy_runner]: stopped: shutdown

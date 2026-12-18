@@ -1,0 +1,3 @@
+[INFO] [1797046645.503000282] [policy_runner]: policy=policies/asym_s13_v4l_policy_best.zip dry_run=True targets -> /policy_runner/joint_targets_preview (joint_state) rate=20 Hz
+[WARN] [1797046664.378158765] [policy_runner]: stopped: operator
+[WARN] [1797046735.003624904] [policy_runner]: stopped: shutdown

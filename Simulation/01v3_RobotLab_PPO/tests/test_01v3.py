@@ -187,7 +187,7 @@ def test_letting_go_over_the_goal_has_no_reward_valley():
     assert stage_value(held)[0] - 1.5 < stage_value(falling)[0] < stage_value(landed)[0]
 
 
-PPO_S1_ACTOR = (Path(__file__).resolve().parents[3] / "Model" / "01v2_RobotLab_PPO" / "policies"
+PPO_S1_ACTOR = (Path(__file__).resolve().parents[3] / "Unused" / "Model" / "01v2_RobotLab_PPO" / "policies"
                 / "ppo_s1_policy_final.zip")
 
 

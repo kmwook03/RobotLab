@@ -1,0 +1,19 @@
+[INFO] [1797569816.211176238] [arm_driver]: publishing gripper (id 6) Present Load as effort
+[WARN] [1797569816.212033805] [arm_driver]: Servo torque disabled on startup
+[WARN] [1797569918.596772365] [arm_driver]: Servo torque enabled; current pose is the initial hold target
+[WARN] [1797569940.306825437] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797569968.842630610] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797569992.374571181] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797570151.440190362] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797570247.187813941] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797570304.587944351] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797570319.058893275] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797570367.187620336] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797570875.627008173] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797570926.566926001] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797570960.067095970] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797570985.366473918] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797571136.006705341] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797571515.919014401] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797571542.307131638] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797573164.925103442] [arm_driver]: Servo torque disabled on shutdown

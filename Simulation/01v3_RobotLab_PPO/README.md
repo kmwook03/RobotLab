@@ -140,12 +140,12 @@
 이 폴더에서 `.venv`를 만들고 `requirements.txt`를 설치한 뒤 실행한다. GPU PC(RTX 5070, 24스레드) 기준이다.
 
 ```bash
-python -m pick_place.train --run-name v3_regrasp --init ../../Model/01v3_RobotLab_PPO/policies/v3_release_ppo_final.zip \
+python -m pick_place.train --run-name v3_regrasp --init ../../Unused/Model/01v3_RobotLab_PPO/policies/v3_release_ppo_final.zip \
     --start-progress 0.6 --steps 10000000 --learning-rate 0.0001 0.00003 --device cuda   # 다시 집기 수정 이어 학습 (약 1시간)
 python -m pick_place.train --run-name v3_release --init ../../Model/01v3_RobotLab_PPO/policies/v3_ft_ppo_final.zip \
     --start-progress 0.6 --steps 10000000 --learning-rate 0.0001 0.00003 --device cuda   # 놓기 수정 이어 학습 (약 1시간)
 python -m pick_place.train --run-name v3_ft \
-    --init-actor ../../Model/01v2_RobotLab_PPO/policies/ppo_s1_policy_final.zip \
+    --init-actor ../../Unused/Model/01v2_RobotLab_PPO/policies/ppo_s1_policy_final.zip \
     --start-progress 0.3 --steps 20000000 --learning-rate 0.0001 0.00003 \
     --device cuda                                                              # 01v2 actor에서 이어 학습 (약 2시간)
 python -m pick_place.evaluate --run v3_ft --model final --seeds 0-99 --jobs 8  # 평가

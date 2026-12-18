@@ -1,0 +1,17 @@
+# 실물 정책과 관절 점검에 사용하는 파라미터 — 이 Jetson의 SO-101 + so101_driver용 시작값.
+# 실물_운용_가이드.md 4절 순서로 확인하며 고친다. (so101_driver joints.yaml이 이미 sign·zero_offset을 적용한 뒤의 값 기준)
+/**:
+  ros__parameters:
+    # so101_driver joints.yaml의 이름이 정책 모델 이름·순서와 같다.
+    joint_names: [shoulder_pan, shoulder_lift, elbow_flex, wrist_flex, wrist_roll, gripper]
+    joint_signs: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]      # q_sim = sign × q_real + offset  (4.4절에서 확인)
+    # 팔 관절 영점(앞 5개)은 python -m pick_place.zero_calibrate(칸 꼭짓점 터치, 실물_운용_가이드 4.5)가 이 줄을 고친다.
+    # 그리퍼 영점(마지막): 2026-12-09 이 팔 실측(02와 같은 값). 실물은 25 mm 큐브를 +0.219 rad에서 쥐므로(시뮬레이션 −0.097)
+    # −0.27이면 닫기 목표 sim −0.10 → 실물 +0.17 (접촉보다 0.05 rad), 열림 sim 0.60 → 실물 0.87. 2026-12-12 실물 01 회차에 사용.
+    joint_offsets: [-0.1071, 0.0590, -0.0504, 0.1341, 0.2242, -0.2700]
+    # pick_place.arm_driver_load가 그리퍼 Present Load 원시값(0.1% 단위, ±1000)을 effort로 보낸다.
+    gripper_load_source: effort
+    # effort 단위 → N·m. 4.6절 실측 (2026-12-09): 큐브를 쥐면 effort +192, 열린 빈 그리퍼 −36 (STS 원시값).
+    # 실물은 닫는 방향 부하가 +, 시뮬레이션은 −라서 음수. 쥠 +1.92 N·m (기준 1.0 초과), 빈 그리퍼 −0.36 N·m.
+    gripper_load_scale: -0.01
+    target_message: joint_state                      # so101_driver는 /joint_targets JointState(name+position)

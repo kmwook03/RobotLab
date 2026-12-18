@@ -1,0 +1,4 @@
+[INFO] [1797060266.811042086] [policy_runner]: policy=policies/policy_z12_router90.zip dry_run=True targets -> /policy_runner/joint_targets_preview (joint_state) rate=20 Hz
+[ERROR] [1797060313.155423928] [policy_runner]: cannot start: joint state outside the model joint range
+[WARN] [1797060320.043898866] [policy_runner]: stopped: operator
+[WARN] [1797060386.465741413] [policy_runner]: stopped: shutdown

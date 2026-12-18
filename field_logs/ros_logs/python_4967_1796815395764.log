@@ -1,0 +1,13 @@
+[INFO] [1796815402.242613509] [policy_runner]: policy=/home/wen/RobotLab/Doc/05_RobotLab_SAC_Curriculum/policies/asym_s13_v1_policy_best.zip dry_run=False targets -> /joint_targets (joint_state) rate=20 Hz
+[INFO] [1796815407.016627292] [policy_runner]: trial started
+[INFO] [1796815408.002662533] [policy_runner]: t=  1.0s cube=(0.310,-0.028) age=0.19s held=False load=-3.35 ik_rejected=False
+[INFO] [1796815409.001813795] [policy_runner]: t=  2.0s cube=(0.310,-0.028) age=1.19s held=False load=-0.01 ik_rejected=False
+[INFO] [1796815410.001042350] [policy_runner]: t=  3.0s cube=(0.313,-0.030) age=0.21s held=False load=-0.00 ik_rejected=False
+[INFO] [1796815411.004077068] [policy_runner]: t=  4.0s cube=(0.313,-0.030) age=1.21s held=False load=-0.00 ik_rejected=False
+[INFO] [1796815412.002338387] [policy_runner]: t=  5.0s cube=(0.313,-0.031) age=0.22s held=False load=-0.00 ik_rejected=False
+[INFO] [1796815413.004484303] [policy_runner]: t=  6.0s cube=(0.313,-0.031) age=1.22s held=False load=-0.00 ik_rejected=False
+[INFO] [1796815414.004479292] [policy_runner]: t=  7.0s cube=(0.313,-0.031) age=2.22s held=False load=-0.00 ik_rejected=False
+[INFO] [1796815415.000849904] [policy_runner]: t=  8.0s cube=(0.313,-0.031) age=3.22s held=False load=-0.00 ik_rejected=False
+[INFO] [1796815416.001124283] [policy_runner]: t=  9.0s cube=(0.313,-0.031) age=4.22s held=False load=-0.00 ik_rejected=False
+[WARN] [1796815416.844361693] [policy_runner]: stopped: no cube detection for 5.0 s
+[WARN] [1796815439.043506858] [policy_runner]: stopped: shutdown

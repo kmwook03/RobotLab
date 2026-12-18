@@ -1,4 +1,4 @@
-# Bash에서 source ~/RobotLab/field_setup.bash <단계> 로 사용한다.
+# Bash에서 source ~/1218/field_setup.bash <단계> 로 사용한다. 최종 모델은 01v3 (v3_ft). 이전 모델은 Unused/에 있다.
 # 환경과 작업 폴더만 선택한다. 설치, 빌드, 장비 구동은 하지 않는다.
 _robotlab_setup() {
     local mode="$1" root work file
@@ -14,21 +14,15 @@ _robotlab_setup() {
     work="$root"
     case "$mode" in
         base) ;;
-        python|yolo|vision|check|01|01v2|01v3|02|03|04|05) files+=("$root/.venv/bin/activate") ;;
-        *) echo '사용법: source ~/RobotLab/field_setup.bash base|python|yolo|vision|check|01|01v2|01v3|02|03|04|05' >&2; return 2 ;;
+        python|yolo|vision|check|01v3) files+=("$root/.venv/bin/activate") ;;
+        *) echo '사용법: source ~/1218/field_setup.bash base|python|yolo|vision|check|01v3' >&2; return 2 ;;
     esac
     case "$mode" in
         yolo|vision) work="$root/yolo" ;;
-        01) work="$root/Model/01_RobotLab_SAC_Curriculum" ;;
-        01v2) work="$root/Simulation/01v2_RobotLab_PPO" ;;
         01v3) work="$root/Simulation/01v3_RobotLab_PPO" ;;
-        02) work="$root/outputs/02" ;;
-        03) work="$root/Model/03_RobotLab_G25_645" ;;
-        04) work="$root/Model/04_RobotLab_G25_1448" ;;
-        05) work="$root/Model/05_RobotLab_G24_2129" ;;
     esac
     case "$mode" in
-        check|01|01v2|01v3|02|03|04|05) files+=("$root/driver/install/local_setup.bash") ;;
+        check|01v3) files+=("$root/driver/install/local_setup.bash") ;;
     esac
     case "$mode" in
         check|vision) files+=("$root/yolo/install/local_setup.bash") ;;
@@ -41,11 +35,7 @@ _robotlab_setup() {
     done
     unset policy
     case "$mode" in
-        01) policy=policies/asym_s13_v4l_policy_best.zip ;;
-        01v2) policy=../../Model/01v2_RobotLab_PPO/policies/ppo_s1_policy_final.zip ;;
-        01v3) policy=../../Model/01v3_RobotLab_PPO/policies/v3_release_policy_final.zip ;;
-        02) policy=policies/policy_z12_router90.zip ;;
-        03|04|05) policy=policies/policy_best.zip ;;
+        01v3) policy=../../Model/01v3_RobotLab_PPO/policies/v3_ft_policy_final.zip ;;
     esac
     if [[ -n "${policy:-}" ]] && [[ ! -s "$work/$policy" || ! -s "$work/robot_params.yaml" ]]; then
         echo "정책 또는 robot_params.yaml 누락: $work (ONESHOT 2절)" >&2

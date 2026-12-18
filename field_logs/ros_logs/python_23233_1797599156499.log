@@ -1,0 +1,5 @@
+[INFO] [1797599162.893818043] [policy_runner]: 처짐 보정: gain=0.30, 상한 5.7°
+[INFO] [1797599162.922175932] [policy_runner]: policy=../../Model/01v3_RobotLab_PPO/policies/v3_regrasp_policy_final.zip dry_run=True targets -> /policy_runner/joint_targets_preview (joint_state) rate=20 Hz
+[ERROR] [1797599172.191614392] [policy_runner]: cannot start: no cube detection yet
+[ERROR] [1797599187.144148780] [policy_runner]: cannot start: no cube detection yet
+[WARN] [1797599191.924673795] [policy_runner]: stopped: shutdown

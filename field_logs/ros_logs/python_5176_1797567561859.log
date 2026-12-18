@@ -1,0 +1,13 @@
+[INFO] [1797567567.824058236] [policy_runner]: 처짐 보정: gain=0.30, 상한 5.7°
+[INFO] [1797567567.842862559] [policy_runner]: policy=policies/asym_s13_v4l_policy_best.zip dry_run=True targets -> /policy_runner/joint_targets_preview (joint_state) rate=20 Hz
+[ERROR] [1797567604.639110151] [policy_runner]: cannot start: no cube detection yet
+[WARN] [1797567611.843430990] [policy_runner]: stopped: operator
+[ERROR] [1797567652.764030774] [policy_runner]: cannot start: no cube detection yet
+[WARN] [1797567661.552773750] [policy_runner]: stopped: operator
+[INFO] [1797568868.823425847] [policy_runner]: trial started
+[INFO] [1797568869.801369058] [policy_runner]: t=  1.0s cube=(0.264,-0.026) age=0.17s held=False load=0.00 ik_rejected=False
+[INFO] [1797568870.801477604] [policy_runner]: t=  2.0s cube=(0.264,-0.025) age=0.07s held=False load=0.00 ik_rejected=False
+[INFO] [1797568871.799153752] [policy_runner]: t=  3.0s cube=(0.264,-0.026) age=0.07s held=False load=0.00 ik_rejected=False
+[INFO] [1797568872.802332096] [policy_runner]: t=  4.0s cube=(0.263,-0.026) age=0.07s held=False load=0.00 ik_rejected=False
+[WARN] [1797568873.675698255] [policy_runner]: stopped: operator
+[WARN] [1797568977.117000277] [policy_runner]: stopped: shutdown

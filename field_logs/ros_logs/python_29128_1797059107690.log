@@ -1,0 +1,5 @@
+[INFO] [1797059107.940500969] [arm_driver]: publishing gripper (id 6) Present Load as effort
+[WARN] [1797059107.941390093] [arm_driver]: Servo torque disabled on startup
+[WARN] [1797059447.476385952] [arm_driver]: Servo torque enabled; current pose is the initial hold target
+[WARN] [1797059449.934624915] [arm_driver]: Joint target timeout: holding the last commanded pose
+[WARN] [1797059642.833627334] [arm_driver]: Servo torque disabled on shutdown

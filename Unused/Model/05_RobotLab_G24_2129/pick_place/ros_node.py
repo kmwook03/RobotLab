@@ -1,0 +1,330 @@
+"""ROS 2 node: run the Release policy on the real arm at 20 Hz.
+
+    source ~/RobotLab/field_setup.bash 02 &&
+    python -m pick_place.ros_node --ros-args --params-file robot_params.yaml -p policy:="$policy" -p dry_run:=true
+
+터미널 D에서 실행한다. 별도 터미널 C의 점검과 시작·정지는 ONESHOT.md 7절을 따른다.
+
+기본값은 dry_run:=true다. 이때는 관절 목표를 /policy_runner/joint_targets_preview로만 보내고 로봇은 움직이지 않는다.
+센서 연결·관절 순서·좌표가 맞는지 확인한 뒤 -p dry_run:=false로 실제 /joint_targets에 보낸다.
+
+입력
+    /joint_states      sensor_msgs/JointState  관절각(rad). effort = 서보 부하 (그리퍼 파지 추정에 사용)
+    /vision/cube/pose  geometry_msgs/PoseStamped  yolo/cube_vision 출력(YOLO Pose + 보정). base_link xy(m), z축 yaw,
+                       header.stamp = 촬영 시각 (지연 계산에 씀)
+    /policy_runner/enable  std_msgs/Bool  true = 회차 시작, false = 정지
+출력
+    /joint_targets     sensor_msgs/JointState (name + position) 또는 std_msgs/Float64MultiArray (target_message)
+    /policy_runner/status  std_msgs/String  idle | running | success | timeout | stopped: <이유>
+    /policy_runner/action  std_msgs/Float32MultiArray  정책 행동 4개 (기록용)
+
+안전
+    - 회차 시작 조건: 관절·카메라 메시지가 신선함, 그리퍼 열림, 큐브 검출 있음.
+    - 관절 메시지가 max_joint_age_s보다 오래되거나, 파지하지 않은 채 camera_timeout_s 동안 검출이 없거나,
+      처리 중 예외가 나면 그 자리 관절값을 목표로 한 번 보내고 멈춘다.
+    - 드라이버는 /joint_targets 발행이 끊겨도 마지막 목표를 유지한다. 이 노드의 정지는 물리 비상정지가 아니다.
+      비상정지는 장비 쪽에서 따로 준비한다.
+"""
+
+from __future__ import annotations
+
+import math
+import sys
+import time
+from typing import Optional
+
+import numpy as np
+
+from .perception import CubeDetection
+from .runtime import PolicyRuntime
+from .scene import GRIPPER, ROBOT_JOINT_NAMES
+
+
+def _stamp_seconds(stamp) -> float:
+    return float(stamp.sec) + 1.0e-9 * float(stamp.nanosec)
+
+
+def joint_state_to_sim(msg, joint_names, signs, offsets, load_source: str, load_scale: float,
+                       closing_sign: float) -> tuple[np.ndarray, float]:
+    """실물 JointState -> MuJoCo 관절 순서·규약의 관절값 6개와 그리퍼 부하(N·m, 닫는 방향이 +).
+
+    q_sim = sign × q_real + offset. 부하는 effort × sign(그리퍼) × load_scale에 시뮬레이션 gripper_load와 같은 부호를 맞춘다.
+    ros_node(정책 실행)와 joint_check(점검)가 같은 변환을 쓴다.
+    """
+    index = {name: i for i, name in enumerate(msg.name)}
+    missing = [n for n in joint_names if n not in index]
+    if missing:
+        raise RuntimeError(f"joint state is missing {missing} (has {list(msg.name)})")
+    ids = [index[n] for n in joint_names]
+    q_real = np.asarray([msg.position[i] for i in ids], dtype=np.float64)
+    q = signs * q_real + offsets
+    load = 0.0
+    if load_source == "effort":
+        if len(msg.effort) <= ids[GRIPPER]:
+            raise RuntimeError("joint state has no effort for the gripper (gripper_load_source=effort)")
+        effort = signs[GRIPPER] * float(msg.effort[ids[GRIPPER]]) * load_scale
+        load = closing_sign * effort
+    return q, load
+
+
+def main(argv: Optional[list[str]] = None) -> None:
+    import rclpy
+    from geometry_msgs.msg import PoseStamped
+    from rclpy.node import Node
+    from rclpy.qos import qos_profile_sensor_data
+    from sensor_msgs.msg import JointState
+    from std_msgs.msg import Bool, Float32MultiArray, Float64MultiArray, String
+
+    class PolicyRunner(Node):
+        def __init__(self) -> None:
+            super().__init__("policy_runner")
+            p = self.declare_parameter
+            p("policy", "")
+            p("config", "")
+            p("rate_hz", 20.0)
+            p("dry_run", True)
+            p("joint_states_topic", "/joint_states")
+            p("cube_pose_topic", "/vision/cube/pose")
+            p("joint_targets_topic", "/joint_targets")
+            p("target_message", "joint_state")            # joint_state | float64_array
+            p("joint_names", list(ROBOT_JOINT_NAMES))      # 실물 JointState 이름, MuJoCo 관절 순서대로
+            p("joint_signs", [1.0] * 6)                    # q_sim = sign * q_real + offset
+            p("joint_offsets", [0.0] * 6)
+            p("gripper_load_source", "effort")             # effort | none
+            p("gripper_load_scale", 1.0)                   # effort 단위 -> N·m (시뮬레이션 기준 파지 시 0.7~3.35)
+            p("camera_stamp", "header")                    # header (촬영 시각) | receipt (도착 시각 - assumed_latency_s)
+            p("assumed_latency_s", 0.10)
+            p("max_joint_age_s", 0.15)
+            p("max_start_detection_age_s", 0.5)
+            p("camera_timeout_s", 5.0)
+            p("sag_comp_gain", 0.0)                        # 처짐 보정 적분 비율 (0 = 끔, 시뮬레이션과 같음)
+            p("sag_comp_max_rad", 0.0)                     # 처짐 보정 상한 (관절당 rad)
+            g = lambda name: self.get_parameter(name).value      # noqa: E731
+
+            policy = str(g("policy"))
+            if not policy:
+                raise SystemExit("policy 파라미터가 필요하다: --ros-args -p policy:=outputs/<run>/policy_best.zip")
+            self.runtime = PolicyRuntime(policy, str(g("config")) or None,
+                                         sag_comp_gain=float(g("sag_comp_gain")),
+                                         sag_comp_max_rad=float(g("sag_comp_max_rad")))
+            cc = self.runtime.controller.cfg
+            self.get_logger().info(f"처짐 보정: gain={cc.sag_comp_gain:.2f}, 상한 {math.degrees(cc.sag_comp_max_rad):.1f}°"
+                                   + ("" if cc.sag_comp_gain > 0 else " (꺼짐)"))
+            self.dry_run = bool(g("dry_run"))
+            self.joint_names = [str(n) for n in g("joint_names")]
+            self.signs = np.asarray(g("joint_signs"), dtype=np.float64)
+            self.offsets = np.asarray(g("joint_offsets"), dtype=np.float64)
+            if len(self.joint_names) != 6 or self.signs.shape != (6,) or self.offsets.shape != (6,):
+                raise SystemExit("joint_names, joint_signs, joint_offsets는 각각 6개여야 한다")
+            if np.any(self.signs == 0):
+                raise SystemExit("joint_signs에 0이 있으면 안 된다")
+            self.load_source = str(g("gripper_load_source"))
+            self.load_scale = float(g("gripper_load_scale"))
+            self.camera_stamp = str(g("camera_stamp"))
+            self.assumed_latency = float(g("assumed_latency_s"))
+            self.max_joint_age = float(g("max_joint_age_s"))
+            self.max_start_detection_age = float(g("max_start_detection_age_s"))
+            self.camera_timeout = float(g("camera_timeout_s"))
+            self.target_message = str(g("target_message"))
+            if self.target_message not in ("joint_state", "float64_array"):
+                raise SystemExit("target_message는 joint_state 또는 float64_array")
+            if self.load_source not in ("effort", "none"):
+                raise SystemExit("gripper_load_source는 effort 또는 none")
+            if self.load_source == "none":
+                self.get_logger().warn("gripper_load_source=none: 파지 추정이 항상 거짓이 된다. 정책 성능이 크게 떨어진다.")
+
+            self._joint_msg: Optional[JointState] = None
+            self._joint_received = 0.0
+            self._pending_detection: Optional[CubeDetection] = None
+            self._latest_detection: Optional[CubeDetection] = None
+            self._last_detection_now = -math.inf
+            self._running = False
+            self._overruns = 0
+            self._steps = 0
+            self._last_tick = 0.0
+
+            topic = str(g("joint_targets_topic"))
+            if self.dry_run:
+                topic = "/policy_runner/joint_targets_preview"
+            message_type = JointState if self.target_message == "joint_state" else Float64MultiArray
+            self.target_pub = self.create_publisher(message_type, topic, 10)
+            self.status_pub = self.create_publisher(String, "/policy_runner/status", 10)
+            self.action_pub = self.create_publisher(Float32MultiArray, "/policy_runner/action", 10)
+            self.create_subscription(JointState, str(g("joint_states_topic")), self._on_joints, qos_profile_sensor_data)
+            self.create_subscription(PoseStamped, str(g("cube_pose_topic")), self._on_cube, 10)
+            self.create_subscription(Bool, "/policy_runner/enable", self._on_enable, 10)
+            self.period = 1.0 / float(g("rate_hz"))
+            self.create_timer(self.period, self._tick)
+            self._publish_status("idle")
+            self.get_logger().info(f"policy={policy} dry_run={self.dry_run} targets -> {topic} "
+                                   f"({self.target_message}) rate={1.0 / self.period:.0f} Hz")
+
+        # ---------------------------------------------------------------- helpers
+        def _now(self) -> float:
+            return self.get_clock().now().nanoseconds * 1.0e-9
+
+        def _publish_status(self, text: str) -> None:
+            self.status_pub.publish(String(data=text))
+
+        def _measured(self) -> tuple[np.ndarray, float]:
+            """Latest joint state in MuJoCo order/convention, and the gripper load (N·m, closing positive)."""
+            msg = self._joint_msg
+            if msg is None:
+                raise RuntimeError("no joint state received")
+            return joint_state_to_sim(msg, self.joint_names, self.signs, self.offsets, self.load_source,
+                                      self.load_scale, self.runtime.controller._closing_sign)
+
+        def _publish_targets(self, q_sim: np.ndarray) -> None:
+            q_real = (np.asarray(q_sim, dtype=np.float64) - self.offsets) / self.signs
+            if self.target_message == "joint_state":
+                msg = JointState()
+                msg.header.stamp = self.get_clock().now().to_msg()
+                msg.name = list(self.joint_names)
+                msg.position = [float(v) for v in q_real]
+            else:
+                msg = Float64MultiArray(data=[float(v) for v in q_real])
+            self.target_pub.publish(msg)
+
+        def _stop(self, reason: str) -> None:
+            if self._running:
+                try:
+                    q, _ = self._measured()
+                    self._publish_targets(q)             # 그 자리에서 멈춤
+                except Exception as error:                # noqa: BLE001
+                    self.get_logger().error(f"could not publish hold target: {error}")
+            self._running = False
+            self._publish_status(f"stopped: {reason}")
+            self.get_logger().warn(f"stopped: {reason}")
+
+        # ---------------------------------------------------------------- callbacks
+        def _on_joints(self, msg: JointState) -> None:
+            now = self._now()
+            gap = now - self._joint_received
+            if self._running and gap > 0.2:
+                self.get_logger().warn(f"joint states arrived {1000 * gap:.0f} ms apart")
+            self._joint_msg = msg
+            self._joint_received = now
+
+        def _on_cube(self, msg: PoseStamped) -> None:
+            now = self._now()
+            if self.camera_stamp == "header":
+                taken = _stamp_seconds(msg.header.stamp)
+            else:
+                taken = now - self.assumed_latency
+            if msg.header.frame_id != "base_link":
+                self.get_logger().warning(f"Ignoring cube pose in frame {msg.header.frame_id!r}; expected base_link")
+                return
+            if not np.isfinite([taken, msg.pose.position.x, msg.pose.position.y, msg.pose.orientation.z,
+                                msg.pose.orientation.w]).all() or taken > now + 0.05 or now - taken > self.camera_timeout:
+                self.get_logger().warning("Ignoring non-finite or stale cube pose; check the camera clock")
+                return
+            if self._latest_detection is not None and taken <= self._latest_detection.time:
+                return
+            q = msg.pose.orientation
+            yaw = 2.0 * math.atan2(q.z, q.w)
+            detection = CubeDetection(time=taken, xy=np.array([msg.pose.position.x, msg.pose.position.y]), yaw=yaw)
+            self._pending_detection = detection
+            self._latest_detection = detection
+            self._last_detection_now = now
+
+        def _on_enable(self, msg: Bool) -> None:
+            if not msg.data:
+                self._stop("operator")
+                return
+            if self._running:
+                self.get_logger().info("already running")
+                return
+            now = self._now()
+            try:
+                if now - self._joint_received > self.max_joint_age:
+                    raise RuntimeError("joint state is stale")
+                detection = self._latest_detection
+                if detection is None:
+                    raise RuntimeError("no cube detection yet")
+                age = now - detection.time
+                if age < -0.05 or age > self.max_start_detection_age:
+                    raise RuntimeError(f"cube detection age {age:.3f} s (카메라와 이 PC의 시계가 맞는지, "
+                                       f"또는 camera_stamp:=receipt 사용을 확인)")
+                q, _ = self._measured()
+                self.runtime.reset(now, q, detection)
+            except Exception as error:                    # noqa: BLE001
+                self._publish_status(f"stopped: cannot start: {error}")
+                self.get_logger().error(f"cannot start: {error}")
+                return
+            self._pending_detection = None
+            self._running, self._steps, self._overruns = True, 0, 0
+            self._publish_status("running")
+            self.get_logger().info("trial started")
+
+        def _tick(self) -> None:
+            if not self._running:
+                return
+            started = time.monotonic()
+            if self._last_tick and started - self._last_tick > 3 * self.period:
+                self.get_logger().warn(f"control loop paused {1000 * (started - self._last_tick):.0f} ms")
+            self._last_tick = started
+            now = self._now()
+            try:
+                if now - self._joint_received > self.max_joint_age:
+                    # 받은 시각과 발행 시각(header.stamp)을 함께 남긴다: 둘 다 오래됐으면 드라이버가 멈춘 것,
+                    # header만 최근이면 전달(DDS)이나 이 노드의 처리가 늦은 것이다.
+                    stamp_age = now - _stamp_seconds(self._joint_msg.header.stamp)
+                    raise RuntimeError(f"joint state is stale (received {now - self._joint_received:.3f} s ago, "
+                                       f"header.stamp {stamp_age:.3f} s old)")
+                if (now - self._last_detection_now > self.camera_timeout
+                        and not self.runtime.controller.grasp_estimate()):
+                    raise RuntimeError(f"no cube detection for {self.camera_timeout:.1f} s")
+                q, load = self._measured()
+                detection, self._pending_detection = self._pending_detection, None
+                out = self.runtime.step(now, q, load, detection)
+            except Exception as error:                    # noqa: BLE001
+                self._stop(str(error))
+                return
+            self._publish_targets(out.joint_targets)
+            self.action_pub.publish(Float32MultiArray(data=[float(v) for v in out.action]))
+            self._steps += 1
+            if out.status != "running":
+                self._running = False
+                self._publish_status(out.status)
+                self.get_logger().info(f"trial finished: {out.status} after {self._steps} steps "
+                                       f"({self._overruns} overruns); holding the last target")
+                return
+            if self._steps % 20 == 0:
+                self._publish_status("running")
+                e = out.cube
+                self.get_logger().info(
+                    f"t={now - self.runtime._start_time:5.1f}s cube=({e.xyz[0]:.3f},{e.xyz[1]:.3f}) "
+                    f"age={e.age:.2f}s held={out.grasp_estimate} load={load:.2f} ik_rejected={out.ik_rejected}")
+            elapsed = time.monotonic() - started
+            if elapsed > 0.8 * self.period:
+                self._overruns += 1
+                self.get_logger().warn(f"control step took {1000 * elapsed:.0f} ms (period {1000 * self.period:.0f})")
+
+    from rclpy.executors import ExternalShutdownException
+    from rclpy.signals import SignalHandlerOptions
+
+    # Ctrl+C를 KeyboardInterrupt로 받아, ROS가 닫히기 전에 정지 목표를 보낼 수 있게 한다.
+    import signal
+
+    def _interrupt(signum, frame):
+        raise KeyboardInterrupt
+
+    # 백그라운드로 실행되면 SIGINT가 무시된 채 시작되므로 직접 설치한다. SIGTERM도 같은 정리 경로를 탄다.
+    signal.signal(signal.SIGINT, _interrupt)
+    signal.signal(signal.SIGTERM, _interrupt)
+    rclpy.init(args=argv if argv is not None else sys.argv, signal_handler_options=SignalHandlerOptions.NO)
+    node = PolicyRunner()
+    try:
+        rclpy.spin(node)
+    except (KeyboardInterrupt, ExternalShutdownException):
+        pass
+    finally:
+        if rclpy.ok():
+            node._stop("shutdown")
+        node.destroy_node()
+        if rclpy.ok():
+            rclpy.shutdown()
+
+
+if __name__ == "__main__":
+    main()

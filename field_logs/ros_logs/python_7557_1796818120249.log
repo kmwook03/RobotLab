@@ -1,0 +1,2 @@
+[INFO] [1796818120.763720119] [fixed_cube_pose]: fixed cube pose (0.300, 0.000) yaw 0 deg at 10 Hz until grasp
+[WARN] [1796818212.909539528] [fixed_cube_pose]: cube held (effort 340): stop publishing the fixed pose

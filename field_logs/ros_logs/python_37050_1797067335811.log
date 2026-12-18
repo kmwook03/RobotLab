@@ -1,0 +1,26 @@
+[INFO] [1797067338.410494934] [policy_runner]: policy=policies/policy_z12_router90.zip dry_run=False targets -> /joint_targets (joint_state) rate=20 Hz
+[INFO] [1797067349.883944283] [policy_runner]: trial started
+[INFO] [1797067350.878076489] [policy_runner]: t=  1.0s cube=(0.305,0.002) age=0.15s held=False load=0.36 ik_rejected=False
+[INFO] [1797067351.872613993] [policy_runner]: t=  2.0s cube=(0.305,0.003) age=0.05s held=False load=0.36 ik_rejected=False
+[INFO] [1797067352.869234690] [policy_runner]: t=  3.0s cube=(0.305,0.003) age=0.10s held=False load=0.36 ik_rejected=False
+[INFO] [1797067353.869452885] [policy_runner]: t=  4.0s cube=(0.305,0.003) age=0.10s held=False load=0.36 ik_rejected=False
+[INFO] [1797067354.873556815] [policy_runner]: t=  5.0s cube=(0.305,0.002) age=0.10s held=False load=3.12 ik_rejected=False
+[INFO] [1797067355.870268108] [policy_runner]: t=  6.0s cube=(0.305,0.002) age=0.10s held=False load=0.32 ik_rejected=False
+[INFO] [1797067356.869532278] [policy_runner]: t=  7.0s cube=(0.305,0.002) age=0.10s held=False load=0.32 ik_rejected=False
+[INFO] [1797067357.870063607] [policy_runner]: t=  8.0s cube=(0.305,0.003) age=0.10s held=False load=-0.28 ik_rejected=False
+[INFO] [1797067358.877256373] [policy_runner]: t=  9.0s cube=(0.305,0.003) age=0.10s held=False load=-0.24 ik_rejected=False
+[INFO] [1797067359.875589272] [policy_runner]: t= 10.0s cube=(0.305,0.003) age=0.10s held=False load=-0.24 ik_rejected=False
+[INFO] [1797067360.873738514] [policy_runner]: t= 11.0s cube=(0.305,0.002) age=0.05s held=False load=-0.24 ik_rejected=False
+[INFO] [1797067361.871568766] [policy_runner]: t= 12.0s cube=(0.305,0.002) age=0.10s held=True load=3.60 ik_rejected=False
+[INFO] [1797067362.871962777] [policy_runner]: t= 13.0s cube=(0.305,0.003) age=0.05s held=False load=0.32 ik_rejected=False
+[INFO] [1797067363.870960823] [policy_runner]: t= 14.0s cube=(0.305,0.002) age=0.05s held=False load=-0.36 ik_rejected=False
+[INFO] [1797067364.871088006] [policy_runner]: t= 15.0s cube=(0.305,0.003) age=0.10s held=False load=-0.28 ik_rejected=False
+[INFO] [1797067365.869715348] [policy_runner]: t= 16.0s cube=(0.305,0.002) age=0.10s held=False load=-0.24 ik_rejected=False
+[INFO] [1797067366.869896741] [policy_runner]: t= 17.0s cube=(0.305,0.003) age=0.15s held=False load=-0.24 ik_rejected=False
+[INFO] [1797067367.872674214] [policy_runner]: t= 18.0s cube=(0.305,0.002) age=0.10s held=False load=-0.24 ik_rejected=False
+[INFO] [1797067368.867566260] [policy_runner]: t= 19.0s cube=(0.307,0.002) age=0.05s held=True load=3.36 ik_rejected=False
+[INFO] [1797067369.871623403] [policy_runner]: t= 20.0s cube=(0.300,0.003) age=0.10s held=True load=2.60 ik_rejected=False
+[INFO] [1797067370.876860917] [policy_runner]: t= 21.0s cube=(0.278,0.003) age=0.10s held=True load=2.60 ik_rejected=False
+[ERROR] [1797067371.258641828] [policy_runner]: could not publish hold target: joint state has no effort for the gripper (gripper_load_source=effort)
+[WARN] [1797067371.259877017] [policy_runner]: stopped: joint state has no effort for the gripper (gripper_load_source=effort)
+[WARN] [1797067391.308735158] [policy_runner]: stopped: shutdown

@@ -1,0 +1,3 @@
+[INFO] [1797046508.347108691] [policy_runner]: policy=policies/asym_s13_v4l_policy_best.zip dry_run=True targets -> /policy_runner/joint_targets_preview (joint_state) rate=20 Hz
+[ERROR] [1797046555.948946027] [policy_runner]: cannot start: no cube detection yet
+[WARN] [1797046628.615235103] [policy_runner]: stopped: shutdown

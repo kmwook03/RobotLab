@@ -1,0 +1,2 @@
+[INFO] [1797049237.543851776] [policy_runner]: policy=policies/policy_z12_router90.zip dry_run=False targets -> /joint_targets (joint_state) rate=20 Hz
+[WARN] [1797049353.694146962] [policy_runner]: stopped: shutdown

@@ -1,0 +1,34 @@
+[INFO] [1797068423.735917374] [policy_runner]: policy=policies/policy_z12_router90.zip dry_run=False targets -> /joint_targets (joint_state) rate=20 Hz
+[INFO] [1797068424.929752945] [policy_runner]: trial started
+[INFO] [1797068425.925595791] [policy_runner]: t=  1.0s cube=(0.317,0.002) age=0.11s held=False load=-0.36 ik_rejected=False
+[INFO] [1797068426.926649293] [policy_runner]: t=  2.0s cube=(0.317,0.002) age=0.11s held=False load=-0.36 ik_rejected=False
+[INFO] [1797068427.932964205] [policy_runner]: t=  3.0s cube=(0.317,0.001) age=0.05s held=False load=-0.24 ik_rejected=False
+[INFO] [1797068428.936697407] [policy_runner]: t=  4.0s cube=(0.317,0.002) age=0.11s held=False load=-0.24 ik_rejected=False
+[INFO] [1797068429.932626145] [policy_runner]: t=  5.0s cube=(0.317,0.002) age=0.16s held=False load=3.24 ik_rejected=False
+[INFO] [1797068430.925197587] [policy_runner]: t=  6.0s cube=(0.311,0.001) age=0.11s held=True load=0.32 ik_rejected=False
+[INFO] [1797068431.927881879] [policy_runner]: t=  7.0s cube=(0.310,0.001) age=0.11s held=False load=0.32 ik_rejected=False
+[INFO] [1797068432.929156159] [policy_runner]: t=  8.0s cube=(0.317,0.001) age=0.06s held=False load=-0.36 ik_rejected=False
+[INFO] [1797068433.930150042] [policy_runner]: t=  9.0s cube=(0.317,0.001) age=0.11s held=False load=-0.36 ik_rejected=False
+[INFO] [1797068434.931264699] [policy_runner]: t= 10.0s cube=(0.317,0.001) age=0.06s held=False load=-0.24 ik_rejected=False
+[INFO] [1797068435.934700960] [policy_runner]: t= 11.0s cube=(0.317,0.001) age=0.11s held=False load=-0.24 ik_rejected=False
+[INFO] [1797068436.925127925] [policy_runner]: t= 12.0s cube=(0.317,0.002) age=0.11s held=True load=3.36 ik_rejected=False
+[INFO] [1797068437.935474019] [policy_runner]: t= 13.0s cube=(0.317,0.001) age=0.11s held=False load=0.32 ik_rejected=False
+[INFO] [1797068438.928931483] [policy_runner]: t= 14.0s cube=(0.317,0.002) age=0.11s held=False load=-0.28 ik_rejected=False
+[INFO] [1797068439.926794064] [policy_runner]: t= 15.0s cube=(0.317,0.002) age=0.11s held=False load=-0.36 ik_rejected=False
+[INFO] [1797068440.930597956] [policy_runner]: t= 16.0s cube=(0.317,0.001) age=0.11s held=False load=-0.36 ik_rejected=False
+[INFO] [1797068441.929351167] [policy_runner]: t= 17.0s cube=(0.317,0.002) age=0.11s held=False load=-0.24 ik_rejected=False
+[INFO] [1797068442.927769004] [policy_runner]: t= 18.0s cube=(0.318,0.001) age=0.15s held=False load=-0.24 ik_rejected=False
+[INFO] [1797068443.924982213] [policy_runner]: t= 19.0s cube=(0.318,0.001) age=0.21s held=True load=3.72 ik_rejected=False
+[INFO] [1797068444.930509284] [policy_runner]: t= 20.0s cube=(0.317,0.001) age=0.21s held=False load=0.32 ik_rejected=False
+[INFO] [1797068445.926912634] [policy_runner]: t= 21.0s cube=(0.318,0.001) age=0.11s held=False load=-1.08 ik_rejected=False
+[INFO] [1797068446.930319069] [policy_runner]: t= 22.0s cube=(0.317,0.001) age=1.01s held=False load=-0.36 ik_rejected=False
+[INFO] [1797068447.930822020] [policy_runner]: t= 23.0s cube=(0.280,-0.002) age=0.21s held=False load=-0.36 ik_rejected=False
+[INFO] [1797068448.929674851] [policy_runner]: t= 24.0s cube=(0.277,-0.002) age=0.11s held=False load=-0.28 ik_rejected=False
+[INFO] [1797068449.928879026] [policy_runner]: t= 25.0s cube=(0.279,-0.002) age=0.11s held=True load=3.80 ik_rejected=False
+[INFO] [1797068450.928517235] [policy_runner]: t= 26.0s cube=(0.293,-0.006) age=0.06s held=False load=0.32 ik_rejected=False
+[INFO] [1797068451.928222327] [policy_runner]: t= 27.0s cube=(0.293,-0.005) age=0.10s held=False load=-1.44 ik_rejected=False
+[INFO] [1797068452.925566486] [policy_runner]: t= 28.0s cube=(0.279,-0.001) age=0.05s held=False load=-0.36 ik_rejected=False
+[INFO] [1797068453.931596138] [policy_runner]: t= 29.0s cube=(0.277,0.000) age=0.06s held=False load=-0.36 ik_rejected=False
+[INFO] [1797068454.929929747] [policy_runner]: t= 30.0s cube=(0.277,0.000) age=0.06s held=False load=-0.24 ik_rejected=False
+[INFO] [1797068454.972475765] [policy_runner]: trial finished: timeout after 601 steps (0 overruns); holding the last target
+[WARN] [1797068463.167211331] [policy_runner]: stopped: shutdown
