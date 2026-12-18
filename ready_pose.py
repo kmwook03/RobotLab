@@ -56,8 +56,12 @@ def main() -> int:
         print("회차가 진행 중이다. 회차를 멈춘 뒤(field_run.sh의 s) 다시 실행한다.")
         rclpy.shutdown()
         return 1
+    # 정책·카메라·기록이 함께 돌면 새 노드의 연결(DDS discovery)이 1.5 s를 넘길 때가 있다 (2026-12-18).
+    end = time.time() + 6.0
+    while len(now) < 6 and time.time() < end:
+        rclpy.spin_once(node, timeout_sec=0.05)
     if len(now) < 6:
-        print("/joint_states를 받지 못했다. B(드라이버)를 확인한다.")
+        print("/joint_states를 6초 동안 받지 못했다. 드라이버 로그(field_logs/session_*/driver.log)를 확인한다.")
         rclpy.shutdown()
         return 1
 
