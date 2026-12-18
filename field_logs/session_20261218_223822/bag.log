@@ -1,0 +1,13 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1797601123.755760664] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1797601123.761590294] [rosbag2_storage]: Opened database '/home/wen/1218/field_logs/session_20261218_223822/bag/bag_0.db3' for READ_WRITE.
+[INFO] [1797601123.767357330] [rosbag2_recorder]: Listening for topics...
+[INFO] [1797601123.767389331] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1797601123.776000491] [rosbag2_recorder]: Subscribed to topic '/vision/cube/pose'
+[INFO] [1797601123.779068496] [rosbag2_recorder]: Subscribed to topic '/policy_runner/status'
+[INFO] [1797601123.783593558] [rosbag2_recorder]: Subscribed to topic '/policy_runner/joint_targets_preview'
+[INFO] [1797601123.785516618] [rosbag2_recorder]: Subscribed to topic '/policy_runner/action'
+[INFO] [1797601123.786859876] [rosbag2_recorder]: Subscribed to topic '/joint_states'
+[INFO] [1797601123.787159249] [rosbag2_recorder]: Recording...
+[INFO] [1797601190.575905552] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1797601190.577891622] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1797601190.578358075] [rosbag2_recorder]: Recording stopped

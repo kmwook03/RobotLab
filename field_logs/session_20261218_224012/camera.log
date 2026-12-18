@@ -1,0 +1,128 @@
+[INFO] [launch]: All log files can be found below /home/wen/.ros/log/2026-12-18-22-40-13-262413-soda-desktop-27885
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [top_camera_publisher-1]: process started with pid [27927]
+[INFO] [python3-2]: process started with pid [27929]
+[top_camera_publisher-1] GST_ARGUS: Creating output stream
+[top_camera_publisher-1] CONSUMER: Waiting until producer is connected...
+[top_camera_publisher-1] GST_ARGUS: Available Sensor modes :
+[top_camera_publisher-1] GST_ARGUS: 3280 x 2464 FR = 21.000000 fps Duration = 47619048 ; Analog Gain range min 1.000000, max 10.625000; Exposure Range min 13000, max 683709000;
+[top_camera_publisher-1] 
+[top_camera_publisher-1] GST_ARGUS: 3280 x 1848 FR = 28.000001 fps Duration = 35714284 ; Analog Gain range min 1.000000, max 10.625000; Exposure Range min 13000, max 683709000;
+[top_camera_publisher-1] 
+[top_camera_publisher-1] GST_ARGUS: 1920 x 1080 FR = 29.999999 fps Duration = 33333334 ; Analog Gain range min 1.000000, max 10.625000; Exposure Range min 13000, max 683709000;
+[top_camera_publisher-1] 
+[top_camera_publisher-1] GST_ARGUS: 1640 x 1232 FR = 29.999999 fps Duration = 33333334 ; Analog Gain range min 1.000000, max 10.625000; Exposure Range min 13000, max 683709000;
+[top_camera_publisher-1] 
+[top_camera_publisher-1] GST_ARGUS: 1280 x 720 FR = 59.999999 fps Duration = 16666667 ; Analog Gain range min 1.000000, max 10.625000; Exposure Range min 13000, max 683709000;
+[top_camera_publisher-1] 
+[top_camera_publisher-1] GST_ARGUS: Running with following settings:
+[top_camera_publisher-1]    Camera index = 0 
+[top_camera_publisher-1]    Camera mode  = 2 
+[top_camera_publisher-1]    Output Stream W = 1920 H = 1080 
+[top_camera_publisher-1]    seconds to Run    = 0 
+[top_camera_publisher-1]    Frame Rate = 29.999999 
+[top_camera_publisher-1] GST_ARGUS: Setup Complete, Starting captures for 0 seconds
+[top_camera_publisher-1] GST_ARGUS: Starting repeat capture requests.
+[top_camera_publisher-1] CONSUMER: Producer has connected; continuing.
+[top_camera_publisher-1] [ WARN:0@0.891] global cap_gstreamer.cpp:1777 open OpenCV | GStreamer warning: Cannot query video position: status=0, value=-1, duration=-1
+[top_camera_publisher-1] [INFO] [1797601214.778235254] [top_camera_publisher]: Publishing Topcam on /top_cam (640x480, bgr8)
+[python3-2] [INFO] [1797601218.125179642] [cube_pose_detector]: YOLO classes: cube1, cube2, tip
+[python3-2] [INFO] [1797601218.146218063] [cube_pose_detector]: Calibration RMS 1.1 mm: /home/wen/1218/yolo/cube_vision/config/top_camera_calibration.yaml
+[python3-2] [INFO] [1797601218.150022165] [cube_pose_detector]: Cube pose: class 'cube1' -> /vision/cube/pose
+[python3-2] [INFO] [1797601220.510509368] [cube_pose_detector]: Detected: cube1, tip | base=(307.5,3.3)mm yaw=+1.3deg mask=22x24mm
+[python3-2] [INFO] [1797601222.533317208] [cube_pose_detector]: Detected: cube1, tip | base=(307.3,3.2)mm yaw=-13.3deg mask=22x24mm
+[python3-2] [INFO] [1797601224.547619045] [cube_pose_detector]: Detected: cube1, tip | base=(307.0,3.1)mm yaw=+0.8deg mask=22x22mm
+[python3-2] [INFO] [1797601226.599379987] [cube_pose_detector]: Detected: cube1, tip | base=(307.3,3.0)mm yaw=+0.8deg mask=22x24mm
+[python3-2] [INFO] [1797601228.640154977] [cube_pose_detector]: Detected: cube1, tip | base=(307.5,2.8)mm yaw=+1.3deg mask=19x24mm
+[python3-2] [INFO] [1797601230.645619243] [cube_pose_detector]: Detected: cube1, tip | base=(306.7,3.1)mm yaw=+0.6deg mask=22x22mm
+[python3-2] [INFO] [1797601232.693389994] [cube_pose_detector]: Detected: cube1, tip | base=(307.3,2.9)mm yaw=-5.4deg mask=21x22mm
+[python3-2] [INFO] [1797601234.742645800] [cube_pose_detector]: Detected: cube1, tip | base=(307.0,2.9)mm yaw=+0.8deg mask=22x24mm
+[python3-2] [INFO] [1797601236.744245289] [cube_pose_detector]: Detected: cube1, tip | base=(307.4,2.8)mm yaw=+0.8deg mask=20x24mm
+[python3-2] [INFO] [1797601238.790803762] [cube_pose_detector]: Detected: cube1, tip | base=(306.8,3.0)mm yaw=+0.8deg mask=20x24mm
+[python3-2] [INFO] [1797601240.796768272] [cube_pose_detector]: Detected: cube1, tip | base=(307.3,3.1)mm yaw=-8.1deg mask=23x24mm
+[python3-2] [INFO] [1797601242.848940396] [cube_pose_detector]: Detected: cube1, tip | base=(307.1,2.9)mm yaw=-5.4deg mask=22x23mm
+[python3-2] [INFO] [1797601244.854520025] [cube_pose_detector]: Detected: cube1, tip | base=(306.9,3.0)mm yaw=+0.7deg mask=21x22mm
+[python3-2] [INFO] [1797601246.905429758] [cube_pose_detector]: Detected: cube1, tip | base=(307.3,3.2)mm yaw=+0.8deg mask=22x24mm
+[python3-2] [INFO] [1797601248.907454127] [cube_pose_detector]: Detected: cube1, tip | base=(307.2,3.1)mm yaw=+0.6deg mask=22x22mm
+[python3-2] [INFO] [1797601250.948039537] [cube_pose_detector]: Detected: cube1, tip | base=(307.3,3.0)mm yaw=+0.8deg mask=20x24mm
+[python3-2] [INFO] [1797601252.994259272] [cube_pose_detector]: Detected: cube1, tip | base=(307.6,3.3)mm yaw=+0.8deg mask=22x24mm
+[python3-2] [INFO] [1797601255.050709404] [cube_pose_detector]: Detected: cube1, tip | base=(307.2,3.0)mm yaw=+1.3deg mask=20x22mm
+[python3-2] [INFO] [1797601257.082539807] [cube_pose_detector]: Detected: cube1, tip | base=(306.8,3.0)mm yaw=+0.6deg mask=22x22mm
+[python3-2] [INFO] [1797601259.099909355] [cube_pose_detector]: Detected: cube1, tip | base=(308.2,2.9)mm yaw=+0.7deg mask=19x22mm
+[python3-2] [INFO] [1797601261.140578479] [cube_pose_detector]: Detected: cube1, tip | base=(306.9,3.0)mm yaw=+0.6deg mask=22x22mm
+[python3-2] [INFO] [1797601263.146697744] [cube_pose_detector]: Detected: cube1, tip | base=(307.3,3.1)mm yaw=+0.8deg mask=22x22mm
+[python3-2] [INFO] [1797601265.198629694] [cube_pose_detector]: Detected: cube1, tip | base=(307.0,3.1)mm yaw=-8.1deg mask=22x23mm
+[python3-2] [INFO] [1797601267.222239481] [cube_pose_detector]: Detected: cube1, tip | base=(307.3,2.8)mm yaw=-13.3deg mask=22x22mm
+[python3-2] [INFO] [1797601269.244344113] [cube_pose_detector]: Detected: cube1, tip | base=(307.1,3.0)mm yaw=+0.8deg mask=22x24mm
+[python3-2] [INFO] [1797601271.294916163] [cube_pose_detector]: Detected: cube1, tip | base=(307.2,2.8)mm yaw=-5.4deg mask=23x23mm
+[python3-2] [INFO] [1797601273.341568553] [cube_pose_detector]: Detected: cube1, tip | base=(307.2,3.1)mm yaw=+0.6deg mask=22x24mm
+[python3-2] [INFO] [1797601275.386355742] [cube_pose_detector]: Detected: cube1, tip | base=(307.3,3.2)mm yaw=+1.3deg mask=22x22mm
+[python3-2] [INFO] [1797601277.400212526] [cube_pose_detector]: Detected: cube1, tip | base=(307.1,3.0)mm yaw=+0.8deg mask=22x24mm
+[python3-2] [INFO] [1797601279.404045576] [cube_pose_detector]: Detected: cube1, tip | base=(306.9,2.8)mm yaw=+0.8deg mask=22x22mm
+[python3-2] [INFO] [1797601281.410213992] [cube_pose_detector]: Detected: cube1, tip | base=(307.3,3.2)mm yaw=+0.6deg mask=22x22mm
+[python3-2] [INFO] [1797601283.455628535] [cube_pose_detector]: Detected: cube1, tip | base=(306.8,2.9)mm yaw=+0.6deg mask=22x22mm
+[python3-2] [INFO] [1797601285.503105247] [cube_pose_detector]: Detected: cube1, tip | base=(307.3,2.9)mm yaw=+0.8deg mask=20x22mm
+[python3-2] [INFO] [1797601287.550562853] [cube_pose_detector]: Detected: cube1, tip | base=(307.1,2.8)mm yaw=+0.6deg mask=20x22mm
+[python3-2] [INFO] [1797601289.553726593] [cube_pose_detector]: Detected: cube1, tip | base=(307.0,3.1)mm yaw=-11.3deg mask=21x22mm
+[python3-2] [INFO] [1797601291.565565495] [cube_pose_detector]: Detected: cube1, tip | base=(306.8,3.0)mm yaw=+0.6deg mask=22x22mm
+[python3-2] [INFO] [1797601293.615528810] [cube_pose_detector]: Detected: cube1, tip | base=(307.4,3.1)mm yaw=+0.8deg mask=22x24mm
+[python3-2] [INFO] [1797601295.650010777] [cube_pose_detector]: Detected: cube1, tip | base=(307.0,3.2)mm yaw=+0.6deg mask=22x22mm
+[python3-2] [INFO] [1797601297.693641112] [cube_pose_detector]: Detected: cube1, tip | base=(307.2,2.9)mm yaw=+1.3deg mask=19x23mm
+[python3-2] [INFO] [1797601299.750327535] [cube_pose_detector]: Detected: cube1, tip | base=(306.8,3.0)mm yaw=-9.9deg mask=20x23mm
+[python3-2] [INFO] [1797601301.754115940] [cube_pose_detector]: Detected: cube1, tip | base=(307.5,2.9)mm yaw=+0.7deg mask=22x22mm
+[python3-2] [INFO] [1797601303.791992582] [cube_pose_detector]: Detected: cube1, tip | base=(306.9,3.1)mm yaw=-13.5deg mask=22x24mm
+[python3-2] [INFO] [1797601305.802952403] [cube_pose_detector]: Detected: cube1, tip | base=(306.9,2.9)mm yaw=+0.7deg mask=21x22mm
+[python3-2] [INFO] [1797601307.844381648] [cube_pose_detector]: Detected: cube1, tip | base=(307.0,3.1)mm yaw=+0.7deg mask=21x22mm
+[python3-2] [INFO] [1797601309.890111911] [cube_pose_detector]: Detected: cube1, tip | base=(307.2,3.1)mm yaw=+0.8deg mask=22x22mm
+[python3-2] [INFO] [1797601311.894039617] [cube_pose_detector]: Detected: cube1, tip | base=(307.1,3.0)mm yaw=-7.8deg mask=22x22mm
+[python3-2] [INFO] [1797601313.950084729] [cube_pose_detector]: Detected: cube1, tip | base=(307.0,2.9)mm yaw=+0.8deg mask=22x25mm
+[python3-2] [INFO] [1797601315.992104302] [cube_pose_detector]: Detected: cube1, tip | base=(306.6,2.9)mm yaw=-16.1deg mask=21x23mm
+[python3-2] [INFO] [1797601317.994025935] [cube_pose_detector]: Detected: cube1, tip | base=(306.9,2.8)mm yaw=+0.6deg mask=22x22mm
+[python3-2] [INFO] [1797601320.023199028] [cube_pose_detector]: Detected: cube1, tip | base=(306.6,2.8)mm yaw=-6.4deg mask=22x22mm
+[python3-2] [INFO] [1797601322.046491608] [cube_pose_detector]: Detected: cube1, tip | base=(307.2,2.8)mm yaw=-7.1deg mask=21x24mm
+[python3-2] [INFO] [1797601324.092610078] [cube_pose_detector]: Detected: cube1, tip | base=(307.3,3.2)mm yaw=+0.7deg mask=22x22mm
+[python3-2] [INFO] [1797601326.126673911] [cube_pose_detector]: Detected: cube1, tip | base=(306.6,3.1)mm yaw=+0.8deg mask=20x24mm
+[python3-2] [INFO] [1797601328.148426198] [cube_pose_detector]: Detected: cube1, tip | base=(306.9,3.1)mm yaw=+0.7deg mask=20x22mm
+[python3-2] [INFO] [1797601330.248099514] [cube_pose_detector]: Detected: cube1, tip | base=(307.2,3.0)mm yaw=+0.6deg mask=22x22mm
+[python3-2] [INFO] [1797601332.291805622] [cube_pose_detector]: Detected: cube1, tip | base=(307.5,3.0)mm yaw=+0.8deg mask=22x24mm
+[top_camera_publisher-1] GST_ARGUS: Cleaning up
+[top_camera_publisher-1] CONSUMER: Done Success
+[python3-2] Traceback (most recent call last):
+[python3-2]   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[python3-2]     return _run_code(code, main_globals, None,
+[python3-2]   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[python3-2]     exec(code, run_globals)
+[python3-2]   File "/home/wen/1218/yolo/build/cube_vision/cube_vision/cube_pose_detector.py", line 116, in <module>
+[python3-2]     main()
+[python3-2]   File "/home/wen/1218/yolo/build/cube_vision/cube_vision/cube_pose_detector.py", line 105, in main
+[python3-2]     rclpy.spin(node)
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[python3-2]     executor.spin_once()
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 776, in spin_once
+[python3-2]     self._spin_once_impl(timeout_sec)
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 765, in _spin_once_impl
+[python3-2]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 748, in wait_for_ready_callbacks
+[python3-2]     return next(self._cb_iter)
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 649, in _wait_for_ready_callbacks
+[python3-2]     raise ExternalShutdownException()
+[python3-2] rclpy.executors.ExternalShutdownException
+[top_camera_publisher-1] GST_ARGUS: Done Success
+[top_camera_publisher-1] Traceback (most recent call last):
+[top_camera_publisher-1]   File "/home/wen/1218/yolo/install/yolo_vision/lib/yolo_vision/top_camera_publisher", line 33, in <module>
+[top_camera_publisher-1]     sys.exit(load_entry_point('yolo-vision', 'console_scripts', 'top_camera_publisher')())
+[top_camera_publisher-1]   File "/home/wen/1218/yolo/build/yolo_vision/yolo_vision/top_camera_publisher.py", line 49, in main
+[top_camera_publisher-1]     rclpy.spin(node)
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[top_camera_publisher-1]     executor.spin_once()
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 776, in spin_once
+[top_camera_publisher-1]     self._spin_once_impl(timeout_sec)
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 765, in _spin_once_impl
+[top_camera_publisher-1]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 748, in wait_for_ready_callbacks
+[top_camera_publisher-1]     return next(self._cb_iter)
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 649, in _wait_for_ready_callbacks
+[top_camera_publisher-1]     raise ExternalShutdownException()
+[top_camera_publisher-1] rclpy.executors.ExternalShutdownException
+[ERROR] [top_camera_publisher-1]: process has died [pid 27927, exit code 1, cmd '/home/wen/1218/yolo/install/yolo_vision/lib/yolo_vision/top_camera_publisher --ros-args -r __node:=top_camera_publisher --params-file /tmp/launch_params_4u2p8m36'].
+[ERROR] [python3-2]: process has died [pid 27929, exit code 1, cmd '/home/wen/RobotLab/.venv/bin/python3 -m cube_vision.cube_pose_detector --ros-args -r __node:=cube_pose_detector -p config_path:=/home/wen/1218/yolo/yolo_vision/config/vision.yaml -p model_path:=/home/wen/1218/yolo/yolo_vision/models/vision_pose_best.pt -p cube_config_path:=/home/wen/1218/yolo/cube_vision/config/cube_pose.yaml -p calibration_path:=/home/wen/1218/yolo/cube_vision/config/top_camera_calibration.yaml -p occlusion_fallback:=false'].

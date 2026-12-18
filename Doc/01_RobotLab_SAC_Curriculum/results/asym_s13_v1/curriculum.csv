@@ -1,2 +1,0 @@
-timesteps,event,frontier,probabilities,success_rates
-0,start,full,"{""release"": 0.06666666666666667, ""place"": 0.06666666666666667, ""carry"": 0.06666666666666667, ""close"": 0.06666666666666667, ""descend"": 0.06666666666666667, ""grasp"": 0.06666666666666667, ""full"": 0.6}","{""release"": null, ""place"": null, ""carry"": null, ""close"": null, ""descend"": null, ""grasp"": null, ""full"": null}"

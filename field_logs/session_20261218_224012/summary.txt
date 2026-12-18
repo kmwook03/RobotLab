@@ -1,0 +1,8 @@
+session: session_20261218_224012
+policy: ../../Model/01v3_RobotLab_PPO/policies/v3_ft_policy_final.zip
+dry_run: false
+success: 0  timeout: 1  failure/stopped: 2
+trial started
+trial finished: timeout after 601 steps (0 overruns); holding the last target
+stopped: operator
+stopped: shutdown

@@ -1,5 +1,0 @@
-timesteps,event,frontier,probabilities,success_rates
-0,start,release,"{""release"": 1.0}","{""release"": null, ""place"": null, ""carry"": null, ""grasp"": null, ""full"": null}"
-48304,advance,place,"{""release"": 0.4, ""place"": 0.6}","{""release"": 0.6, ""place"": null, ""carry"": null, ""grasp"": null, ""full"": 0.0}"
-101944,advance,carry,"{""release"": 0.2, ""place"": 0.2, ""carry"": 0.6}","{""release"": 0.95, ""place"": 0.6, ""carry"": null, ""grasp"": null, ""full"": 0.0}"
-155088,advance,grasp,"{""release"": 0.13333333333333333, ""place"": 0.13333333333333333, ""carry"": 0.13333333333333333, ""grasp"": 0.6}","{""release"": 0.97, ""place"": 0.7, ""carry"": 0.6, ""grasp"": null, ""full"": 0.0}"

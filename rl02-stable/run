@@ -1,0 +1,77 @@
+#!/usr/bin/env bash
+set -e
+here=$(cd "$(dirname "$0")" && pwd -P)
+root="$HOME/RobotLab"
+setup(){ source "$root/field_setup.bash" "$1" || exit 1; }
+policy=policies/policy_z12_router90.zip
+load02(){
+  setup check
+  cd "$here"
+  policy=policies/policy_z12_router90.zip
+  test -s "$policy" && test -s robot_params.yaml || exit 1
+  unset ROBOTLAB_BOARD_CALIBRATION
+}
+verify(){
+  test "$(ros2 node list | grep -cx /policy_runner)" = 1 || { echo "policy_runner 개수 확인"; return 1; }
+  ros2 param get /policy_runner dry_run | grep -iE "value is: $1$" || { echo "dry_run 모드 확인"; return 1; }
+  ros2 topic info /policy_runner/enable | grep -E '^Subscription count: 1$' || return 1
+}
+pub(){ timeout 5s ros2 topic pub --once "$1" std_msgs/msg/Bool "{data: $2}"; }
+case "${1:-}" in
+  camera)
+    setup vision
+    test -s cube_vision/config/top_camera_calibration.yaml
+    exec env -u DISPLAY ros2 launch cube_vision cube_vision.launch.py \
+      python_executable:="$(command -v python3)" \
+      config_path:="$PWD/yolo_vision/config/vision.yaml" \
+      model_path:="$PWD/yolo_vision/models/vision_pose_best.pt" \
+      cube_config_path:="$PWD/cube_vision/config/cube_pose.yaml" \
+      calibration_path:="$PWD/cube_vision/config/top_camera_calibration.yaml" ;;
+  driver) load02; exec python -m pick_place.arm_driver_load ;;
+  xy) setup check; timeout 8s ros2 topic echo --once /vision/cube/pose ;;
+  joints) load02; timeout 5s ros2 topic echo --once /joint_states; exec python -m pick_place.joint_check --ros-args --params-file robot_params.yaml ;;
+  ready) load02; exec python ready_pose.py ;;
+  reset) load02; exec python ready_pose.py --reset ;;
+  trial)
+    load02
+    verify false
+    ros2 param get /policy_runner stable_profile | grep -i "value is: true$" || { echo "D: start rl02-stable first"; exit 1; }
+    python ready_pose.py && pub /policy_runner/enable true ;;
+  preview|live)
+    load02
+    dry=true
+    if [[ "$1" == live ]]; then dry=false; fi
+    nodes=$(ros2 node list)
+    if grep -x /policy_runner >/dev/null <<<"$nodes"; then echo "기존 policy_runner 종료 후 재시도"; exit 1; fi
+    exec python -m pick_place.ros_node --ros-args --params-file robot_params.yaml \
+      -p policy:="$policy" \
+      -p dry_run:="$dry" \
+      -p hold_lift_x:=false \
+      -p stable_profile:=true \
+      -p result_return:=true \
+      -p recover_empty:=true \
+      -p center_release:=true \
+      -p return_after_miss:=true \
+      -p lift_progress_grace:=true \
+      -p release_reacquire:=true \
+      -p pick_clearance:=true \
+      -p placement_guard:=true \
+      -p pick_x_mm:="${2:-3.0}" \
+      -p return_neutral:=true ;;
+  test)
+    setup check; verify true
+    pub /policy_runner/enable true
+    code=0
+    timeout 5s ros2 topic echo --once /policy_runner/joint_targets_preview || code=$?
+    pub /policy_runner/enable false
+    exit "$code" ;;
+  check)
+    setup check; verify false
+    for param in joint_offsets gripper_load_scale sag_comp_gain sag_comp_max_rad hold_lift_x; do ros2 param get /policy_runner "$param"; done
+    ros2 topic info /joint_states; ros2 topic info /joint_targets ;;
+  torque) setup check; verify false; pub /safety/torque_enable true ;;
+  start) setup check; verify false; pub /policy_runner/enable true ;;
+  stop) setup base; pub /policy_runner/enable false ;;
+  off) setup base; pub /safety/torque_enable false ;;
+  *) echo "camera xy driver joints preview test live check ready trial reset torque start stop off"; exit 2 ;;
+esac

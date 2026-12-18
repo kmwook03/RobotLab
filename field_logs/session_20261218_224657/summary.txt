@@ -1,0 +1,6 @@
+session: session_20261218_224657
+policy: ../../Model/01v3_RobotLab_PPO/policies/v3_ft_policy_final.zip
+dry_run: false
+success: 0  timeout: 0  failure/stopped: 2
+stopped: operator
+stopped: shutdown

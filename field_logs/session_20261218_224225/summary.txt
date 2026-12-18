@@ -1,0 +1,14 @@
+session: session_20261218_224225
+policy: ../../Model/01v3_RobotLab_PPO/policies/v3_ft_policy_final.zip
+dry_run: false
+success: 2  timeout: 1  failure/stopped: 3
+trial started
+trial finished: timeout after 601 steps (0 overruns); holding the last target
+trial started
+trial finished: success after 246 steps (0 overruns); holding the last target
+trial started
+stopped: no cube detection for 5.0 s
+trial started
+trial finished: success after 191 steps (0 overruns); holding the last target
+stopped: operator
+stopped: shutdown

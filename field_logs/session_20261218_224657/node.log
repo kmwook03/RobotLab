@@ -1,0 +1,4 @@
+[INFO] [1797601637.391012207] [policy_runner]: 처짐 보정: gain=0.30, 상한 5.7°
+[INFO] [1797601637.415778918] [policy_runner]: policy=../../Model/01v3_RobotLab_PPO/policies/v3_ft_policy_final.zip dry_run=False targets -> /joint_targets (joint_state) rate=20 Hz
+[WARN] [1797601734.281951293] [policy_runner]: stopped: operator
+[WARN] [1797601740.356223872] [policy_runner]: stopped: shutdown

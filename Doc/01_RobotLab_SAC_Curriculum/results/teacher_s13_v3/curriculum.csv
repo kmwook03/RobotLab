@@ -1,8 +1,0 @@
-timesteps,event,frontier,probabilities,success_rates
-0,start,release,"{""release"": 1.0}","{""release"": null, ""place"": null, ""carry"": null, ""close"": null, ""descend"": null, ""grasp"": null, ""full"": null}"
-26280,advance,place,"{""release"": 0.4, ""place"": 0.6}","{""release"": 0.6, ""place"": null, ""carry"": null, ""close"": null, ""descend"": null, ""grasp"": null, ""full"": 0.0}"
-83792,advance,carry,"{""release"": 0.2, ""place"": 0.2, ""carry"": 0.6}","{""release"": 0.89, ""place"": 0.6, ""carry"": null, ""close"": null, ""descend"": null, ""grasp"": null, ""full"": 0.0}"
-190200,advance,close,"{""release"": 0.13333333333333333, ""place"": 0.13333333333333333, ""carry"": 0.13333333333333333, ""close"": 0.6}","{""release"": 0.94, ""place"": 0.82, ""carry"": 0.6, ""close"": null, ""descend"": null, ""grasp"": null, ""full"": 0.0}"
-436136,advance,descend,"{""release"": 0.1, ""place"": 0.1, ""carry"": 0.1, ""close"": 0.1, ""descend"": 0.6}","{""release"": 0.98, ""place"": 0.91, ""carry"": 0.84, ""close"": 0.6, ""descend"": null, ""grasp"": null, ""full"": 0.0}"
-459456,advance,grasp,"{""release"": 0.08, ""place"": 0.08, ""carry"": 0.08, ""close"": 0.08, ""descend"": 0.08, ""grasp"": 0.6}","{""release"": 0.99, ""place"": 0.93, ""carry"": 0.85, ""close"": 0.61, ""descend"": 0.67, ""grasp"": null, ""full"": 0.0}"
-608432,advance,full,"{""release"": 0.06666666666666667, ""place"": 0.06666666666666667, ""carry"": 0.06666666666666667, ""close"": 0.06666666666666667, ""descend"": 0.06666666666666667, ""grasp"": 0.06666666666666667, ""full"": 0.6}","{""release"": 0.95, ""place"": 0.93, ""carry"": 0.83, ""close"": 0.64, ""descend"": 0.58, ""grasp"": 0.6, ""full"": 0.0}"

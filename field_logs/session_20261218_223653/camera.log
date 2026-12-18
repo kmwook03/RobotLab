@@ -1,0 +1,127 @@
+[INFO] [launch]: All log files can be found below /home/wen/.ros/log/2026-12-18-22-36-54-420662-soda-desktop-27051
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [top_camera_publisher-1]: process started with pid [27093]
+[INFO] [python3-2]: process started with pid [27095]
+[top_camera_publisher-1] GST_ARGUS: Creating output stream
+[top_camera_publisher-1] CONSUMER: Waiting until producer is connected...
+[top_camera_publisher-1] GST_ARGUS: Available Sensor modes :
+[top_camera_publisher-1] GST_ARGUS: 3280 x 2464 FR = 21.000000 fps Duration = 47619048 ; Analog Gain range min 1.000000, max 10.625000; Exposure Range min 13000, max 683709000;
+[top_camera_publisher-1] 
+[top_camera_publisher-1] GST_ARGUS: 3280 x 1848 FR = 28.000001 fps Duration = 35714284 ; Analog Gain range min 1.000000, max 10.625000; Exposure Range min 13000, max 683709000;
+[top_camera_publisher-1] 
+[top_camera_publisher-1] GST_ARGUS: 1920 x 1080 FR = 29.999999 fps Duration = 33333334 ; Analog Gain range min 1.000000, max 10.625000; Exposure Range min 13000, max 683709000;
+[top_camera_publisher-1] 
+[top_camera_publisher-1] GST_ARGUS: 1640 x 1232 FR = 29.999999 fps Duration = 33333334 ; Analog Gain range min 1.000000, max 10.625000; Exposure Range min 13000, max 683709000;
+[top_camera_publisher-1] 
+[top_camera_publisher-1] GST_ARGUS: 1280 x 720 FR = 59.999999 fps Duration = 16666667 ; Analog Gain range min 1.000000, max 10.625000; Exposure Range min 13000, max 683709000;
+[top_camera_publisher-1] 
+[top_camera_publisher-1] GST_ARGUS: Running with following settings:
+[top_camera_publisher-1]    Camera index = 0 
+[top_camera_publisher-1]    Camera mode  = 2 
+[top_camera_publisher-1]    Output Stream W = 1920 H = 1080 
+[top_camera_publisher-1]    seconds to Run    = 0 
+[top_camera_publisher-1]    Frame Rate = 29.999999 
+[top_camera_publisher-1] GST_ARGUS: Setup Complete, Starting captures for 0 seconds
+[top_camera_publisher-1] GST_ARGUS: Starting repeat capture requests.
+[top_camera_publisher-1] CONSUMER: Producer has connected; continuing.
+[top_camera_publisher-1] [ WARN:0@0.928] global cap_gstreamer.cpp:1777 open OpenCV | GStreamer warning: Cannot query video position: status=0, value=-1, duration=-1
+[top_camera_publisher-1] [INFO] [1797601015.976526637] [top_camera_publisher]: Publishing Topcam on /top_cam (640x480, bgr8)
+[python3-2] [INFO] [1797601019.293937688] [cube_pose_detector]: YOLO classes: cube1, cube2, tip
+[python3-2] [INFO] [1797601019.315811218] [cube_pose_detector]: Calibration RMS 1.1 mm: /home/wen/1218/yolo/cube_vision/config/top_camera_calibration.yaml
+[python3-2] [INFO] [1797601019.319015038] [cube_pose_detector]: Cube pose: class 'cube1' -> /vision/cube/pose
+[python3-2] [INFO] [1797601021.602717442] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601023.607646789] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601025.643498060] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601027.650727538] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601029.691968356] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601031.708607363] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601033.747650132] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601035.792461023] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601037.796812933] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601039.802814706] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601041.845841294] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601043.849152357] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601045.914108348] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601047.945634048] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601050.002283500] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601052.041918833] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601054.044476708] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601056.094949505] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601058.096936314] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601060.145021582] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601062.192592490] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601064.304364822] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601066.341318146] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601068.342888935] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601070.344912895] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601072.397358477] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601074.443114775] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601076.449927742] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601078.494346541] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601080.513243106] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601082.559160241] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601084.595187504] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601086.652003385] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601088.670791079] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[top_camera_publisher-1] GST_ARGUS: Cleaning up
+[top_camera_publisher-1] CONSUMER: Done Success
+[python3-2] Traceback (most recent call last):
+[python3-2]   File "/home/wen/1218/yolo/build/cube_vision/cube_vision/cube_pose_detector.py", line 72, in _on_image
+[python3-2]     self._publish_detections(image, detections)
+[python3-2]   File "/home/wen/1218/yolo/build/yolo_vision/yolo_vision/yolo_object_detector.py", line 54, in _publish_detections
+[python3-2]     publishers["detected"].publish(Bool(data=detection is not None))
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/publisher.py", line 70, in publish
+[python3-2]     self.__publisher.publish(msg)
+[python3-2] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at /home/soda/ros2_base/src/ros2/rcl/rcl/src/rcl/publisher.c:389
+[python3-2] 
+[python3-2] During handling of the above exception, another exception occurred:
+[python3-2] 
+[python3-2] Traceback (most recent call last):
+[python3-2]   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[python3-2]     return _run_code(code, main_globals, None,
+[python3-2]   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[python3-2]     exec(code, run_globals)
+[python3-2]   File "/home/wen/1218/yolo/build/cube_vision/cube_vision/cube_pose_detector.py", line 116, in <module>
+[python3-2]     main()
+[python3-2]   File "/home/wen/1218/yolo/build/cube_vision/cube_vision/cube_pose_detector.py", line 105, in main
+[python3-2]     rclpy.spin(node)
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[python3-2]     executor.spin_once()
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 776, in spin_once
+[python3-2]     self._spin_once_impl(timeout_sec)
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 773, in _spin_once_impl
+[python3-2]     raise handler.exception()
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/task.py", line 254, in __call__
+[python3-2]     self._handler.send(None)
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 463, in handler
+[python3-2]     await call_coroutine(entity, arg)
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 382, in _execute_subscription
+[python3-2]     await await_or_execute(sub.callback, msg)
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 107, in await_or_execute
+[python3-2]     return callback(*args)
+[python3-2]   File "/home/wen/1218/yolo/build/cube_vision/cube_vision/cube_pose_detector.py", line 93, in _on_image
+[python3-2]     self._publish_detections(image, {})
+[python3-2]   File "/home/wen/1218/yolo/build/yolo_vision/yolo_vision/yolo_object_detector.py", line 54, in _publish_detections
+[python3-2]     publishers["detected"].publish(Bool(data=detection is not None))
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/publisher.py", line 70, in publish
+[python3-2]     self.__publisher.publish(msg)
+[python3-2] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at /home/soda/ros2_base/src/ros2/rcl/rcl/src/rcl/publisher.c:389
+[top_camera_publisher-1] GST_ARGUS: Done Success
+[top_camera_publisher-1] Traceback (most recent call last):
+[top_camera_publisher-1]   File "/home/wen/1218/yolo/install/yolo_vision/lib/yolo_vision/top_camera_publisher", line 33, in <module>
+[top_camera_publisher-1]     sys.exit(load_entry_point('yolo-vision', 'console_scripts', 'top_camera_publisher')())
+[top_camera_publisher-1]   File "/home/wen/1218/yolo/build/yolo_vision/yolo_vision/top_camera_publisher.py", line 49, in main
+[top_camera_publisher-1]     rclpy.spin(node)
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[top_camera_publisher-1]     executor.spin_once()
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 776, in spin_once
+[top_camera_publisher-1]     self._spin_once_impl(timeout_sec)
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 765, in _spin_once_impl
+[top_camera_publisher-1]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 748, in wait_for_ready_callbacks
+[top_camera_publisher-1]     return next(self._cb_iter)
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 649, in _wait_for_ready_callbacks
+[top_camera_publisher-1]     raise ExternalShutdownException()
+[top_camera_publisher-1] rclpy.executors.ExternalShutdownException
+[ERROR] [top_camera_publisher-1]: process has died [pid 27093, exit code 1, cmd '/home/wen/1218/yolo/install/yolo_vision/lib/yolo_vision/top_camera_publisher --ros-args -r __node:=top_camera_publisher --params-file /tmp/launch_params_5bkkexk4'].
+[ERROR] [python3-2]: process has died [pid 27095, exit code 1, cmd '/home/wen/RobotLab/.venv/bin/python3 -m cube_vision.cube_pose_detector --ros-args -r __node:=cube_pose_detector -p config_path:=/home/wen/1218/yolo/yolo_vision/config/vision.yaml -p model_path:=/home/wen/1218/yolo/yolo_vision/models/vision_pose_best.pt -p cube_config_path:=/home/wen/1218/yolo/cube_vision/config/cube_pose.yaml -p calibration_path:=/home/wen/1218/yolo/cube_vision/config/top_camera_calibration.yaml -p occlusion_fallback:=false'].

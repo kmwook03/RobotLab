@@ -1,0 +1,72 @@
+[INFO] [1797601365.672420108] [policy_runner]: 처짐 보정: gain=0.30, 상한 5.7°
+[INFO] [1797601365.694641652] [policy_runner]: policy=../../Model/01v3_RobotLab_PPO/policies/v3_ft_policy_final.zip dry_run=False targets -> /joint_targets (joint_state) rate=20 Hz
+[INFO] [1797601377.759370231] [policy_runner]: trial started
+[INFO] [1797601378.751374364] [policy_runner]: t=  1.0s cube=(0.307,0.003) age=0.10s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601379.751460738] [policy_runner]: t=  2.0s cube=(0.308,0.003) age=0.05s held=False load=-0.28 ik_rejected=False
+[INFO] [1797601380.751041937] [policy_runner]: t=  3.0s cube=(0.308,0.006) age=0.85s held=False load=0.24 ik_rejected=False
+[INFO] [1797601381.751426212] [policy_runner]: t=  4.0s cube=(0.308,0.006) age=1.85s held=False load=-0.44 ik_rejected=False
+[INFO] [1797601382.755268845] [policy_runner]: t=  5.0s cube=(0.299,-0.003) age=0.05s held=False load=-0.44 ik_rejected=False
+[INFO] [1797601383.752497782] [policy_runner]: t=  6.0s cube=(0.299,-0.003) age=0.70s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601384.751662131] [policy_runner]: t=  7.0s cube=(0.299,-0.003) age=1.70s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601385.756251805] [policy_runner]: t=  8.0s cube=(0.301,-0.004) age=0.50s held=False load=-0.32 ik_rejected=False
+[INFO] [1797601386.751483662] [policy_runner]: t=  9.0s cube=(0.301,-0.004) age=1.50s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601387.751427981] [policy_runner]: t= 10.0s cube=(0.300,-0.003) age=0.35s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601388.752959889] [policy_runner]: t= 11.0s cube=(0.300,-0.003) age=1.35s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601389.751730589] [policy_runner]: t= 12.0s cube=(0.301,-0.004) age=0.15s held=False load=-0.28 ik_rejected=False
+[INFO] [1797601390.753048567] [policy_runner]: t= 13.0s cube=(0.301,-0.004) age=1.15s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601391.753860604] [policy_runner]: t= 14.0s cube=(0.300,-0.004) age=0.05s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601392.751372624] [policy_runner]: t= 15.0s cube=(0.300,-0.004) age=1.05s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601393.752979063] [policy_runner]: t= 16.0s cube=(0.300,-0.003) age=0.05s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601394.753075836] [policy_runner]: t= 17.0s cube=(0.300,-0.003) age=1.05s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601395.753126399] [policy_runner]: t= 18.0s cube=(0.301,-0.003) age=0.10s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601396.753709210] [policy_runner]: t= 19.0s cube=(0.300,-0.003) age=0.95s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601397.750804476] [policy_runner]: t= 20.0s cube=(0.301,-0.003) age=0.05s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601398.755507369] [policy_runner]: t= 21.0s cube=(0.300,-0.004) age=0.84s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601399.752746097] [policy_runner]: t= 22.0s cube=(0.300,-0.003) age=0.05s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601400.750899265] [policy_runner]: t= 23.0s cube=(0.300,-0.003) age=0.60s held=False load=1.80 ik_rejected=False
+[INFO] [1797601401.750928067] [policy_runner]: t= 24.0s cube=(0.295,-0.001) age=1.60s held=False load=-3.88 ik_rejected=False
+[INFO] [1797601402.753226376] [policy_runner]: t= 25.0s cube=(0.297,-0.005) age=0.05s held=False load=-0.44 ik_rejected=False
+[INFO] [1797601403.753051520] [policy_runner]: t= 26.0s cube=(0.299,-0.005) age=0.45s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601404.751472284] [policy_runner]: t= 27.0s cube=(0.300,-0.006) age=0.05s held=False load=-0.32 ik_rejected=False
+[INFO] [1797601405.756853734] [policy_runner]: t= 28.0s cube=(0.299,-0.006) age=0.55s held=False load=1.96 ik_rejected=False
+[INFO] [1797601406.752042709] [policy_runner]: t= 29.0s cube=(0.317,-0.005) age=0.05s held=True load=0.36 ik_rejected=False
+[INFO] [1797601407.755585647] [policy_runner]: t= 30.0s cube=(0.362,0.010) age=0.95s held=True load=0.36 ik_rejected=False
+[INFO] [1797601407.796771634] [policy_runner]: trial finished: timeout after 601 steps (0 overruns); holding the last target
+[INFO] [1797601443.347178333] [policy_runner]: trial started
+[WARN] [1797601443.395170280] [policy_runner]: control loop paused 35600 ms
+[INFO] [1797601444.352684650] [policy_runner]: t=  1.0s cube=(0.298,-0.004) age=0.05s held=False load=0.40 ik_rejected=False
+[INFO] [1797601445.356369417] [policy_runner]: t=  2.0s cube=(0.298,-0.004) age=0.05s held=False load=0.32 ik_rejected=False
+[INFO] [1797601446.352560416] [policy_runner]: t=  3.0s cube=(0.298,-0.004) age=0.10s held=False load=0.36 ik_rejected=False
+[INFO] [1797601447.352593823] [policy_runner]: t=  4.0s cube=(0.299,-0.002) age=0.20s held=False load=1.48 ik_rejected=False
+[INFO] [1797601448.351942464] [policy_runner]: t=  5.0s cube=(0.312,0.003) age=0.05s held=False load=-1.92 ik_rejected=False
+[INFO] [1797601449.356264314] [policy_runner]: t=  6.0s cube=(0.313,0.003) age=0.05s held=False load=2.16 ik_rejected=False
+[INFO] [1797601450.351076789] [policy_runner]: t=  7.0s cube=(0.328,-0.014) age=0.05s held=False load=-1.64 ik_rejected=False
+[INFO] [1797601451.354940699] [policy_runner]: t=  8.0s cube=(0.341,-0.007) age=0.05s held=True load=1.72 ik_rejected=False
+[INFO] [1797601452.351849137] [policy_runner]: t=  9.0s cube=(0.391,-0.005) age=0.05s held=False load=-3.52 ik_rejected=False
+[INFO] [1797601453.353840869] [policy_runner]: t= 10.0s cube=(0.389,-0.006) age=1.00s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601454.351247025] [policy_runner]: t= 11.0s cube=(0.388,-0.005) age=0.05s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601455.354423672] [policy_runner]: t= 12.0s cube=(0.388,-0.009) age=0.35s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601455.649301900] [policy_runner]: trial finished: success after 246 steps (0 overruns); holding the last target
+[INFO] [1797601508.062712349] [policy_runner]: trial started
+[WARN] [1797601508.094963931] [policy_runner]: control loop paused 52450 ms
+[INFO] [1797601509.054108064] [policy_runner]: t=  1.0s cube=(0.295,-0.001) age=0.10s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601510.051052661] [policy_runner]: t=  2.0s cube=(0.295,-0.002) age=0.55s held=True load=3.36 ik_rejected=False
+[INFO] [1797601511.051362012] [policy_runner]: t=  3.0s cube=(0.307,0.024) age=1.55s held=True load=0.36 ik_rejected=False
+[INFO] [1797601512.052361825] [policy_runner]: t=  4.0s cube=(0.350,0.026) age=2.55s held=True load=0.40 ik_rejected=False
+[INFO] [1797601513.053356326] [policy_runner]: t=  5.0s cube=(0.366,0.015) age=3.55s held=False load=-3.12 ik_rejected=False
+[INFO] [1797601514.050826002] [policy_runner]: t=  6.0s cube=(0.366,0.015) age=4.55s held=False load=-0.36 ik_rejected=False
+[WARN] [1797601514.545994620] [policy_runner]: stopped: no cube detection for 5.0 s
+[INFO] [1797601551.808788838] [policy_runner]: trial started
+[WARN] [1797601551.844657793] [policy_runner]: control loop paused 37300 ms
+[INFO] [1797601552.803516952] [policy_runner]: t=  1.0s cube=(0.297,-0.002) age=0.05s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601553.801045476] [policy_runner]: t=  2.0s cube=(0.300,-0.001) age=0.10s held=True load=2.16 ik_rejected=False
+[INFO] [1797601554.801651766] [policy_runner]: t=  3.0s cube=(0.331,0.012) age=1.05s held=True load=1.72 ik_rejected=False
+[INFO] [1797601555.801136663] [policy_runner]: t=  4.0s cube=(0.377,0.016) age=2.05s held=True load=1.72 ik_rejected=False
+[INFO] [1797601556.800793504] [policy_runner]: t=  5.0s cube=(0.377,0.016) age=3.05s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601557.804423381] [policy_runner]: t=  6.0s cube=(0.388,0.003) age=0.10s held=False load=3.52 ik_rejected=False
+[INFO] [1797601558.801982018] [policy_runner]: t=  7.0s cube=(0.387,-0.003) age=0.75s held=False load=-0.40 ik_rejected=False
+[INFO] [1797601559.802579411] [policy_runner]: t=  8.0s cube=(0.394,-0.005) age=0.05s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601560.803299882] [policy_runner]: t=  9.0s cube=(0.395,-0.005) age=0.05s held=False load=-0.36 ik_rejected=False
+[INFO] [1797601561.346974037] [policy_runner]: trial finished: success after 191 steps (0 overruns); holding the last target
+[WARN] [1797601581.702773226] [policy_runner]: stopped: operator
+[WARN] [1797601585.768681467] [policy_runner]: stopped: shutdown

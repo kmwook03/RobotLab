@@ -1,0 +1,647 @@
+[INFO] [launch]: All log files can be found below /home/wen/.ros/log/2026-12-18-22-49-46-807845-soda-desktop-29875
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [top_camera_publisher-1]: process started with pid [29917]
+[INFO] [python3-2]: process started with pid [29919]
+[top_camera_publisher-1] GST_ARGUS: Creating output stream
+[top_camera_publisher-1] CONSUMER: Waiting until producer is connected...
+[top_camera_publisher-1] GST_ARGUS: Available Sensor modes :
+[top_camera_publisher-1] GST_ARGUS: 3280 x 2464 FR = 21.000000 fps Duration = 47619048 ; Analog Gain range min 1.000000, max 10.625000; Exposure Range min 13000, max 683709000;
+[top_camera_publisher-1] 
+[top_camera_publisher-1] GST_ARGUS: 3280 x 1848 FR = 28.000001 fps Duration = 35714284 ; Analog Gain range min 1.000000, max 10.625000; Exposure Range min 13000, max 683709000;
+[top_camera_publisher-1] 
+[top_camera_publisher-1] GST_ARGUS: 1920 x 1080 FR = 29.999999 fps Duration = 33333334 ; Analog Gain range min 1.000000, max 10.625000; Exposure Range min 13000, max 683709000;
+[top_camera_publisher-1] 
+[top_camera_publisher-1] GST_ARGUS: 1640 x 1232 FR = 29.999999 fps Duration = 33333334 ; Analog Gain range min 1.000000, max 10.625000; Exposure Range min 13000, max 683709000;
+[top_camera_publisher-1] 
+[top_camera_publisher-1] GST_ARGUS: 1280 x 720 FR = 59.999999 fps Duration = 16666667 ; Analog Gain range min 1.000000, max 10.625000; Exposure Range min 13000, max 683709000;
+[top_camera_publisher-1] 
+[top_camera_publisher-1] GST_ARGUS: Running with following settings:
+[top_camera_publisher-1]    Camera index = 0 
+[top_camera_publisher-1]    Camera mode  = 2 
+[top_camera_publisher-1]    Output Stream W = 1920 H = 1080 
+[top_camera_publisher-1]    seconds to Run    = 0 
+[top_camera_publisher-1]    Frame Rate = 29.999999 
+[top_camera_publisher-1] GST_ARGUS: Setup Complete, Starting captures for 0 seconds
+[top_camera_publisher-1] GST_ARGUS: Starting repeat capture requests.
+[top_camera_publisher-1] CONSUMER: Producer has connected; continuing.
+[top_camera_publisher-1] [ WARN:0@0.892] global cap_gstreamer.cpp:1777 open OpenCV | GStreamer warning: Cannot query video position: status=0, value=-1, duration=-1
+[top_camera_publisher-1] [INFO] [1797601788.278982730] [top_camera_publisher]: Publishing Topcam on /top_cam (640x480, bgr8)
+[python3-2] [INFO] [1797601791.465717884] [cube_pose_detector]: YOLO classes: cube1, cube2, tip
+[python3-2] [INFO] [1797601791.486071731] [cube_pose_detector]: Calibration RMS 1.1 mm: /home/wen/1218/yolo/cube_vision/config/top_camera_calibration.yaml
+[python3-2] [INFO] [1797601791.489980765] [cube_pose_detector]: Cube pose: class 'cube1' -> /vision/cube/pose
+[python3-2] [INFO] [1797601793.855254627] [cube_pose_detector]: Detected: cube1, tip | base=(289.9,-15.1)mm yaw=+0.8deg mask=20x21mm
+[python3-2] [INFO] [1797601795.872217698] [cube_pose_detector]: Detected: cube1, tip | base=(290.0,-14.8)mm yaw=+0.8deg mask=20x20mm
+[python3-2] [INFO] [1797601797.903162562] [cube_pose_detector]: Detected: cube1, tip | base=(289.6,-14.6)mm yaw=+1.2deg mask=20x21mm
+[python3-2] [INFO] [1797601799.950898557] [cube_pose_detector]: Detected: cube1, tip | base=(290.0,-14.6)mm yaw=+0.7deg mask=20x21mm
+[python3-2] [INFO] [1797601801.998897764] [cube_pose_detector]: Detected: cube1, tip | base=(290.0,-14.6)mm yaw=+0.8deg mask=20x21mm
+[python3-2] [INFO] [1797601804.044346331] [cube_pose_detector]: Detected: cube1, tip | base=(289.8,-14.5)mm yaw=+0.8deg mask=20x21mm
+[python3-2] [INFO] [1797601806.046142917] [cube_pose_detector]: Detected: cube1, tip | base=(289.9,-15.0)mm yaw=+0.8deg mask=20x21mm
+[python3-2] [INFO] [1797601808.058634624] [cube_pose_detector]: Detected: cube1, tip | base=(290.4,-14.6)mm yaw=+0.8deg mask=20x21mm
+[python3-2] [INFO] [1797601810.095737964] [cube_pose_detector]: Detected: cube1, tip | base=(290.1,-14.7)mm yaw=+0.8deg mask=20x20mm
+[python3-2] [INFO] [1797601812.146134651] [cube_pose_detector]: Detected: cube1, tip | base=(290.2,-14.6)mm yaw=+0.8deg mask=20x21mm
+[python3-2] [INFO] [1797601814.255410798] [cube_pose_detector]: Detected: cube1, tip | base=(290.3,-14.6)mm yaw=+1.2deg mask=19x21mm
+[python3-2] [INFO] [1797601816.268116402] [cube_pose_detector]: Detected: cube1, tip | base=(290.3,-14.5)mm yaw=+0.8deg mask=20x21mm
+[python3-2] [INFO] [1797601818.350892867] [cube_pose_detector]: Detected: cube1, tip | base=(290.0,-14.5)mm yaw=+0.8deg mask=20x21mm
+[python3-2] [INFO] [1797601820.407328504] [cube_pose_detector]: Detected: cube1, tip | base=(289.5,-14.6)mm yaw=+0.7deg mask=20x21mm
+[python3-2] [INFO] [1797601822.458029651] [cube_pose_detector]: Detected: cube1, tip | base=(289.6,-14.4)mm yaw=+1.2deg mask=20x21mm
+[python3-2] [INFO] [1797601824.498609878] [cube_pose_detector]: Detected: cube1, tip | base=(290.0,-14.6)mm yaw=+0.8deg mask=20x21mm
+[python3-2] [INFO] [1797601826.546102629] [cube_pose_detector]: Detected: cube1, tip | base=(290.0,-14.6)mm yaw=+0.8deg mask=20x21mm
+[python3-2] [INFO] [1797601828.601526285] [cube_pose_detector]: Detected: cube1, tip | base=(290.4,-14.4)mm yaw=+0.8deg mask=20x21mm
+[python3-2] [INFO] [1797601830.606372410] [cube_pose_detector]: Detected: cube1, tip | base=(290.3,-14.7)mm yaw=+0.8deg mask=20x21mm
+[python3-2] [INFO] [1797601832.647309292] [cube_pose_detector]: Detected: cube1, tip | base=(290.4,-14.8)mm yaw=+1.4deg mask=20x21mm
+[python3-2] [INFO] [1797601834.698225583] [cube_pose_detector]: Detected: cube1, tip | base=(289.9,-14.8)mm yaw=+0.8deg mask=20x21mm
+[python3-2] [INFO] [1797601836.853127845] [cube_pose_detector]: Detected: cube1, tip | base=(289.7,-14.7)mm yaw=+0.8deg mask=20x22mm
+[python3-2] [INFO] [1797601838.902079059] [cube_pose_detector]: Detected: cube1, tip | base=(290.0,-14.8)mm yaw=+0.8deg mask=19x21mm
+[python3-2] [INFO] [1797601840.947857975] [cube_pose_detector]: Detected: cube1, tip | base=(290.3,-14.8)mm yaw=+1.2deg mask=20x20mm
+[python3-2] [INFO] [1797601842.999305681] [cube_pose_detector]: Detected: cube1, tip | base=(289.7,-14.7)mm yaw=+1.2deg mask=19x20mm
+[python3-2] [INFO] [1797601845.013501557] [cube_pose_detector]: Detected: cube1, tip | base=(290.7,-14.9)mm yaw=+0.7deg mask=21x22mm
+[python3-2] [INFO] [1797601847.015559015] [cube_pose_detector]: Detected: cube1, tip | base=(289.7,-14.7)mm yaw=+0.8deg mask=20x22mm
+[python3-2] [INFO] [1797601849.049436516] [cube_pose_detector]: Detected: cube1, tip | base=(290.0,-15.0)mm yaw=-3.9deg mask=20x21mm
+[python3-2] [INFO] [1797601851.059363917] [cube_pose_detector]: Detected: cube1, tip | base=(290.2,-14.6)mm yaw=+0.8deg mask=20x21mm
+[python3-2] [INFO] [1797601853.105807341] [cube_pose_detector]: Detected: cube1, tip | base=(289.4,-15.0)mm yaw=-8.6deg mask=20x21mm
+[python3-2] [INFO] [1797601855.147455868] [cube_pose_detector]: Detected: cube1, tip | base=(290.0,-15.0)mm yaw=+0.8deg mask=20x20mm
+[python3-2] [INFO] [1797601857.198446146] [cube_pose_detector]: Detected: cube1, tip | base=(289.7,-14.4)mm yaw=+0.8deg mask=20x20mm
+[python3-2] [INFO] [1797601859.207554951] [cube_pose_detector]: Detected: cube1, tip | base=(289.8,-14.8)mm yaw=+1.2deg mask=20x21mm
+[python3-2] [INFO] [1797601861.249749581] [cube_pose_detector]: Detected: cube1, tip | base=(289.7,-14.5)mm yaw=+1.2deg mask=19x21mm
+[python3-2] [INFO] [1797601863.264648014] [cube_pose_detector]: Detected: cube1, tip | base=(289.7,-15.0)mm yaw=+0.8deg mask=20x21mm
+[python3-2] [INFO] [1797601865.299368655] [cube_pose_detector]: Detected: cube1, tip | base=(292.3,-16.5)mm yaw=+0.7deg mask=19x23mm
+[python3-2] [INFO] [1797601867.311533209] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601869.349825045] [cube_pose_detector]: Detected: cube1, tip | base=(391.4,-13.2)mm yaw=+13.5deg mask=19x29mm
+[python3-2] [INFO] [1797601871.399047373] [cube_pose_detector]: Detected: cube1, tip | base=(390.4,-14.2)mm yaw=+37.9deg mask=21x27mm
+[python3-2] [INFO] [1797601873.449013957] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601875.451991230] [cube_pose_detector]: Detected: cube1, tip | base=(390.1,-10.4)mm yaw=+0.4deg mask=17x26mm
+[python3-2] [INFO] [1797601877.499119930] [cube_pose_detector]: Detected: cube1, tip | base=(410.3,8.1)mm yaw=-41.8deg mask=29x30mm
+[python3-2] [INFO] [1797601879.501533147] [cube_pose_detector]: Detected: cube1, tip | base=(427.4,19.3)mm yaw=-36.8deg mask=31x32mm
+[python3-2] [INFO] [1797601881.545711414] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601883.547989648] [cube_pose_detector]: Detected: cube1, tip | base=(435.7,13.6)mm yaw=+30.2deg mask=29x31mm
+[python3-2] [INFO] [1797601885.607765843] [cube_pose_detector]: Detected: cube1, tip | base=(437.3,15.1)mm yaw=+21.9deg mask=28x32mm
+[python3-2] [INFO] [1797601887.651307955] [cube_pose_detector]: Detected: cube1, tip | base=(434.5,14.8)mm yaw=+34.2deg mask=28x32mm
+[python3-2] [INFO] [1797601889.697052402] [cube_pose_detector]: Detected: cube1, tip | base=(435.8,14.5)mm yaw=+31.8deg mask=28x32mm
+[python3-2] [INFO] [1797601891.710660890] [cube_pose_detector]: Detected: cube1, tip | base=(434.9,15.4)mm yaw=+34.2deg mask=30x32mm
+[python3-2] [INFO] [1797601893.752002713] [cube_pose_detector]: Detected: cube1, tip | base=(435.7,15.2)mm yaw=+30.6deg mask=27x34mm
+[python3-2] [INFO] [1797601895.801953104] [cube_pose_detector]: Detected: cube1, tip | base=(434.7,14.8)mm yaw=+28.7deg mask=28x33mm
+[python3-2] [INFO] [1797601897.808818673] [cube_pose_detector]: Detected: cube1, tip | base=(435.4,16.0)mm yaw=+30.6deg mask=28x33mm
+[python3-2] [INFO] [1797601899.849119331] [cube_pose_detector]: Detected: cube1, tip | base=(435.3,15.2)mm yaw=+24.9deg mask=28x34mm
+[python3-2] [INFO] [1797601901.895288788] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601903.902616457] [cube_pose_detector]: Detected: cube1, tip | base=(292.4,-0.7)mm yaw=+1.5deg mask=20x22mm
+[python3-2] [INFO] [1797601905.951277255] [cube_pose_detector]: Detected: cube1, tip | base=(292.3,-1.4)mm yaw=+1.3deg mask=20x21mm
+[python3-2] [INFO] [1797601908.012799861] [cube_pose_detector]: Detected: cube1, tip | base=(292.6,-1.5)mm yaw=+1.3deg mask=20x22mm
+[python3-2] [INFO] [1797601910.047263464] [cube_pose_detector]: Detected: cube1, tip | base=(292.8,-0.9)mm yaw=+1.3deg mask=20x23mm
+[python3-2] [INFO] [1797601912.097243294] [cube_pose_detector]: Detected: cube1, tip | base=(292.5,-2.1)mm yaw=+0.8deg mask=21x22mm
+[python3-2] [INFO] [1797601914.100346683] [cube_pose_detector]: Detected: cube1, tip | base=(292.4,-1.5)mm yaw=+1.3deg mask=20x21mm
+[python3-2] [INFO] [1797601916.107629422] [cube_pose_detector]: Detected: cube1, tip | base=(292.5,-1.4)mm yaw=+1.3deg mask=20x21mm
+[python3-2] [INFO] [1797601918.151160907] [cube_pose_detector]: Detected: cube1, tip | base=(292.5,-1.8)mm yaw=+1.5deg mask=20x22mm
+[python3-2] [INFO] [1797601920.194883825] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601922.197724514] [cube_pose_detector]: Detected: cube1, tip | base=(391.8,3.6)mm yaw=+0.3deg mask=20x24mm
+[python3-2] [INFO] [1797601924.245498424] [cube_pose_detector]: Detected: cube1, tip | base=(392.4,4.2)mm yaw=+1.5deg mask=25x26mm
+[python3-2] [INFO] [1797601926.246878953] [cube_pose_detector]: Detected: cube1, tip | base=(389.5,4.4)mm yaw=+0.3deg mask=19x22mm
+[python3-2] [INFO] [1797601928.299055679] [cube_pose_detector]: Detected: cube1, tip | base=(389.1,4.7)mm yaw=+1.4deg mask=19x22mm
+[python3-2] [INFO] [1797601930.346746097] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,5.9)mm yaw=+1.4deg mask=19x22mm
+[python3-2] [INFO] [1797601932.349588225] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601934.396511698] [cube_pose_detector]: Detected: cube1, tip | base=(390.1,3.2)mm yaw=+1.4deg mask=19x21mm
+[python3-2] [INFO] [1797601936.398166286] [cube_pose_detector]: Detected: cube1, tip | base=(389.9,4.3)mm yaw=+1.4deg mask=19x22mm
+[python3-2] [INFO] [1797601938.404504214] [cube_pose_detector]: Detected: cube1, tip | base=(389.6,4.5)mm yaw=+1.4deg mask=19x22mm
+[python3-2] [INFO] [1797601940.425501661] [cube_pose_detector]: Detected: cube1, tip | base=(389.7,4.9)mm yaw=+1.4deg mask=20x22mm
+[python3-2] [INFO] [1797601942.454330393] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601944.498144034] [cube_pose_detector]: Detected: cube1, tip | base=(304.8,7.1)mm yaw=+1.4deg mask=20x24mm
+[python3-2] [INFO] [1797601946.506883602] [cube_pose_detector]: Detected: cube1, tip | base=(289.3,1.7)mm yaw=+0.8deg mask=22x23mm
+[python3-2] [INFO] [1797601948.550828993] [cube_pose_detector]: Detected: cube1, tip | base=(289.4,0.1)mm yaw=+1.3deg mask=20x22mm
+[python3-2] [INFO] [1797601950.606570928] [cube_pose_detector]: Detected: cube1, tip | base=(289.8,-0.3)mm yaw=+1.3deg mask=20x24mm
+[python3-2] [INFO] [1797601952.649366188] [cube_pose_detector]: Detected: cube1, tip | base=(289.6,0.2)mm yaw=+1.3deg mask=22x22mm
+[python3-2] [INFO] [1797601954.651644483] [cube_pose_detector]: Detected: cube1, tip | base=(291.3,-1.0)mm yaw=+1.3deg mask=19x24mm
+[python3-2] [INFO] [1797601956.699679235] [cube_pose_detector]: Detected: cube1, tip | base=(289.8,-0.2)mm yaw=+0.8deg mask=20x21mm
+[python3-2] [INFO] [1797601958.719384081] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601960.761207330] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601962.859382954] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601964.874728377] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601966.897179582] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601968.909936989] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601970.945954640] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601972.949468604] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601974.953412475] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601976.995577754] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601979.019759434] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601981.059229875] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797601983.064365957] [cube_pose_detector]: Detected: cube1, tip | base=(387.0,5.8)mm yaw=+1.5deg mask=25x32mm
+[python3-2] [INFO] [1797601985.092489793] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797601987.095806531] [cube_pose_detector]: Detected: cube1, tip | base=(287.4,7.3)mm yaw=+1.4deg mask=20x21mm
+[python3-2] [INFO] [1797601989.148506989] [cube_pose_detector]: Detected: cube1, tip | base=(287.7,7.3)mm yaw=+1.4deg mask=22x23mm
+[python3-2] [INFO] [1797601991.202869343] [cube_pose_detector]: Detected: cube1, tip | base=(287.5,7.4)mm yaw=+0.7deg mask=22x22mm
+[python3-2] [INFO] [1797601993.255594505] [cube_pose_detector]: Detected: cube1, tip | base=(286.7,7.2)mm yaw=+1.4deg mask=19x22mm
+[python3-2] [INFO] [1797601995.262795957] [cube_pose_detector]: Detected: cube1, tip | base=(287.5,7.2)mm yaw=+1.4deg mask=22x22mm
+[python3-2] [INFO] [1797601997.298814984] [cube_pose_detector]: Detected: cube1, tip | base=(287.6,7.4)mm yaw=+1.4deg mask=19x22mm
+[python3-2] [INFO] [1797601999.347284281] [cube_pose_detector]: Detected: cube1, tip | base=(287.7,6.9)mm yaw=+0.9deg mask=22x22mm
+[python3-2] [INFO] [1797602001.359130190] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602003.371467545] [cube_pose_detector]: Detected: cube1, tip | base=(384.3,5.9)mm yaw=+6.9deg mask=26x29mm
+[python3-2] [INFO] [1797602005.396835579] [cube_pose_detector]: Detected: cube1, tip | base=(390.5,-1.1)mm yaw=+0.3deg mask=18x24mm
+[python3-2] [INFO] [1797602007.470586073] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602009.496249768] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602011.544847198] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.5)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602013.553517961] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.6)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602015.598728139] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.3)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602017.646788841] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.6)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602019.652367853] [cube_pose_detector]: Detected: cube1, tip | base=(388.8,-2.3)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602021.702749264] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.4)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602023.758830220] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.1)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602025.810560266] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.2)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602027.846524121] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602029.861061410] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602031.896771878] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.7)mm yaw=+0.3deg mask=20x24mm
+[python3-2] [INFO] [1797602033.907438439] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-1.9)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602035.948474323] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602037.996609875] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.9)mm yaw=-3.3deg mask=23x23mm
+[python3-2] [INFO] [1797602040.008183483] [cube_pose_detector]: Detected: cube1, tip | base=(388.8,-2.0)mm yaw=-13.9deg mask=23x23mm
+[python3-2] [INFO] [1797602042.012642029] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.4)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602044.047793464] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.6)mm yaw=-10.5deg mask=23x23mm
+[python3-2] [INFO] [1797602046.053070446] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.7)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602048.094324579] [cube_pose_detector]: Detected: cube1, tip | base=(389.1,-1.9)mm yaw=+1.3deg mask=24x24mm
+[python3-2] [INFO] [1797602050.103241431] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-1.9)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602052.145739041] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.5)mm yaw=-11.0deg mask=23x24mm
+[python3-2] [INFO] [1797602054.195827062] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602056.204838286] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.2)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602058.208942992] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.6)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602060.263174586] [cube_pose_detector]: Detected: cube1, tip | base=(388.8,-2.0)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602062.297514369] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.7)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602064.359218640] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.7)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602066.398552592] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-3.1)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602068.447583542] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.8)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602070.462460077] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.7)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602072.511914214] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.7)mm yaw=+0.4deg mask=22x24mm
+[python3-2] [INFO] [1797602074.560228749] [cube_pose_detector]: Detected: cube1, tip | base=(387.8,-2.5)mm yaw=+0.4deg mask=22x22mm
+[python3-2] [INFO] [1797602076.599860794] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.1)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602078.611825842] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.0)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602080.655927297] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.5)mm yaw=+0.4deg mask=22x24mm
+[python3-2] [INFO] [1797602082.697018030] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.0)mm yaw=+0.4deg mask=23x25mm
+[python3-2] [INFO] [1797602084.745829130] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.3)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602086.755314229] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.5)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602088.796397409] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.6)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602090.800517539] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.4)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602092.847300518] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.1)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602094.863833509] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.0)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602096.901721413] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.7)mm yaw=-6.9deg mask=23x23mm
+[python3-2] [INFO] [1797602098.911909838] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-1.9)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602100.948479957] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602102.997306290] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.8)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602105.016222295] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.2)mm yaw=-3.6deg mask=22x23mm
+[python3-2] [INFO] [1797602107.048197461] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.9)mm yaw=-3.6deg mask=23x23mm
+[python3-2] [INFO] [1797602109.059776571] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.8)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602111.096752339] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.7)mm yaw=+1.3deg mask=22x24mm
+[python3-2] [INFO] [1797602113.146408275] [cube_pose_detector]: Detected: cube1, tip | base=(387.6,-2.6)mm yaw=-3.3deg mask=23x23mm
+[python3-2] [INFO] [1797602115.206485754] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.5)mm yaw=+0.4deg mask=22x24mm
+[python3-2] [INFO] [1797602117.246708479] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602119.295955501] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.1)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602121.305022405] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-3.0)mm yaw=-10.3deg mask=23x24mm
+[python3-2] [INFO] [1797602123.352042162] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.8)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602125.396914274] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.6)mm yaw=+0.3deg mask=22x24mm
+[python3-2] [INFO] [1797602127.408581515] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.2)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602129.458992715] [cube_pose_detector]: Detected: cube1, tip | base=(387.7,-2.9)mm yaw=+1.3deg mask=22x22mm
+[python3-2] [INFO] [1797602131.503384197] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.7)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602133.505704951] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.3)mm yaw=-3.3deg mask=21x23mm
+[python3-2] [INFO] [1797602135.548363622] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.2)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602137.601660644] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.6)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602139.658367958] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.4)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602141.704201871] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.0)mm yaw=+1.3deg mask=23x24mm
+[python3-2] [INFO] [1797602143.745583654] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.9)mm yaw=+0.3deg mask=22x24mm
+[python3-2] [INFO] [1797602145.748724507] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.1)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602147.795043593] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-3.0)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602149.798034935] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.6)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602151.849179767] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.3)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602153.851741843] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.7)mm yaw=+1.3deg mask=21x23mm
+[python3-2] [INFO] [1797602155.900030614] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.1)mm yaw=+1.3deg mask=23x24mm
+[python3-2] [INFO] [1797602157.901862930] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.6)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602160.007374961] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.4)mm yaw=-10.5deg mask=23x23mm
+[python3-2] [INFO] [1797602162.054605446] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602164.058023559] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.4)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602166.099998583] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.4)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602168.147399443] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602170.156887836] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.6)mm yaw=-10.5deg mask=23x25mm
+[python3-2] [INFO] [1797602172.197909314] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.4)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602174.200174320] [cube_pose_detector]: Detected: cube1, tip | base=(387.9,-2.7)mm yaw=+0.3deg mask=22x24mm
+[python3-2] [INFO] [1797602176.205400671] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.8)mm yaw=-12.6deg mask=22x23mm
+[python3-2] [INFO] [1797602178.216709431] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.6)mm yaw=+0.4deg mask=23x25mm
+[python3-2] [INFO] [1797602180.265369834] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.2)mm yaw=-9.3deg mask=23x23mm
+[python3-2] [INFO] [1797602182.297981697] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.7)mm yaw=-3.6deg mask=23x23mm
+[python3-2] [INFO] [1797602184.346128222] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-3.2)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602186.402837967] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-1.9)mm yaw=-12.0deg mask=23x23mm
+[python3-2] [INFO] [1797602188.445903054] [cube_pose_detector]: Detected: cube1, tip | base=(387.9,-1.9)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602190.454832093] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.6)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602192.502662380] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.2)mm yaw=-3.6deg mask=23x23mm
+[python3-2] [INFO] [1797602194.545861776] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.4)mm yaw=-4.3deg mask=23x23mm
+[python3-2] [INFO] [1797602196.596447766] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.1)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602198.598410198] [cube_pose_detector]: Detected: cube1, tip | base=(387.9,-2.5)mm yaw=+0.4deg mask=22x24mm
+[python3-2] [INFO] [1797602200.610972868] [cube_pose_detector]: Detected: cube1, tip | base=(387.9,-2.3)mm yaw=+0.4deg mask=22x24mm
+[python3-2] [INFO] [1797602202.646429719] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.8)mm yaw=+1.3deg mask=22x23mm
+[python3-2] [INFO] [1797602204.707852309] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.7)mm yaw=+1.3deg mask=22x23mm
+[python3-2] [INFO] [1797602206.753774928] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.0)mm yaw=+1.3deg mask=23x24mm
+[python3-2] [INFO] [1797602208.799876850] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.8)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602210.803956942] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.2)mm yaw=-3.6deg mask=23x23mm
+[python3-2] [INFO] [1797602212.846423410] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.2)mm yaw=-3.6deg mask=23x23mm
+[python3-2] [INFO] [1797602214.896260503] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.9)mm yaw=-3.9deg mask=23x23mm
+[python3-2] [INFO] [1797602216.901451140] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.2)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602218.946685600] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.9)mm yaw=-10.5deg mask=23x23mm
+[python3-2] [INFO] [1797602220.997045371] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.7)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602223.001533801] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.0)mm yaw=+1.3deg mask=22x23mm
+[python3-2] [INFO] [1797602225.048653239] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.5)mm yaw=+1.3deg mask=21x23mm
+[python3-2] [INFO] [1797602227.097247846] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.1)mm yaw=+0.4deg mask=22x24mm
+[python3-2] [INFO] [1797602229.110417773] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.7)mm yaw=+0.4deg mask=23x25mm
+[python3-2] [INFO] [1797602231.156631092] [cube_pose_detector]: Detected: cube1, tip | base=(387.7,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602233.198679685] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.8)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602235.257814143] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.3)mm yaw=+0.4deg mask=24x24mm
+[python3-2] [INFO] [1797602237.301273581] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.4)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602239.346153914] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.2)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602241.348833432] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-3.0)mm yaw=+1.3deg mask=21x23mm
+[python3-2] [INFO] [1797602243.403266212] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.7)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602245.449484427] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.1)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602247.495844887] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.7)mm yaw=+1.3deg mask=22x23mm
+[python3-2] [INFO] [1797602249.504017029] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.6)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602251.508398925] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.1)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602253.545863222] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.9)mm yaw=-4.3deg mask=22x23mm
+[python3-2] [INFO] [1797602255.553027863] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.3)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602257.599010323] [cube_pose_detector]: Detected: cube1, tip | base=(389.0,-2.4)mm yaw=-12.0deg mask=23x23mm
+[python3-2] [INFO] [1797602259.648719697] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.6)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602261.650103798] [cube_pose_detector]: Detected: cube1, tip | base=(387.9,-2.8)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602263.696166166] [cube_pose_detector]: Detected: cube1, tip | base=(387.9,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602265.747714948] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.7)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602267.754357614] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.6)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602269.796197653] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.7)mm yaw=-9.2deg mask=23x23mm
+[python3-2] [INFO] [1797602271.798867314] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.3)mm yaw=+0.4deg mask=22x24mm
+[python3-2] [INFO] [1797602273.903356898] [cube_pose_detector]: Detected: cube1, tip | base=(387.7,-3.2)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602275.951001446] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.2)mm yaw=-3.3deg mask=21x23mm
+[python3-2] [INFO] [1797602278.005253034] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.1)mm yaw=+0.3deg mask=22x23mm
+[python3-2] [INFO] [1797602280.056636944] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.6)mm yaw=-4.3deg mask=23x23mm
+[python3-2] [INFO] [1797602282.095910087] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.0)mm yaw=-11.0deg mask=22x23mm
+[python3-2] [INFO] [1797602284.148091825] [cube_pose_detector]: Detected: cube1, tip | base=(387.5,-3.0)mm yaw=+1.3deg mask=22x23mm
+[python3-2] [INFO] [1797602286.151081819] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.5)mm yaw=-15.6deg mask=22x23mm
+[python3-2] [INFO] [1797602288.198763617] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.6)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602290.254072946] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-1.9)mm yaw=-3.6deg mask=23x23mm
+[python3-2] [INFO] [1797602292.298834776] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.4)mm yaw=+0.3deg mask=20x24mm
+[python3-2] [INFO] [1797602294.305810416] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602296.351918320] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.9)mm yaw=+0.3deg mask=20x24mm
+[python3-2] [INFO] [1797602298.404226399] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.6)mm yaw=+0.3deg mask=22x24mm
+[python3-2] [INFO] [1797602300.446573467] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.0)mm yaw=+0.3deg mask=23x25mm
+[python3-2] [INFO] [1797602302.502367297] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.7)mm yaw=-10.5deg mask=22x23mm
+[python3-2] [INFO] [1797602304.551223289] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-3.1)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602306.600327932] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.7)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602308.605619178] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602310.648123854] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602312.699534677] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.2)mm yaw=+1.3deg mask=23x24mm
+[python3-2] [INFO] [1797602314.712511826] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.2)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602316.748903146] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.9)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602318.753812264] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.7)mm yaw=-12.0deg mask=23x23mm
+[python3-2] [INFO] [1797602320.755662816] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.3)mm yaw=-13.8deg mask=24x24mm
+[python3-2] [INFO] [1797602322.801752895] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.4)mm yaw=+0.4deg mask=24x24mm
+[python3-2] [INFO] [1797602324.847876288] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.2)mm yaw=+0.4deg mask=20x24mm
+[python3-2] [INFO] [1797602326.899664695] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-3.0)mm yaw=-15.6deg mask=22x24mm
+[python3-2] [INFO] [1797602328.955546624] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.6)mm yaw=+0.4deg mask=22x24mm
+[python3-2] [INFO] [1797602330.997499307] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602332.999102776] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.7)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602335.045780304] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.3)mm yaw=-3.6deg mask=23x23mm
+[python3-2] [INFO] [1797602337.048285797] [cube_pose_detector]: Detected: cube1, tip | base=(387.7,-2.8)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602339.094905210] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.8)mm yaw=-10.5deg mask=23x24mm
+[python3-2] [INFO] [1797602341.106958287] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.5)mm yaw=+0.3deg mask=22x24mm
+[python3-2] [INFO] [1797602343.147180814] [cube_pose_detector]: Detected: cube1, tip | base=(388.9,-2.6)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602345.150425346] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.5)mm yaw=+0.4deg mask=23x25mm
+[python3-2] [INFO] [1797602347.197952191] [cube_pose_detector]: Detected: cube1, tip | base=(387.8,-2.2)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602349.257863704] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-1.6)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602351.300800941] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.9)mm yaw=+0.4deg mask=22x24mm
+[python3-2] [INFO] [1797602353.348194180] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602355.357523457] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.8)mm yaw=-7.9deg mask=23x23mm
+[python3-2] [INFO] [1797602357.399890493] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602359.456505478] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.4)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602361.502837582] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.0)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602363.556641981] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.4)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602365.598543524] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.7)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602367.606974330] [cube_pose_detector]: Detected: cube1, tip | base=(388.9,-2.6)mm yaw=-7.9deg mask=23x23mm
+[python3-2] [INFO] [1797602369.648743260] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-3.0)mm yaw=-3.6deg mask=23x23mm
+[python3-2] [INFO] [1797602371.660182261] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.6)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602373.705220773] [cube_pose_detector]: Detected: cube1, tip | base=(387.6,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602375.748142873] [cube_pose_detector]: Detected: cube1, tip | base=(387.9,-2.7)mm yaw=+0.3deg mask=22x24mm
+[python3-2] [INFO] [1797602377.797463939] [cube_pose_detector]: Detected: cube1, tip | base=(387.9,-2.6)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602379.845681950] [cube_pose_detector]: Detected: cube1, tip | base=(387.9,-2.6)mm yaw=+0.3deg mask=22x23mm
+[python3-2] [INFO] [1797602381.903758918] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.6)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602383.955164427] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.4)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602385.997067314] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.4)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602387.999438304] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.2)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602390.048010634] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.5)mm yaw=-12.6deg mask=23x23mm
+[python3-2] [INFO] [1797602392.058818886] [cube_pose_detector]: Detected: cube1, tip | base=(387.7,-2.9)mm yaw=+1.3deg mask=21x22mm
+[python3-2] [INFO] [1797602394.105419418] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.9)mm yaw=-11.0deg mask=23x23mm
+[python3-2] [INFO] [1797602396.147102520] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.5)mm yaw=-3.9deg mask=23x23mm
+[python3-2] [INFO] [1797602398.152022356] [cube_pose_detector]: Detected: cube1, tip | base=(387.9,-2.8)mm yaw=-9.3deg mask=23x23mm
+[python3-2] [INFO] [1797602400.164242030] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.0)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602402.196994951] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.6)mm yaw=-13.9deg mask=23x23mm
+[python3-2] [INFO] [1797602404.255315737] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.7)mm yaw=-10.5deg mask=22x23mm
+[python3-2] [INFO] [1797602406.296156529] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602408.302726709] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.5)mm yaw=-12.0deg mask=24x24mm
+[python3-2] [INFO] [1797602410.349183363] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.7)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602412.357446096] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.0)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602414.397947866] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.9)mm yaw=+0.4deg mask=22x22mm
+[python3-2] [INFO] [1797602416.447003864] [cube_pose_detector]: Detected: cube1, tip | base=(389.1,-2.6)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602418.457168633] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.5)mm yaw=-12.6deg mask=23x24mm
+[python3-2] [INFO] [1797602420.506038639] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602422.546829189] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.3)mm yaw=+0.3deg mask=22x24mm
+[python3-2] [INFO] [1797602424.596437403] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.1)mm yaw=+0.4deg mask=24x24mm
+[python3-2] [INFO] [1797602426.646307037] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.6)mm yaw=-6.9deg mask=23x24mm
+[python3-2] [INFO] [1797602428.752550677] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602430.798202463] [cube_pose_detector]: Detected: cube1, tip | base=(388.9,-2.2)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602432.846470843] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.2)mm yaw=+0.4deg mask=24x24mm
+[python3-2] [INFO] [1797602434.851546941] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.4)mm yaw=-10.5deg mask=23x24mm
+[python3-2] [INFO] [1797602436.902640852] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.7)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602438.950309717] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.7)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602440.997388125] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.7)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602443.001489909] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.7)mm yaw=-11.0deg mask=23x24mm
+[python3-2] [INFO] [1797602445.047923905] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.8)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602447.106279891] [cube_pose_detector]: Detected: cube1, tip | base=(386.6,-2.3)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602449.148135895] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-1.9)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602451.154546068] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.4)mm yaw=+1.3deg mask=21x23mm
+[python3-2] [INFO] [1797602453.206880416] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602455.302889307] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-3.0)mm yaw=-13.9deg mask=23x24mm
+[python3-2] [INFO] [1797602457.413468816] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.4)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602459.453320028] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-3.0)mm yaw=-3.9deg mask=23x23mm
+[python3-2] [INFO] [1797602461.501450994] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-3.1)mm yaw=+1.3deg mask=22x22mm
+[python3-2] [INFO] [1797602463.507302165] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.5)mm yaw=+1.3deg mask=22x23mm
+[python3-2] [INFO] [1797602465.546720463] [cube_pose_detector]: Detected: cube1, tip | base=(389.1,-1.7)mm yaw=-36.4deg mask=22x27mm
+[python3-2] [INFO] [1797602467.552613940] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.7)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602469.557150335] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602471.596985418] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.4)mm yaw=+0.4deg mask=23x25mm
+[python3-2] [INFO] [1797602473.607843272] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.8)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602475.611543310] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.8)mm yaw=-3.6deg mask=23x23mm
+[python3-2] [INFO] [1797602477.653059555] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.4)mm yaw=+0.4deg mask=24x25mm
+[python3-2] [INFO] [1797602479.704710449] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.8)mm yaw=+0.4deg mask=22x22mm
+[python3-2] [INFO] [1797602481.748143353] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.2)mm yaw=-7.9deg mask=22x23mm
+[python3-2] [INFO] [1797602483.756927836] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.5)mm yaw=+0.4deg mask=22x22mm
+[python3-2] [INFO] [1797602485.807884140] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.7)mm yaw=+0.4deg mask=21x23mm
+[python3-2] [INFO] [1797602487.844539725] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.9)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602489.902608882] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.0)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602491.946658773] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.4)mm yaw=-10.5deg mask=23x23mm
+[python3-2] [INFO] [1797602493.956038674] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.1)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602495.996634655] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.1)mm yaw=-7.9deg mask=22x23mm
+[python3-2] [INFO] [1797602498.020276969] [cube_pose_detector]: Detected: cube1, tip | base=(387.8,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602500.051009767] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.5)mm yaw=-4.3deg mask=22x23mm
+[python3-2] [INFO] [1797602502.054084849] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.6)mm yaw=+0.4deg mask=20x22mm
+[python3-2] [INFO] [1797602504.097682400] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.4)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602506.148715987] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.5)mm yaw=-3.6deg mask=23x24mm
+[python3-2] [INFO] [1797602508.161835347] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.3)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602510.198534389] [cube_pose_detector]: Detected: cube1, tip | base=(387.7,-2.7)mm yaw=-3.9deg mask=23x23mm
+[python3-2] [INFO] [1797602512.245891816] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.5)mm yaw=-9.2deg mask=23x23mm
+[python3-2] [INFO] [1797602514.249208604] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.8)mm yaw=-9.3deg mask=23x23mm
+[python3-2] [INFO] [1797602516.298795888] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.4)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602518.347731687] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.9)mm yaw=-3.3deg mask=23x23mm
+[python3-2] [INFO] [1797602520.399397654] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.8)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602522.452296986] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.8)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602524.457711657] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.7)mm yaw=+0.4deg mask=23x25mm
+[python3-2] [INFO] [1797602526.506392213] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.3)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602528.549123998] [cube_pose_detector]: Detected: cube1, tip | base=(387.5,-2.8)mm yaw=-12.0deg mask=23x24mm
+[python3-2] [INFO] [1797602530.597827627] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.3)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602532.647563749] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.2)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602534.753823581] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.7)mm yaw=+0.4deg mask=22x24mm
+[python3-2] [INFO] [1797602536.800216965] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.2)mm yaw=-13.9deg mask=23x24mm
+[python3-2] [INFO] [1797602538.848828526] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.7)mm yaw=-12.6deg mask=22x23mm
+[python3-2] [INFO] [1797602540.856990869] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602542.898725106] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.0)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602544.946918025] [cube_pose_detector]: Detected: cube1, tip | base=(387.9,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602546.954499351] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.2)mm yaw=-10.5deg mask=23x24mm
+[python3-2] [INFO] [1797602549.001065222] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.2)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602551.046791441] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.3)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602553.058911621] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.7)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602555.102277833] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-1.9)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602557.149288268] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.7)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602559.196510936] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.7)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602561.198150275] [cube_pose_detector]: Detected: cube1, tip | base=(387.8,-3.2)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602563.203335752] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.9)mm yaw=-12.0deg mask=23x25mm
+[python3-2] [INFO] [1797602565.247980803] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602567.299582190] [cube_pose_detector]: Detected: cube1, tip | base=(387.9,-3.2)mm yaw=-10.5deg mask=23x23mm
+[python3-2] [INFO] [1797602569.346816667] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.5)mm yaw=+1.3deg mask=22x23mm
+[python3-2] [INFO] [1797602571.396067167] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.3)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602573.399246892] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.4)mm yaw=+0.4deg mask=24x24mm
+[python3-2] [INFO] [1797602575.447404417] [cube_pose_detector]: Detected: cube1, tip | base=(388.9,-2.4)mm yaw=-9.2deg mask=23x23mm
+[python3-2] [INFO] [1797602577.497055223] [cube_pose_detector]: Detected: cube1, tip | base=(387.8,-2.9)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602579.502525704] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-3.3)mm yaw=-3.3deg mask=23x23mm
+[python3-2] [INFO] [1797602581.546276957] [cube_pose_detector]: Detected: cube1, tip | base=(387.9,-2.2)mm yaw=-12.0deg mask=24x24mm
+[python3-2] [INFO] [1797602583.557900378] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.4)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602585.600265554] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.8)mm yaw=-12.6deg mask=23x23mm
+[python3-2] [INFO] [1797602587.602690719] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.3)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602589.657480020] [cube_pose_detector]: Detected: cube1, tip | base=(387.8,-2.6)mm yaw=-9.2deg mask=23x23mm
+[python3-2] [INFO] [1797602591.659382442] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.1)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602593.699954804] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.8)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602595.746806287] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.5)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602597.799527018] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.6)mm yaw=+0.4deg mask=24x24mm
+[python3-2] [INFO] [1797602599.813829212] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.6)mm yaw=-3.9deg mask=23x23mm
+[python3-2] [INFO] [1797602601.860007866] [cube_pose_detector]: Detected: cube1, tip | base=(387.9,-2.3)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602603.950690090] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.2)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602605.997452417] [cube_pose_detector]: Detected: cube1, tip | base=(388.8,-2.4)mm yaw=+0.4deg mask=24x24mm
+[python3-2] [INFO] [1797602608.009130945] [cube_pose_detector]: Detected: cube1, tip | base=(389.0,-1.4)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602610.046996597] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-2.8)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602612.057560579] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602614.095130346] [cube_pose_detector]: Detected: cube1, tip | base=(388.8,-2.6)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602616.114124584] [cube_pose_detector]: Detected: cube1, tip | base=(387.5,-2.6)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602618.144820676] [cube_pose_detector]: Detected: cube1, tip | base=(388.1,-3.1)mm yaw=+0.3deg mask=22x24mm
+[python3-2] [INFO] [1797602620.151447495] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.6)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602622.199845861] [cube_pose_detector]: Detected: cube1, tip | base=(387.7,-2.4)mm yaw=-9.2deg mask=23x23mm
+[python3-2] [INFO] [1797602624.245263074] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602626.257054694] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.1)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602628.296806668] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.2)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602630.312512762] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.5)mm yaw=-3.3deg mask=21x23mm
+[python3-2] [INFO] [1797602632.357670347] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.8)mm yaw=-13.9deg mask=23x24mm
+[python3-2] [INFO] [1797602634.403023909] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.3)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602636.449183810] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.5)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602638.497973041] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.4)mm yaw=+1.3deg mask=22x24mm
+[python3-2] [INFO] [1797602640.544768201] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.7)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602642.557199017] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.4)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602644.600601934] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.4)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602646.656601335] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-1.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602648.701717638] [cube_pose_detector]: Detected: cube1, tip | base=(387.9,-1.9)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602650.747337483] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.8)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602652.808652284] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.4)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602654.856122609] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.6)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602656.896463184] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.6)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602658.906505160] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.4)mm yaw=+0.4deg mask=22x23mm
+[python3-2] [INFO] [1797602660.948099298] [cube_pose_detector]: Detected: cube1, tip | base=(388.6,-2.3)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602662.956480969] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.7)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602664.996862905] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.5)mm yaw=-6.9deg mask=21x23mm
+[python3-2] [INFO] [1797602667.006221940] [cube_pose_detector]: Detected: cube1, tip | base=(387.9,-2.1)mm yaw=+0.4deg mask=24x24mm
+[python3-2] [INFO] [1797602669.013702267] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.6)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602671.049657364] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.2)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602673.058025321] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.5)mm yaw=-9.2deg mask=23x23mm
+[python3-2] [INFO] [1797602675.097491234] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.1)mm yaw=+0.4deg mask=23x25mm
+[python3-2] [INFO] [1797602677.099896357] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.6)mm yaw=-10.5deg mask=23x24mm
+[python3-2] [INFO] [1797602679.106822501] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.2)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602681.111347042] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.1)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602683.155243941] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.3)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602685.199399996] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.6)mm yaw=+0.4deg mask=24x24mm
+[python3-2] [INFO] [1797602687.209487938] [cube_pose_detector]: Detected: cube1, tip | base=(387.3,-2.6)mm yaw=+0.4deg mask=22x24mm
+[python3-2] [INFO] [1797602689.245619932] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.6)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602691.247013551] [cube_pose_detector]: Detected: cube1, tip | base=(388.7,-2.3)mm yaw=-13.9deg mask=23x23mm
+[python3-2] [INFO] [1797602693.317864336] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.4)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602695.359742457] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.5)mm yaw=+0.3deg mask=23x24mm
+[python3-2] [INFO] [1797602697.400168912] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602699.445891831] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.5)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602701.457122892] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.3)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602703.505323795] [cube_pose_detector]: Detected: cube1, tip | base=(388.0,-2.5)mm yaw=-12.0deg mask=23x23mm
+[python3-2] [INFO] [1797602705.553774793] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-2.5)mm yaw=+1.3deg mask=24x25mm
+[python3-2] [INFO] [1797602707.602893107] [cube_pose_detector]: Detected: cube1, tip | base=(388.8,-2.5)mm yaw=-3.6deg mask=23x23mm
+[python3-2] [INFO] [1797602709.649687352] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.4)mm yaw=-9.2deg mask=23x24mm
+[python3-2] [INFO] [1797602711.657884425] [cube_pose_detector]: Detected: cube1, tip | base=(388.5,-1.9)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602713.659942560] [cube_pose_detector]: Detected: cube1, tip | base=(388.4,-2.3)mm yaw=-7.9deg mask=23x23mm
+[python3-2] [INFO] [1797602715.701766734] [cube_pose_detector]: Detected: cube1, tip | base=(388.8,-2.4)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602717.747953494] [cube_pose_detector]: Detected: cube1, tip | base=(388.2,-2.4)mm yaw=+0.4deg mask=23x24mm
+[python3-2] [INFO] [1797602719.753198253] [cube_pose_detector]: Detected: cube1, tip | base=(384.8,-3.5)mm yaw=+1.3deg mask=25x31mm
+[python3-2] [INFO] [1797602721.757947799] [cube_pose_detector]: Detected: cube1, tip | base=(287.8,35.2)mm yaw=+0.8deg mask=22x25mm
+[python3-2] [INFO] [1797602723.799003644] [cube_pose_detector]: Detected: cube1, tip | base=(289.1,24.1)mm yaw=-5.4deg mask=23x24mm
+[python3-2] [INFO] [1797602725.852449597] [cube_pose_detector]: Detected: cube1, tip | base=(289.1,23.7)mm yaw=+0.8deg mask=22x23mm
+[python3-2] [INFO] [1797602727.902795170] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602729.948367526] [cube_pose_detector]: Detected: cube1, tip | base=(292.9,-0.1)mm yaw=+1.3deg mask=19x22mm
+[python3-2] [INFO] [1797602731.951114588] [cube_pose_detector]: Detected: cube1, tip | base=(292.6,-0.2)mm yaw=+0.8deg mask=21x22mm
+[python3-2] [INFO] [1797602733.998164507] [cube_pose_detector]: Detected: cube1, tip | base=(292.7,-0.5)mm yaw=+0.8deg mask=19x22mm
+[python3-2] [INFO] [1797602736.009783069] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602738.046287677] [cube_pose_detector]: Detected: cube1, tip | base=(381.8,3.1)mm yaw=+1.3deg mask=18x24mm
+[python3-2] [INFO] [1797602740.051509837] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602742.112412930] [cube_pose_detector]: Detected: cube1, tip | base=(375.0,4.4)mm yaw=-35.2deg mask=17x25mm
+[python3-2] [INFO] [1797602744.148499115] [cube_pose_detector]: Detected: cube1, tip | base=(374.6,2.4)mm yaw=-32.2deg mask=27x28mm
+[python3-2] [INFO] [1797602746.156395037] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602748.200626789] [cube_pose_detector]: Detected: cube1, tip | base=(378.3,-1.0)mm yaw=-30.0deg mask=22x27mm
+[python3-2] [INFO] [1797602750.246039552] [cube_pose_detector]: Detected: cube1, tip | base=(377.9,-3.9)mm yaw=+0.4deg mask=16x24mm
+[python3-2] [INFO] [1797602752.248765735] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602754.295767957] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602756.297621202] [cube_pose_detector]: Detected: cube1, tip | base=(386.3,-12.4)mm yaw=+1.2deg mask=24x25mm
+[python3-2] [INFO] [1797602758.304973367] [cube_pose_detector]: Detected: cube1, tip | base=(384.8,-11.9)mm yaw=+1.2deg mask=25x27mm
+[python3-2] [INFO] [1797602760.348970086] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602762.350993725] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602764.396587640] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602766.417476462] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602768.454826109] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602770.498917973] [cube_pose_detector]: Detected: cube1, tip | base=(383.1,-9.0)mm yaw=-5.4deg mask=26x30mm
+[python3-2] [INFO] [1797602772.545112238] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602774.549740067] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602776.601402137] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602778.653315719] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602780.660424800] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602782.749919321] [cube_pose_detector]: Detected: cube1, tip | base=(290.8,-43.3)mm yaw=+37.9deg mask=22x24mm
+[python3-2] [INFO] [1797602784.802872595] [cube_pose_detector]: Detected: cube1, tip | base=(288.1,-39.8)mm yaw=+42.6deg mask=21x22mm
+[python3-2] [INFO] [1797602786.856098724] [cube_pose_detector]: Detected: cube1, tip | base=(287.7,-39.3)mm yaw=+37.9deg mask=20x21mm
+[python3-2] [INFO] [1797602788.907320057] [cube_pose_detector]: Detected: cube1, tip | base=(287.7,-39.3)mm yaw=+37.9deg mask=21x22mm
+[python3-2] [INFO] [1797602790.956833238] [cube_pose_detector]: Detected: cube1, tip | base=(288.3,-39.6)mm yaw=+42.6deg mask=21x22mm
+[python3-2] [INFO] [1797602793.011996482] [cube_pose_detector]: Detected: cube1, tip | base=(287.7,-39.3)mm yaw=+42.6deg mask=22x23mm
+[python3-2] [INFO] [1797602795.049130084] [cube_pose_detector]: Detected: cube1, tip | base=(291.1,-34.4)mm yaw=-42.2deg mask=23x24mm
+[python3-2] [INFO] [1797602797.056916305] [cube_pose_detector]: Detected: cube1, tip | base=(328.0,-2.2)mm yaw=-19.9deg mask=23x27mm
+[python3-2] [INFO] [1797602799.058516503] [cube_pose_detector]: Detected: cube1, tip | base=(388.3,-2.0)mm yaw=+1.3deg mask=19x22mm
+[python3-2] [INFO] [1797602801.105234482] [cube_pose_detector]: Detected: cube1, tip | base=(389.0,0.5)mm yaw=-30.1deg mask=27x28mm
+[python3-2] [INFO] [1797602803.157096208] [cube_pose_detector]: Detected: cube1, tip | base=(387.7,2.8)mm yaw=-27.5deg mask=26x27mm
+[python3-2] [INFO] [1797602805.198512135] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602807.248179079] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602809.296069032] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602811.309402732] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602813.368461570] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602815.395267373] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602817.415479585] [cube_pose_detector]: Detected: cube1, tip | base=(352.9,-18.8)mm yaw=-3.5deg mask=17x28mm
+[python3-2] [INFO] [1797602819.446780031] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602821.448844526] [cube_pose_detector]: Detected: cube1, tip | base=(318.4,-42.9)mm yaw=-16.1deg mask=17x24mm
+[python3-2] [INFO] [1797602823.461760702] [cube_pose_detector]: Detected: cube1, tip | base=(316.4,-43.8)mm yaw=-32.5deg mask=24x24mm
+[python3-2] [INFO] [1797602825.498664170] [cube_pose_detector]: Detected: cube1, tip | base=(316.5,-45.6)mm yaw=-25.9deg mask=24x25mm
+[python3-2] [INFO] [1797602827.555259760] [cube_pose_detector]: Detected: cube1, tip | base=(316.3,-45.5)mm yaw=-28.5deg mask=24x25mm
+[python3-2] [INFO] [1797602829.597123579] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602831.610823302] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602833.643888738] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602835.655310484] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602837.696609240] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602839.746675569] [cube_pose_detector]: Detected: cube1, tip | base=(393.5,4.7)mm yaw=+0.3deg mask=20x22mm
+[python3-2] [INFO] [1797602841.850505222] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602843.898688087] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602845.901805628] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602847.948121661] [cube_pose_detector]: Detected: cube1, tip | base=(391.8,5.0)mm yaw=-17.0deg mask=28x30mm
+[python3-2] [INFO] [1797602849.953386413] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602851.998329544] [cube_pose_detector]: Detected: cube1, tip | base=(316.8,42.2)mm yaw=+11.0deg mask=23x24mm
+[python3-2] [INFO] [1797602854.047939509] [cube_pose_detector]: Detected: cube1, tip | base=(317.0,42.6)mm yaw=+1.8deg mask=24x25mm
+[python3-2] [INFO] [1797602856.097317499] [cube_pose_detector]: Detected: cube1, tip | base=(316.9,41.6)mm yaw=+1.8deg mask=23x24mm
+[python3-2] [INFO] [1797602858.100692648] [cube_pose_detector]: Detected: cube1, tip | base=(317.8,42.4)mm yaw=+1.6deg mask=21x22mm
+[python3-2] [INFO] [1797602860.104491575] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602862.156599506] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602864.161410795] [cube_pose_detector]: Detected: cube1, tip | base=(353.8,25.9)mm yaw=-32.2deg mask=25x25mm
+[python3-2] [INFO] [1797602866.194827687] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602868.210967467] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602870.248351996] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602872.306550227] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602874.347883322] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602876.458951744] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602878.463595479] [cube_pose_detector]: Detected: cube1, tip | pose=none (no color mask in box (check segmentation.hsv_ranges))
+[python3-2] [INFO] [1797602880.499226134] [cube_pose_detector]: Detected: cube1, tip | base=(384.2,-4.7)mm yaw=+1.4deg mask=24x27mm
+[python3-2] [INFO] [1797602882.545961702] [cube_pose_detector]: Detected: cube1, tip | base=(389.0,-4.9)mm yaw=+0.4deg mask=24x26mm
+[python3-2] [INFO] [1797602884.558826219] [cube_pose_detector]: Detected: tip | pose=none (not detected)
+[python3-2] [INFO] [1797602886.605472357] [cube_pose_detector]: Detected: cube1, tip | base=(301.0,-19.7)mm yaw=+1.2deg mask=19x20mm
+[python3-2] [INFO] [1797602888.700121125] [cube_pose_detector]: Detected: cube1, tip | base=(301.0,-19.4)mm yaw=+1.2deg mask=19x20mm
+[python3-2] [INFO] [1797602890.707177233] [cube_pose_detector]: Detected: cube1, tip | base=(300.8,-20.0)mm yaw=+1.2deg mask=20x21mm
+[python3-2] [INFO] [1797602892.749346200] [cube_pose_detector]: Detected: cube1, tip | base=(301.3,-19.5)mm yaw=+1.2deg mask=20x21mm
+[python3-2] [INFO] [1797602894.755149479] [cube_pose_detector]: Detected: cube1, tip | base=(301.0,-20.0)mm yaw=+1.2deg mask=20x21mm
+[python3-2] [INFO] [1797602896.799896406] [cube_pose_detector]: Detected: cube1, tip | base=(301.4,-19.3)mm yaw=+9.6deg mask=19x22mm
+[python3-2] [INFO] [1797602898.807761787] [cube_pose_detector]: Detected: cube1, tip | base=(300.6,-19.3)mm yaw=+1.2deg mask=20x20mm
+[python3-2] [INFO] [1797602900.846176490] [cube_pose_detector]: Detected: cube1, tip | base=(300.9,-19.1)mm yaw=+1.2deg mask=20x20mm
+[python3-2] [INFO] [1797602902.847765674] [cube_pose_detector]: Detected: cube1, tip | base=(301.4,-20.1)mm yaw=+1.2deg mask=19x21mm
+[top_camera_publisher-1] GST_ARGUS: Cleaning up
+[top_camera_publisher-1] CONSUMER: Done Success
+[python3-2] Traceback (most recent call last):
+[python3-2]   File "/home/wen/1218/yolo/build/cube_vision/cube_vision/cube_pose_detector.py", line 72, in _on_image
+[python3-2]     self._publish_detections(image, detections)
+[python3-2]   File "/home/wen/1218/yolo/build/yolo_vision/yolo_vision/yolo_object_detector.py", line 54, in _publish_detections
+[python3-2]     publishers["detected"].publish(Bool(data=detection is not None))
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/publisher.py", line 70, in publish
+[python3-2]     self.__publisher.publish(msg)
+[python3-2] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at /home/soda/ros2_base/src/ros2/rcl/rcl/src/rcl/publisher.c:389
+[python3-2] 
+[python3-2] During handling of the above exception, another exception occurred:
+[python3-2] 
+[python3-2] Traceback (most recent call last):
+[python3-2]   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[python3-2]     return _run_code(code, main_globals, None,
+[python3-2]   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[python3-2]     exec(code, run_globals)
+[python3-2]   File "/home/wen/1218/yolo/build/cube_vision/cube_vision/cube_pose_detector.py", line 116, in <module>
+[python3-2]     main()
+[python3-2]   File "/home/wen/1218/yolo/build/cube_vision/cube_vision/cube_pose_detector.py", line 105, in main
+[python3-2]     rclpy.spin(node)
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[python3-2]     executor.spin_once()
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 776, in spin_once
+[python3-2]     self._spin_once_impl(timeout_sec)
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 773, in _spin_once_impl
+[python3-2]     raise handler.exception()
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/task.py", line 254, in __call__
+[python3-2]     self._handler.send(None)
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 463, in handler
+[python3-2]     await call_coroutine(entity, arg)
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 382, in _execute_subscription
+[python3-2]     await await_or_execute(sub.callback, msg)
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 107, in await_or_execute
+[python3-2]     return callback(*args)
+[python3-2]   File "/home/wen/1218/yolo/build/cube_vision/cube_vision/cube_pose_detector.py", line 93, in _on_image
+[python3-2]     self._publish_detections(image, {})
+[python3-2]   File "/home/wen/1218/yolo/build/yolo_vision/yolo_vision/yolo_object_detector.py", line 54, in _publish_detections
+[python3-2]     publishers["detected"].publish(Bool(data=detection is not None))
+[python3-2]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/publisher.py", line 70, in publish
+[python3-2]     self.__publisher.publish(msg)
+[python3-2] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at /home/soda/ros2_base/src/ros2/rcl/rcl/src/rcl/publisher.c:389
+[top_camera_publisher-1] GST_ARGUS: Done Success
+[top_camera_publisher-1] Traceback (most recent call last):
+[top_camera_publisher-1]   File "/home/wen/1218/yolo/install/yolo_vision/lib/yolo_vision/top_camera_publisher", line 33, in <module>
+[top_camera_publisher-1]     sys.exit(load_entry_point('yolo-vision', 'console_scripts', 'top_camera_publisher')())
+[top_camera_publisher-1]   File "/home/wen/1218/yolo/build/yolo_vision/yolo_vision/top_camera_publisher.py", line 49, in main
+[top_camera_publisher-1]     rclpy.spin(node)
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[top_camera_publisher-1]     executor.spin_once()
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 776, in spin_once
+[top_camera_publisher-1]     self._spin_once_impl(timeout_sec)
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 773, in _spin_once_impl
+[top_camera_publisher-1]     raise handler.exception()
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/task.py", line 254, in __call__
+[top_camera_publisher-1]     self._handler.send(None)
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 463, in handler
+[top_camera_publisher-1]     await call_coroutine(entity, arg)
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 371, in _execute_timer
+[top_camera_publisher-1]     await await_or_execute(tmr.callback)
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/executors.py", line 107, in await_or_execute
+[top_camera_publisher-1]     return callback(*args)
+[top_camera_publisher-1]   File "/home/wen/1218/yolo/build/yolo_vision/yolo_vision/top_camera_publisher.py", line 37, in _capture
+[top_camera_publisher-1]     self._publisher.publish(message)
+[top_camera_publisher-1]   File "/home/wen/ros2_base/install/local/lib/python3.10/dist-packages/rclpy/publisher.py", line 70, in publish
+[top_camera_publisher-1]     self.__publisher.publish(msg)
+[top_camera_publisher-1] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at /home/soda/ros2_base/src/ros2/rcl/rcl/src/rcl/publisher.c:389
+[ERROR] [top_camera_publisher-1]: process has died [pid 29917, exit code 1, cmd '/home/wen/1218/yolo/install/yolo_vision/lib/yolo_vision/top_camera_publisher --ros-args -r __node:=top_camera_publisher --params-file /tmp/launch_params_cse5ta0_'].
+[ERROR] [python3-2]: process has died [pid 29919, exit code 1, cmd '/home/wen/RobotLab/.venv/bin/python3 -m cube_vision.cube_pose_detector --ros-args -r __node:=cube_pose_detector -p config_path:=/home/wen/1218/yolo/yolo_vision/config/vision.yaml -p model_path:=/home/wen/1218/yolo/yolo_vision/models/vision_pose_best.pt -p cube_config_path:=/home/wen/1218/yolo/cube_vision/config/cube_pose.yaml -p calibration_path:=/home/wen/1218/yolo/cube_vision/config/top_camera_calibration.yaml -p occlusion_fallback:=false'].
