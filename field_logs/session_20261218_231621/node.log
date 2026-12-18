@@ -1,0 +1,17 @@
+[INFO] [1797603399.382317828] [policy_runner]: 처짐 보정: gain=0.30, 상한 5.7°
+[INFO] [1797603399.404453958] [policy_runner]: policy=../../Model/01v3_RobotLab_PPO/policies/v3_ft_policy_final.zip dry_run=False targets -> /joint_targets (joint_state) rate=20 Hz
+[INFO] [1797603425.038593086] [policy_runner]: trial started
+[WARN] [1797603425.105195323] [policy_runner]: control step took 49 ms (period 50)
+[INFO] [1797603426.015635145] [policy_runner]: t=  1.0s cube=(0.301,-0.019) age=0.08s held=False load=-0.32 ik_rejected=False
+[INFO] [1797603427.014660671] [policy_runner]: t=  2.0s cube=(0.301,-0.019) age=0.08s held=False load=0.72 ik_rejected=False
+[INFO] [1797603428.017939412] [policy_runner]: t=  3.0s cube=(0.323,-0.001) age=0.53s held=True load=1.76 ik_rejected=False
+[INFO] [1797603429.013686250] [policy_runner]: t=  4.0s cube=(0.365,0.011) age=1.53s held=True load=1.76 ik_rejected=False
+[INFO] [1797603430.011156967] [policy_runner]: t=  5.0s cube=(0.382,0.013) age=2.53s held=False load=-3.40 ik_rejected=False
+[INFO] [1797603431.011462385] [policy_runner]: t=  6.0s cube=(0.388,0.009) age=0.08s held=False load=-0.36 ik_rejected=False
+[INFO] [1797603432.011128398] [policy_runner]: t=  7.0s cube=(0.389,0.006) age=0.08s held=False load=1.40 ik_rejected=False
+[INFO] [1797603433.010681457] [policy_runner]: t=  8.0s cube=(0.390,0.009) age=0.73s held=False load=-2.12 ik_rejected=False
+[INFO] [1797603434.012418762] [policy_runner]: t=  9.0s cube=(0.390,-0.001) age=0.08s held=False load=-0.36 ik_rejected=False
+[INFO] [1797603435.010360104] [policy_runner]: t= 10.0s cube=(0.391,-0.004) age=0.12s held=False load=-0.36 ik_rejected=False
+[INFO] [1797603435.706614636] [policy_runner]: trial finished: success after 214 steps (1 overruns); holding the last target
+[WARN] [1797603452.095795975] [policy_runner]: stopped: operator
+[WARN] [1797603458.252025132] [policy_runner]: stopped: shutdown

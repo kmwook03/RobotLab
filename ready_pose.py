@@ -1,6 +1,6 @@
 """준비 자세로 이동 (현장 보조 스크립트, 정책 코드와 별개).
 
-    source ~/1218/field_setup.bash 01v3 && python ~/1218/ready_pose.py   # 최종 모델 01v3
+    source ~/RobotLab/field_setup.bash 01v3 && python ~/RobotLab/ready_pose.py   # 최종 모델 01v3
     (field_run.sh 메뉴의 r이 같은 일을 한다)
 
 현재 폴더의 robot_params.yaml(부호·영점)과 config(ready_qpos, gripper.open_rad)로 실물 목표를 계산해

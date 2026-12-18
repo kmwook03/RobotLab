@@ -1,4 +1,4 @@
-# Bash에서 source ~/1218/field_setup.bash <단계> 로 사용한다. 최종 모델은 01v3 (v3_ft). 이전 모델은 Unused/에 있다.
+# Bash에서 source ~/RobotLab/field_setup.bash <단계> 로 사용한다. 최종 모델은 01v3 (v3_ft). 이전 모델은 Unused/에 있다.
 # 환경과 작업 폴더만 선택한다. 설치, 빌드, 장비 구동은 하지 않는다.
 _robotlab_setup() {
     local mode="$1" root work file
@@ -15,7 +15,7 @@ _robotlab_setup() {
     case "$mode" in
         base) ;;
         python|yolo|vision|check|01v3) files+=("$root/.venv/bin/activate") ;;
-        *) echo '사용법: source ~/1218/field_setup.bash base|python|yolo|vision|check|01v3' >&2; return 2 ;;
+        *) echo '사용법: source ~/RobotLab/field_setup.bash base|python|yolo|vision|check|01v3' >&2; return 2 ;;
     esac
     case "$mode" in
         yolo|vision) work="$root/yolo" ;;
